@@ -1,0 +1,368 @@
+=== a0-01
+de: Hallo!
+ru: Привет и пока
+goals: здороваться и прощаться; называть своё имя; отличать «ты» от «вы»
+topic: begruessung
+--- theorie
+В немецком два обращения. **du** говорят другу, родственнику, ребёнку и коллеге, с которым договорились. **Sie** говорят всем остальным. **Sie** в значении «вы» всегда с большой буквы.
+
+| Когда | Официально | Своим |
+|---|---|---|
+| утром | Guten Morgen! | Morgen! |
+| днём | Guten Tag! | Hallo! |
+| вечером | Guten Abend! | Hallo! |
+| уходя | Auf Wiedersehen! | Tschüss! |
+
+Имя называют двумя способами: **Ich heiße Anna.** или **Ich bin Anna.** Оба правильные.
+
+**Gute Nacht** говорят только перед сном. Если пожелать этого в магазине, продавец удивится.
+--- wortschatz
+Hallo! | | привет | Hallo, ich bin Anna.
+Guten Tag! | | добрый день | Guten Tag, Frau Weber!
+Guten Morgen! | | доброе утро | Guten Morgen, Herr Klein!
+Tschüss! | | пока | Tschüss, bis morgen!
+Auf Wiedersehen! | | до свидания | Auf Wiedersehen, Herr Klein!
+ich heiße | | меня зовут | Ich heiße Timur.
+bitte | | пожалуйста | Ja, bitte!
+danke | | спасибо | Danke, gut.
+--- uebung
+c Утром вы входите в офис. Что скажете? | Guten Morgen! | Gute Nacht! | Tschüss! || До полудня говорят Guten Morgen.
+c Как попрощаться с другом? | Tschüss! | Guten Abend! | Auf Wiedersehen, Herr Klein! || Tschüss говорят своим.
+g Ich ___ Anna. (меня зовут) | heiße || После ich глагол heißen получает форму heiße.
+g Guten ___! (день) | Tag || Существительные пишут с большой буквы.
+m Hallo = привет; danke = спасибо; bitte = пожалуйста; Tschüss = пока || Четыре слова, с которых всё начинается.
+o Ich heiße Anna. | Меня зовут Анна. || Глагол стоит на втором месте.
+t Добрый вечер! | Guten Abend! || Abend это вечер.
+c К незнакомому взрослому обращаются на | Sie | du | ihr || Sie с большой буквы это вежливое «вы».
+--- quiz
+c Что говорят только перед сном? | Gute Nacht! | Guten Abend! | Guten Tag! || Gute Nacht это пожелание доброй ночи.
+c «Danke» значит | спасибо | пожалуйста | привет || Ответить можно словом bitte.
+g ___ heiße Timur. | Ich || Ich это «я». В начале предложения с большой буквы.
+c Официальное прощание | Auf Wiedersehen! | Hallo! | Tschüss! || Дословно «до новой встречи».
+t Доброе утро! | Guten Morgen! || Morgen это утро.
+c Другу говорят | du | Sie | Herr || du это «ты».
+g Auf ___! (до свидания) | Wiedersehen || Одно длинное слово с большой буквы.
+c Ich ___ Anna. | bin | bist | ist || Для ich глагол sein даёт форму bin.
+o Ich bin Timur. | Я Тимур. || Подлежащее, потом глагол.
+m Guten Morgen = доброе утро; Guten Tag = добрый день; Guten Abend = добрый вечер || Прилагательное везде одинаковое: guten.
+--- hoeren: Im Büro
+A: Guten Morgen! Ich bin Frau Weber.
+B: Guten Morgen, Frau Weber! Ich heiße Timur Karimov.
+A: Willkommen, Herr Karimov! Kaffee?
+B: Ja, bitte. Danke!
+? c Когда происходит разговор? | утром | днём | вечером || Оба говорят Guten Morgen.
+? c Как зовут мужчину? | Тимур Каримов | Вебер | Клейн || Ich heiße Timur Karimov.
+? c Что он соглашается выпить? | кофе | чай | воду || Kaffee? Ja, bitte.
+--- lesen: Eine Nachricht
+Hallo! Ich heiße Anna und ich bin neu hier. Wie heißt du? Bis morgen! Tschüss, Anna
+? c Как зовут автора? | Анна | Тимур | не сказано || Ich heiße Anna.
+? c Анна пишет собеседнику на | «ты» | «вы» | непонятно || Wie heißt du?
+? c Bis morgen значит | до завтра | доброе утро | до свидания навсегда || morgen с маленькой буквы это «завтра».
+--- schreiben: Новый сосед
+Поздоровайтесь с соседом по имени Klein и назовите себя.
+* Guten Tag
+* Herr Klein
+* Ich heiße …
+words: 5-10
+--- sprechen: Первое знакомство
+Поздоровайтесь, назовите своё имя и попрощайтесь.
+* Hallo!
+* Ich heiße …
+* Tschüss!
+seconds: 20
+=== a0-02
+de: Ä, ö, ü, ß
+ru: Буквы, которых нет в русском
+goals: читать ä, ö, ü и ß; различать ei и ie; читать sch, ch, sp и st
+topic: aussprache
+--- theorie
+Немецкий читается почти так, как пишется. Правил мало, исключений ещё меньше.
+
+| Пишем | Читаем | Пример |
+|---|---|---|
+| ä | как «э» | der Käse |
+| ö | губы как для «о», язык как для «э» | schön |
+| ü | губы как для «у», язык как для «и» | fünf |
+| ß | «с» | heißen |
+| ei | «ай» | eins |
+| ie | долгое «и» | vier |
+| eu, äu | «ой» | neu |
+| sch | «ш» | die Schule |
+| sp, st в начале | «шп», «шт» | die Straße |
+
+**ch** после a, o, u звучит как «х»: Buch. После остальных букв мягко, почти как «хь»: ich.
+
+Нет нужных букв на клавиатуре? Пишите ae, oe, ue, ss. Вас поймут.
+--- wortschatz
+schön | | красивый | Das ist schön!
+fünf | | пять | Fünf Euro, bitte.
+die Straße | die Straßen | улица | Die Straße ist lang.
+das Buch | die Bücher | книга | Das Buch ist neu.
+der Käse | | сыр | Der Käse ist gut.
+neu | | новый | Ich bin neu hier.
+die Schule | die Schulen | школа | Die Schule ist groß.
+hören | | слушать, слышать | Hören Sie bitte!
+--- uebung
+c Как читается ei в слове «eins»? | ай | эй | и || ei всегда «ай».
+c Как читается ie в слове «vier»? | долгое «и» | ай | е || ie это долгое «и».
+c Straße начинается со звука | шт | ст | т || st в начале слова читается «шт».
+g f___nf (пять) | ü || Губы как для «у», язык как для «и».
+g sch___n (красивый) | ö || Губы как для «о», язык как для «э».
+c Что можно написать вместо ß? | ss | b | sch || ß и ss звучат одинаково.
+m ei = ай; ie = и; eu = ой; sch = ш || Эти сочетания читаются всегда одинаково.
+c В каком слове ch звучит как «х»? | Buch | ich | nicht || После u звук твёрдый.
+--- quiz
+c Как читается eu в «neu»? | ой | эу | ю || eu и äu дают «ой».
+g h___ren (слушать) | ö || hören.
+c Sport читается с начала как | шп | сп | п || sp в начале слова это «шп».
+c Какая буква бывает только строчной в обычном тексте? | ß | ä | ü || С ß не начинается ни одно слово.
+g Stra___e (улица) | ß || После долгого гласного пишут ß.
+c Schule начинается со звука | ш | сц | ч || sch это «ш».
+c ä ближе всего к русскому | э | а | я || Käse звучит как «кезе».
+c В каком слове звучит «ай»? | drei | vier | sieben || ei в слове drei.
+m Buch = книга; Schule = школа; Käse = сыр; Straße = улица || Все слова урока.
+c Без немецкой раскладки «schön» пишут | schoen | schon | shön || ö заменяют на oe. А schon это другое слово: «уже».
+--- hoeren: Wie schreibt man das?
+A: Wie heißen Sie, bitte?
+B: Ich heiße Müller.
+A: Mit ü?
+B: Ja, mit ü. Danke schön!
+? c Какая буква в фамилии? | ü | u | ö || Mit ü? Ja, mit ü.
+? c Собеседники на | «вы» | «ты» | непонятно || Wie heißen Sie?
+? c Что говорит мужчина в конце? | спасибо | пока | привет || Danke schön.
+--- lesen: Schilder
+Bäckerei Schön. Schulstraße 5. Heute frischer Käse! Tür bitte schließen.
+? c Что можно купить свежим сегодня? | сыр | книгу | кофе || Heute frischer Käse.
+? c На какой улице пекарня? | Schulstraße | Schön | Bäckerei || Straße это улица.
+? c Что просят сделать с дверью? | закрыть | открыть | покрасить || schließen значит закрывать.
+--- schreiben: Три слова с точками
+Напишите три немецких слова с буквами ä, ö или ü и свою фамилию немецкими буквами.
+* schön
+* fünf
+* Käse
+words: 4-8
+--- sprechen: Губы трубочкой
+Прочитайте вслух: schön, fünf, hören, neu, die Straße, das Buch.
+* ü: губы «у», язык «и»
+* ö: губы «о», язык «э»
+seconds: 20
+=== a0-03
+de: Eins, zwei, drei
+ru: Числа до ста
+goals: считать до 100; называть номер телефона; понимать цены
+topic: zahlen
+--- theorie
+От 0 до 12 числа учат как слова: null, eins, zwei, drei, vier, fünf, sechs, sieben, acht, neun, zehn, elf, zwölf.
+
+От 13 до 19 добавляют **-zehn**: dreizehn, vierzehn. Две мелочи: se**ch**zehn без s и sie**b**zehn без en.
+
+Десятки заканчиваются на **-zig**: zwanzig, vierzig, fünfzig. Исключение: drei**ß**ig.
+
+А теперь главное. Числа от 21 читают **задом наперёд**: сначала единицы, потом **und**, потом десятки. 21 это einundzwanzig, «один-и-двадцать». 57 это siebenundfünfzig.
+
+Поэтому немцы диктуют телефон по одной цифре. Так честнее.
+--- wortschatz
+null | | ноль | Null Grad.
+zehn | | десять | Zehn Minuten, bitte.
+zwölf | | двенадцать | Zwölf Euro.
+zwanzig | | двадцать | Ich bin zwanzig.
+hundert | | сто | Hundert Gramm Käse, bitte.
+die Nummer | die Nummern | номер | Meine Nummer ist 0176 …
+der Euro | die Euro | евро | Das kostet fünf Euro.
+kosten | | стоить | Was kostet das?
+--- uebung
+c 21 это | einundzwanzig | zwanzigeins | zweiundzehn || Сначала единицы, потом десятки.
+c dreiunddreißig это | 33 | 30 | 13 || drei und dreißig.
+g 16 = ___ | sechzehn || Без s: не sechszehn.
+g 30 = ___ | dreißig || Единственный десяток с ß.
+m elf = 11; zwölf = 12; siebzehn = 17; siebzig = 70 || Следите за концом слова: -zehn или -zig.
+c vierundfünfzig это | 54 | 45 | 14 || vier und fünfzig: четыре и пятьдесят.
+g 12 = ___ | zwölf || Учится как отдельное слово.
+c Was kostet das? спрашивают про | цену | возраст | имя || kosten значит стоить.
+--- quiz
+c 47 это | siebenundvierzig | vierundsiebzig | siebzigvier || Семь и сорок.
+c neunzehn это | 19 | 90 | 9 || -zehn это «надцать».
+g 100 = ___ | hundert || Можно и einhundert.
+c 76 это | sechsundsiebzig | siebenundsechzig | sechzigsieben || Шесть и семьдесят.
+g 20 = ___ | zwanzig || Не zweizig.
+c achtzig это | 80 | 18 | 8 || -zig это десятки.
+m eins = 1; sechs = 6; neun = 9; null = 0 || Основа всех чисел.
+c Das kostet zwölf Euro. Сколько это стоит? | 12 € | 20 € | 2 € || zwölf это 12.
+g 17 = ___ | siebzehn || Без en: не siebenzehn.
+c Как немцы чаще диктуют телефон? | по одной цифре | по сотням | по тысячам || Так нельзя перепутать порядок.
+--- hoeren: Am Kiosk
+A: Guten Tag! Was kostet das Wasser?
+B: Zwei Euro.
+A: Und der Kaffee?
+B: Der Kaffee kostet drei Euro fünfzig.
+A: Einen Kaffee, bitte.
+B: Drei Euro fünfzig. Danke!
+? c Сколько стоит вода? | 2 € | 3 € | 3,50 € || Zwei Euro.
+? c Сколько стоит кофе? | 3,50 € | 2,50 € | 5 € || Drei Euro fünfzig.
+? c Что купили? | кофе | воду | и то и другое || Einen Kaffee, bitte.
+--- lesen: Zettel an der Tür
+Friseur Klein. Haarschnitt 25 Euro. Kinder 12 Euro. Telefon: 030 45 17 80.
+? c Сколько стоит детская стрижка? | 12 € | 25 € | 17 € || Kinder 12 Euro.
+? c Это объявление | парикмахерской | школы | кафе || Friseur это парикмахер.
+? c 25 вслух это | fünfundzwanzig | zweiundfünfzig | zwanzigfünf || Пять и двадцать.
+--- schreiben: Числа словами
+Напишите словами свой возраст и число сегодняшнего дня.
+* Ich bin … Jahre alt.
+* einundzwanzig
+words: 5-10
+--- sprechen: Мой номер
+Продиктуйте любой номер телефона по одной цифре и назовите свой возраст.
+* Meine Nummer ist …
+* Ich bin … Jahre alt.
+seconds: 20
+=== a0-04
+de: Woher kommst du?
+ru: Откуда вы
+goals: называть страну и язык; спрагать глагол sein; задавать простой вопрос
+topic: sein_haben
+--- theorie
+Глагол **sein** (быть) в русском настоящем времени мы пропускаем: «Я студент». В немецком пропускать нельзя: **Ich bin Student.**
+
+| | sein |
+|---|---|
+| ich | bin |
+| du | bist |
+| er, sie, es | ist |
+| wir | sind |
+| ihr | seid |
+| sie, Sie | sind |
+
+Откуда вы: **Ich komme aus Usbekistan.** Где живёте: **Ich wohne in Taschkent.**
+
+**aus** отвечает на вопрос «откуда», **in** на вопрос «где».
+
+В вопросе с вопросительным словом глагол остаётся вторым: **Woher kommen Sie?** Без вопросительного слова он выходит вперёд: **Sind Sie Frau Weber?**
+--- wortschatz
+kommen | | приходить, быть родом | Ich komme aus Kasachstan.
+wohnen | | жить (где) | Wir wohnen in Berlin.
+sprechen | | говорить | Ich spreche Russisch.
+Deutschland | | Германия | Berlin ist in Deutschland.
+Deutsch | | немецкий язык | Ich lerne Deutsch.
+Russisch | | русский язык | Sprechen Sie Russisch?
+woher | | откуда | Woher kommst du?
+wo | | где | Wo wohnen Sie?
+--- uebung
+c Ich ___ aus Usbekistan. | komme | kommst | kommt || ich требует окончания -e.
+c Wir ___ in Berlin. | sind | seid | bin || wir и sind.
+g Du ___ neu hier. (sein) | bist || du bist.
+g Ich komme ___ Kasachstan. | aus || aus значит «из».
+m ich = bin; du = bist; er = ist; wir = sind || Спряжение sein.
+o Woher kommen Sie? | Откуда вы? || Глагол на втором месте.
+c Ich wohne ___ Taschkent. | in | aus | nach || in отвечает на вопрос «где».
+t Я учу немецкий. | Ich lerne Deutsch. || Язык с большой буквы и без артикля.
+--- quiz
+c Sie ___ Frau Weber? Начните вопрос. | Sind | Bin | Ist || Sind Sie Frau Weber?
+g Er ___ Student. (sein) | ist || Глагол нельзя пропустить.
+c Woher? Aus | Deutschland | Deutsch | deutsch || Страна, а не язык.
+c Ihr ___ aus Polen. | seid | sind | bist || ihr seid.
+t Я живу в Берлине. | Ich wohne in Berlin. || wohnen и in.
+c Вопрос «где?» | wo | woher | wer || woher значит «откуда».
+o Ich spreche Russisch und Deutsch. | Я говорю по-русски и по-немецки. || und соединяет два языка.
+g ___ wohnen Sie? (где) | Wo || Вопросительное слово впереди.
+c Anna und Timur ___ hier. | sind | ist | seid || Двое, значит sind.
+m woher = откуда; wo = где; wer = кто; wie = как || Четыре главных вопроса.
+--- hoeren: Im Sprachkurs
+A: Hallo! Ich bin Lena. Wie heißt du?
+B: Ich heiße Aziz.
+A: Woher kommst du, Aziz?
+B: Ich komme aus Usbekistan. Und du?
+A: Ich komme aus Polen. Ich wohne in Hamburg.
+? c Откуда Азиз? | из Узбекистана | из Польши | из Гамбурга || Ich komme aus Usbekistan.
+? c Где живёт Лена? | в Гамбурге | в Польше | в Берлине || Ich wohne in Hamburg.
+? c Они говорят друг другу | «ты» | «вы» | непонятно || Wie heißt du?
+--- lesen: Mein Profil
+Ich heiße Maria. Ich bin 34 Jahre alt und komme aus Kasachstan. Ich wohne in Köln. Ich spreche Russisch, Kasachisch und ein bisschen Deutsch.
+? c Сколько Марии лет? | 34 | 43 | 24 || 34 Jahre alt.
+? c Немецкий Мария знает | немного | отлично | совсем нет || ein bisschen значит «немного».
+? c Где она живёт? | в Кёльне | в Казахстане | в Гамбурге || Ich wohne in Köln.
+--- schreiben: О себе
+Напишите, как вас зовут, откуда вы и где живёте.
+* Ich heiße …
+* Ich komme aus …
+* Ich wohne in …
+words: 9-15
+--- sprechen: Знакомство на курсах
+Представьтесь: имя, страна, город, языки.
+* Ich komme aus …
+* Ich spreche …
+seconds: 20
+=== a0-05
+de: Der, die, das
+ru: У каждого слова свой артикль
+goals: понимать, что такое род; учить слово вместе с артиклем; узнавать подсказки по окончанию
+topic: artikel
+--- theorie
+Каждое немецкое существительное принадлежит к одному из трёх родов. Род видно по артиклю, а не по смыслу.
+
+- **der** мужской: der Tisch (стол), der Löffel (ложка)
+- **die** женский: die Lampe (лампа), die Gabel (вилка)
+- **das** средний: das Buch (книга), das Messer (нож)
+
+Русский род не поможет: книга у нас «она», а у немцев das Buch, «оно».
+
+Но подсказки есть:
+
+| Окончание | Артикль | Пример |
+|---|---|---|
+| -ung, -heit, -keit, -schaft | die | die Wohnung |
+| -chen, -lein | das | das Mädchen |
+| -er, если это человек | der | der Lehrer |
+| -e | чаще всего die | die Lampe |
+
+Во множественном числе артикль у всех один: **die**. Учите слово сразу с артиклем, иначе потом придётся учить второй раз.
+--- wortschatz
+der Tisch | die Tische | стол | Der Tisch ist neu.
+die Lampe | die Lampen | лампа | Die Lampe ist schön.
+das Mädchen | die Mädchen | девочка | Das Mädchen heißt Lisa.
+der Löffel | die Löffel | ложка | Der Löffel ist hier.
+die Gabel | die Gabeln | вилка | Wo ist die Gabel?
+das Messer | die Messer | нож | Das Messer ist neu.
+die Wohnung | die Wohnungen | квартира | Die Wohnung ist groß.
+der Lehrer | die Lehrer | учитель | Der Lehrer kommt aus Bonn.
+--- uebung
+a Tisch = стол | der || Мужской род, как и в русском.
+a Lampe = лампа | die || Окончание -e: чаще всего die.
+a Mädchen = девочка | das || Всё на -chen среднего рода.
+a Wohnung = квартира | die || Всё на -ung женского рода.
+c Какой артикль во множественном числе? | die | der | das || Один на все роды.
+g ___ Buch ist neu. | Das || das Buch.
+m der = Löffel; die = Gabel; das = Messer || Ложка он, вилка она, нож оно.
+c Слово на -ung получает | die | der | das || die Wohnung, die Übung.
+--- quiz
+a Lehrer = учитель | der || Мужчина на -er: der.
+a Gabel = вилка | die || Женский род.
+a Messer = нож | das || Средний род.
+c Слово на -chen получает | das | die | der || das Mädchen, das Brötchen.
+a Schule = школа | die || Окончание -e.
+g ___ Löffel ist hier. | Der || der Löffel.
+c ___ Lampen sind schön. | Die | Der | Das || Множественное число.
+a Zeitung = газета | die || Окончание -ung.
+c Почему das Mädchen, хотя девочка она? | из-за окончания -chen | это ошибка | из-за множественного числа || Уменьшительные слова среднего рода.
+a Straße = улица | die || Окончание -e.
+--- hoeren: Was ist das?
+A: Ist das ein Löffel?
+B: Nein, das ist eine Gabel.
+A: Und wo ist das Messer?
+B: Das Messer ist hier. Und der Löffel ist da.
+? c Что показали в начале? | вилку | ложку | нож || Nein, das ist eine Gabel.
+? c Нож | нашёлся | потерялся | не нужен || Das Messer ist hier.
+? c Сколько предметов назвали? | три | два | четыре || Löffel, Gabel, Messer.
+--- lesen: Zu verkaufen
+Der Tisch ist alt, aber gut. Er kostet 20 Euro. Die Lampe ist neu. Sie kostet 15 Euro. Das Buch ist kostenlos!
+? c Сколько стоит стол? | 20 € | 15 € | ничего || Er kostet 20 Euro.
+? c Что отдают бесплатно? | книгу | лампу | стол || kostenlos значит бесплатно.
+? c Er в тексте это | der Tisch | die Lampe | das Buch || Местоимение повторяет род: der Tisch это er.
+--- schreiben: Что на столе
+Назовите три предмета вокруг вас вместе с артиклем.
+* Das ist der Tisch.
+* Das ist …
+words: 9-12
+--- sprechen: Показывайте и называйте
+Назовите вслух пять предметов с артиклем.
+* der, die или das?
+seconds: 20

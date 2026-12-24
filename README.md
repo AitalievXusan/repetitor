@@ -1,36 +1,50 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Repetitor
 
-## Getting Started
+SaaS-репетитор по немецкому: уровни A0–C2, тарифы Free и Pro, AI на Gemini 3.5 Flash-Lite, подписка через Dodo Payments в демо-режиме, админка. Полное описание продукта лежит в [SPEC.md](SPEC.md).
 
-First, run the development server:
+## Запуск
+
+Нужны Node 22+ и Postgres (подойдёт бесплатный Neon).
 
 ```bash
+npm install
+cp .env.example .env.local   # впишите DATABASE_URL
+npm run db:setup             # таблицы и уроки
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+`npm run db:setup` печатает **код владельца**. Зарегистрируйтесь на сайте, откройте `/admin/claim` и введите код: ваш аккаунт станет администратором. Код одноразовый, новый появляется при каждой сборке, пока администратора нет. На Vercel он виден в Build Logs.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Деплой на Vercel
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+Сборка сама применяет миграции и загружает уроки (`npm run build`). Обязательна только `DATABASE_URL`. Остальные переменные включают AI, оплату и почту, их список в `.env.example`. После добавления переменной нужен Redeploy.
 
-## Learn More
+**Dodo Payments.** В тестовом режиме создайте продукт-подписку «Repetitor Pro» за $20 в месяц, возьмите API-ключ и добавьте webhook `https://<домен>/api/webhooks/dodo` с событиями `subscription.*` и `refund.succeeded`. Настоящие платежи не включатся, пока не заданы сразу `DODO_PAYMENTS_ENVIRONMENT=live_mode` и `ALLOW_LIVE_PAYMENTS=true`.
 
-To learn more about Next.js, take a look at the following resources:
+## Где что лежит
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+| Папка | Что внутри |
+|---|---|
+| `content/` | Уроки простым текстом. `npm run content:check` проверяет ключи и формат |
+| `src/app/(app)` | Кабинет ученика |
+| `src/app/admin` | Админка |
+| `src/app/api` | API |
+| `src/server` | Тарифы, время, проверка ответов, AI, оплата |
+| `src/i18n/ru` | Все тексты сайта и кабинета |
+| `design/posters` | Исходники афиш. `npm run posters` снимает их в `public/posters` |
+| `tests/` | Критерии приёмки из SPEC. Нужна отдельная база: `TEST_DATABASE_URL=... npm test` |
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+Урок, исправленный в админке, больше не перезаписывается из файлов.
 
-## Deploy on Vercel
+## Чем отличается от SPEC
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+- Готово 30 уроков из 132, по пять на уровень от A0 до C1. Уроков C2 нет. Тексты B2 и C1 короче, чем запланировано.
+- Квиз дня и тест на уровень собираются из вопросов уроков. Отдельного банка заданий нет.
+- Урок считается пройденным, когда квиз сдан на 60%.
+- Аудио записано заранее открытыми голосами Piper (thorsten, kerstin), а не Gemini TTS. Ответ в голосовом разговоре читает голос браузера.
+- Email подтверждается, только если подключена почта (`RESEND_API_KEY`).
+- Без `GEMINI_API_KEY` сайт на Vercel пробует AI Gateway вашего аккаунта.
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+## Лицензии
+
+Шрифты Roboto Flex, Commissioner и Oi: SIL Open Font License, тексты в `public/fonts`. Голоса Piper `de_DE-thorsten-high` и `de_DE-kerstin-low`: CC0.

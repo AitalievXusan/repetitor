@@ -4,8 +4,16 @@
   "private": true,
   "scripts": {
     "dev": "next dev",
-    "build": "next build",
-    "start": "next start"
+    "build": "npm run db:setup && next build",
+    "start": "next start",
+    "db:setup": "tsx --env-file-if-exists=.env.local scripts/db.ts",
+    "db:generate": "drizzle-kit generate",
+    "content:check": "tsx scripts/validate-content.ts",
+    "audio:list": "tsx scripts/export-audio-list.ts",
+    "posters": "node design/posters/capture.mjs",
+    "posters:sheet": "node design/posters/capture-sheet.mjs",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run"
   },
   "dependencies": {
     "@ai-sdk/google": "^4.0.149",
@@ -37,5 +45,8 @@
     "tsx": "^4.23.16",
     "typescript": "^5",
     "vitest": "^5.1.2"
+  },
+  "engines": {
+    "node": ">=22"
   }
 }

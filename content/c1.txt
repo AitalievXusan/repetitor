@@ -1,0 +1,443 @@
+=== c1-01
+de: Interessant
+ru: Подтекст: что имели в виду на самом деле
+goals: слышать вежливую критику; читать рабочие письма между строк; смягчать собственные слова
+topic: modal_subj
+--- theorie
+На C1 важно не то, что сказано, а то, насколько говорящий в этом уверен. Немецкий показывает это модальными глаголами в **субъективном** значении.
+
+| Фраза | Уверенность |
+|---|---|
+| Er **muss** krank sein. | почти наверняка болен |
+| Er **müsste** zu Hause sein. | по идее дома |
+| Er **dürfte** krank sein. | вероятно |
+| Er **könnte** krank sein. | возможно |
+| Er **mag** krank sein, aber … | допустим, болен, но … |
+
+Два глагола передают чужие слова. **sollen**: так говорят другие. Er **soll** reich sein, говорят, он богат. **wollen**: так говорит он сам, а я не верю. Er **will** nichts gewusst haben, он утверждает, что ничего не знал.
+
+Прошедшее: глагол + Partizip II + haben/sein: Er **muss** es **gewusst haben**.
+
+Отдельный слой это слова-смягчители: **eigentlich, eher, durchaus, gewissermaßen, ein wenig**. «Das ist eher schwierig» значит «нет».
+--- wortschatz
+vermutlich | | предположительно | Er hat es vermutlich vergessen.
+durchaus | | вполне | Das ist durchaus möglich.
+andeuten | | намекать | Sie hat es nur angedeutet.
+der Unterton | die Untertöne | подтекст, нотка | Ein ironischer Unterton.
+zwischen den Zeilen lesen | | читать между строк | Man muss zwischen den Zeilen lesen.
+unmissverständlich | | недвусмысленно | Er lehnte unmissverständlich ab.
+beschönigen | | приукрашивать | Da gibt es nichts zu beschönigen.
+die Zurückhaltung | die Zurückhaltungen | сдержанность | Mit Zurückhaltung reagieren.
+--- uebung
+c Er ___ krank sein, ich habe ihn heute nicht gesehen. (вероятно) | dürfte | darf | dürfe || Предположение: dürfte.
+c «Er will den Film nicht gesehen haben» значит | он утверждает, а я сомневаюсь | он не хочет смотреть | он не посмотрит || Субъективное wollen.
+c Говорят, она очень богата: | Sie soll sehr reich sein. | Sie will sehr reich sein. | Sie muss sehr reich sein. || sollen: слухи.
+g Er muss es gewusst ___. (прошедшее) | haben || Partizip II + haben.
+c Что увереннее? | Das muss stimmen. | Das könnte stimmen. | Das dürfte stimmen. || müssen почти не оставляет сомнений.
+c «Das ist eher schwierig» в ответ на просьбу | отказ | согласие | просьба объяснить || Мягкое «нет».
+o Sie mag recht haben, aber der Ton war falsch. | Возможно, она права, но тон был неуместным. || mögen: уступка.
+t Он, должно быть, забыл. | Er muss es vergessen haben. / Er muss das vergessen haben. / Er wird es vergessen haben. || Уверенное предположение о прошлом.
+--- quiz
+c Sie ___ zu Hause sein, das Licht brennt. (почти уверен) | muss | soll | will || Вывод по признаку.
+c Der Politiker will davon nichts gewusst haben. Автор | сомневается в его словах | верит ему | цитирует закон || wollen с недоверием.
+g Er ___ in Wien leben, habe ich gehört. (sollen) | soll || Слухи.
+c Es ___ so um die zwanzig Leute gewesen sein. | dürften | dürfen | durften || Предположение о количестве.
+c «Ihr Vorschlag ist durchaus interessant» в письме часто означает | вряд ли примут | уже приняли | в восторге || Сдержанная похвала.
+g Der Zug ___ jeden Moment kommen. (по идее, müssen) | müsste || müsste: по расчёту должен.
+c Er mag klug sein, ___ | aber freundlich ist er nicht. | weil er liest. | dass er klug ist. || mögen + aber.
+c andeuten | намекать | приказывать | доказывать || Сказать не прямо.
+c Они, наверное, уже уехали: | Sie dürften schon abgefahren sein. | Sie dürfen schon abfahren. | Sie sollten abgefahren haben. || abfahren с sein.
+c Что из этого прямой отказ? | Das kommt nicht in Frage. | Da müsste man mal schauen. | Das wäre eher schwierig. || Остальные отказывают вежливо.
+--- hoeren: Das Feedbackgespräch
+A: Herr Tashev, danke, dass Sie sich die Zeit nehmen. Ich habe Ihren Entwurf gelesen. Er ist, sagen wir mal, sehr ausführlich.
+B: Danke!
+A: Das war, nun ja, eher eine Beobachtung. Man könnte an der einen oder anderen Stelle vielleicht darüber nachdenken, ob wirklich alle sechzig Seiten nötig sind.
+B: Verstehe. Soll ich etwas kürzen?
+A: Das wäre durchaus eine Möglichkeit.
+B: Fünf Seiten?
+A: Ich dachte eher in die andere Richtung.
+B: Fünf Seiten sollen übrig bleiben?
+A: Ich will Ihnen da nichts vorschreiben. Aber der Kunde dürfte ein beschäftigter Mensch sein.
+B: Darf ich ehrlich sein? Ich komme aus einem Land, in dem der Chef sagt: Das ist schlecht, mach es neu. Bei Ihnen brauche ich nach jedem Gespräch eine Stunde, um herauszufinden, ob ich gelobt oder entlassen wurde.
+A: Oh. Und was glauben Sie gerade?
+B: Dass der Text schlecht ist und ich ihn neu machen soll.
+A: Nun, so würde ich das nicht formulieren.
+B: Aber es stimmt.
+A: Es stimmt. Bis Freitag, wenn es Ihnen nichts ausmacht.
+B: Es macht mir etwas aus, aber ich mache es trotzdem.
+A: Sehen Sie, jetzt klingen Sie schon wie ein Einheimischer.
+? c Что на самом деле значило «sehr ausführlich»? | слишком длинно | отлично | непонятно || eher eine Beobachtung.
+? c Сколько страниц хочет видеть начальница? | около пяти | шестьдесят | пятьдесят пять || in die andere Richtung.
+? c Почему в конце она говорит «wie ein Einheimischer»? | он тоже ответил с подтекстом | у него нет акцента | он опоздал || Он выразил недовольство вежливо.
+--- lesen: Kleines Wörterbuch der höflichen Vernichtung
+Wer neu in einem deutschen Büro anfängt, versteht zunächst jedes Wort und trotzdem nichts. „Mit freundlichen Grüßen“ kann ein Gruß sein. Steht davor aber „Wie bereits in meiner letzten E-Mail erwähnt“, handelt es sich um eine Kriegserklärung mit Umlaut.
+Sprachwissenschaftlerin Heike Aumüller hat fünfhundert dienstliche E-Mails untersucht und eine Rangliste des Unmuts erstellt. Platz drei: „Vielleicht ist meine Nachricht untergegangen.“ Der Absender weiß genau, dass sie nicht untergegangen ist. Platz zwei: „Ich habe Frau Dr. Möller mal in Kopie genommen.“ Das „mal“ soll beiläufig wirken, als sei der Finger auf der Tastatur ausgerutscht. Platz eins geht an ein einziges Wort: „Interessant.“ Es dürfte, so Aumüller, das vernichtendste Urteil der deutschen Bürosprache sein, gerade weil man ihm nichts nachweisen könne.
+Woher kommt diese Scheu vor dem offenen Wort in einem Land, dem man doch Direktheit nachsagt? Aumüller sieht darin keinen Widerspruch. In der Sache sei man durchaus direkt, im Ärger aber nicht. Wer sich ärgere, wolle nicht unprofessionell erscheinen und flüchte sich in die Grammatik. Je mehr Konjunktive ein Satz enthalte, desto kälter sei das Zimmer, in dem er geschrieben wurde.
+Neuankömmlingen rät sie, im Zweifel nachzufragen: „Wie meinen Sie das?“ Diese vier Wörter müssten eigentlich jedem Arbeitsvertrag beiliegen. Sie habe selbst einmal einen Aufsatz mit dem Vermerk „interessant“ zurückbekommen und zwei Wochen nicht geschlafen. Der Gutachter war Schwede. Er hatte es wirklich interessant gefunden.
+? c Что означает «Wie bereits erwähnt» в начале письма? | отправитель раздражён | отправитель забывчив | это формальность || eine Kriegserklärung mit Umlaut.
+? c Почему слово «interessant» опаснее всего? | его нельзя уличить в грубости | оно длинное | оно иностранное || weil man ihm nichts nachweisen könne.
+? c В чём ирония финала? | рецензент говорил искренне | рецензент был груб | статью потеряли || Er hatte es wirklich interessant gefunden.
+--- schreiben: Вежливый разгром
+Коллега прислал слабую презентацию. Напишите отзыв: по существу честно, по форме безупречно.
+* Man könnte überlegen, ob …
+* Das dürfte …
+* eher, durchaus, gewissermaßen
+words: 160-230
+--- sprechen: Как вы это поняли?
+Начальник написал «Interessanter Ansatz». Рассудите вслух, что он мог иметь в виду, и подготовьте ответ.
+* Er dürfte damit meinen, dass …
+* Es könnte aber auch sein, dass …
+seconds: 120
+=== c1-02
+de: Die Zunahme der Komplexität
+ru: Nominalstil: стиль существительных
+goals: читать научные тексты; переводить глаголы в существительные и обратно; понимать, когда это лишнее
+topic: nominalstil
+--- theorie
+Научный и деловой немецкий прячет действие в существительное. **Verbalstil**: Weil die Preise steigen, sparen die Menschen. **Nominalstil**: Aufgrund **des Anstiegs der Preise** sparen die Menschen.
+
+Как это делают: глагол становится существительным, его подлежащее или дополнение уходит в **Genitiv**, а союз превращается в предлог.
+
+| Союз | Предлог |
+|---|---|
+| weil | wegen, aufgrund + Gen. |
+| obwohl | trotz + Gen. |
+| wenn (условие) | bei + Dat. |
+| nachdem | nach + Dat. |
+| bevor | vor + Dat. |
+| während | während + Gen. |
+| damit, um … zu | zu + Dat. |
+| indem | durch + Akk. |
+
+Nachdem man den Vertrag unterschrieben hat → **Nach Unterzeichnung des Vertrags**.
+
+Стиль экономит место и звучит безлично. Но три Genitiv подряд читать невозможно. Хороший автор чередует: существительное для сжатия, глагол для ясности.
+--- wortschatz
+der Anstieg | die Anstiege | рост | Der Anstieg der Mieten.
+aufgrund (Gen.) | | вследствие | Aufgrund des Wetters.
+die Zunahme | die Zunahmen | увеличение | Eine Zunahme um zehn Prozent.
+die Maßnahme | die Maßnahmen | мера | Maßnahmen ergreifen.
+umsetzen | | осуществлять | Den Plan umsetzen.
+die Voraussetzung | die Voraussetzungen | предпосылка, условие | Unter dieser Voraussetzung.
+hinsichtlich (Gen.) | | относительно | Hinsichtlich der Kosten.
+die Folge | die Folgen | последствие | Die Folgen sind unklar.
+--- uebung
+c Weil es regnet = | Aufgrund des Regens | Trotz des Regens | Durch dem Regen || Причина: aufgrund + Genitiv.
+c Obwohl er krank war = | Trotz seiner Krankheit | Wegen seiner Krankheit | Bei seiner Krankheit || Уступка: trotz.
+g Nach ___ Unterzeichnung des Vertrags (артикль) | der || nach с Dativ: der.
+c Wenn es brennt = | Bei Feuer | Trotz Feuer | Zu Feuer || Условие: bei.
+c Um die Qualität zu verbessern = | Zur Verbesserung der Qualität | Durch Verbesserung die Qualität | Bei der Verbesserung Qualität || Цель: zu.
+m steigen = der Anstieg; verlieren = der Verlust; entscheiden = die Entscheidung; ankommen = die Ankunft || Глагол и его существительное.
+g trotz des schlecht___ Wetters (окончание) | en || Genitiv: -en.
+o Vor der Abreise muss das Zimmer bezahlt werden. | До отъезда номер нужно оплатить. || Глагол второй.
+--- quiz
+c Nachdem sie angekommen waren = | Nach ihrer Ankunft | Vor ihrer Ankunft | Bei ihrer Ankunft || nachdem: nach.
+c Wegen ___ Streiks fallen Züge aus. | des | dem | den || wegen с Genitiv.
+g Durch d___ Senkung der Steuern (артикль, окончание) | ie || durch с Akkusativ: die Senkung.
+c Während er studierte = | Während seines Studiums | Bei seinem Studieren | Nach seinem Studium || während с Genitiv.
+c Что читается легче? | Die Preise steigen, weil Öl teurer wird. | Der Anstieg der Preise aufgrund der Verteuerung des Öls. | Der Preisanstieg infolge der Ölverteuerung. || Глаголы яснее.
+c Nominalstil уместен в | научной статье | записке другу | сказке || Сжатый письменный стиль.
+g Die Folgen d___ Klimawandels (артикль, окончание) | es || der Klimawandel, Genitiv des.
+c Bevor man das Gerät benutzt = | Vor Benutzung des Geräts | Nach Benutzung des Geräts | Trotz Benutzung des Geräts || bevor: vor.
+c Maßnahmen ___ | ergreifen | stellen | spielen || Устойчивое сочетание.
+c Indem man übt = | Durch Übung | Trotz Übung | Zur Übung || Способ: durch.
+--- hoeren: Die Rede, die niemand verstand
+A: Und, wie war die Tagung?
+B: Der Hauptredner sprach fünfundvierzig Minuten über „die Notwendigkeit der Berücksichtigung der Bedürfnisse der Nutzer bei der Gestaltung digitaler Angebote“.
+A: Und was hat er damit gemeint?
+B: Dass man die Leute fragen soll, bevor man eine App baut.
+A: Das hätte er auch sagen können.
+B: Dann wäre er nach neun Sekunden fertig gewesen.
+A: Hat niemand gelacht?
+B: Im Gegenteil, alle haben mitgeschrieben. Danach gab es eine Diskussion „zur Vertiefung der angesprochenen Aspekte“. Eine Studentin stand auf und fragte: „Können Sie ein Beispiel geben?“
+A: Und?
+B: Lange Stille. Dann sagte er etwas Erstaunliches: „Meine Mutter ist achtzig und kann ihre Bankgeschäfte nicht mehr erledigen, weil die Filiale geschlossen wurde und sie die App nicht versteht. Darüber wollte ich eigentlich sprechen.“
+A: Warum hat er das nicht getan?
+B: Genau das hat ihn die Studentin auch gefragt. Er meinte, er habe Angst gehabt, nicht wissenschaftlich genug zu klingen.
+A: Und dann?
+B: Dann hat er das Manuskript weggelegt und noch zehn Minuten frei gesprochen. Es waren die einzigen zehn Minuten, an die ich mich erinnere.
+? c О чём на самом деле был доклад? | нужно спрашивать пользователей | о рекламе | об истории банков || dass man die Leute fragen soll.
+? c Почему он не говорил просто? | боялся звучать ненаучно | не знал темы | ему запретили || nicht wissenschaftlich genug.
+? c Что изменило ситуацию? | просьба студентки привести пример | конец времени | отказ микрофона || Können Sie ein Beispiel geben?
+--- lesen: Verstehen Sie Amt?
+Der Satz „Bei Nichtvorhandensein eines Nachweises erfolgt eine Ablehnung des Antrags“ besteht aus neun Wörtern, enthält aber keinen einzigen Menschen. Niemand prüft, niemand lehnt ab, niemand ist enttäuscht. Es „erfolgt“ etwas. Der Nominalstil ist, wenn man so will, die Grammatik der Unzuständigkeit.
+Seit einigen Jahren bemühen sich deutsche Behörden um eine Vereinfachung ihrer Sprache. Die Stadt Hannover etwa ließ ihre Musterbriefe überarbeiten. Aus „Inanspruchnahme der Möglichkeit einer telefonischen Rücksprache“ wurde „Rufen Sie uns an“. Der Erfolg war messbar: Die Zahl der Rückfragen sank innerhalb eines Jahres um fast ein Drittel, und mit ihr der Ärger auf beiden Seiten des Schalters.
+Dennoch gibt es Widerstand. Juristinnen weisen darauf hin, dass die Verkürzung eines Satzes nicht selten den Verlust einer Bedeutung zur Folge habe. Wo früher „die Vorlage eines gültigen, mit Lichtbild versehenen Ausweisdokuments“ verlangt wurde, steht nun „Bringen Sie Ihren Ausweis mit“. Was aber, wenn der Ausweis abgelaufen ist? Präzision, so das Argument, sei auch eine Form der Höflichkeit, denn sie erspare den zweiten Weg.
+Vermutlich liegt die Lösung in der Reihenfolge. Erst der verständliche Satz, dann, für alle, die es genau wissen müssen, das Kleingedruckte. Eine Sachbearbeiterin in Hannover formuliert es noch einfacher: „Ich lese jeden Brief meiner Schwiegermutter vor. Wenn sie fragt, was ich eigentlich will, schreibe ich ihn neu.“ Ihre Briefe gelten inzwischen als vorbildlich. Die Schwiegermutter hat vom Amt dafür noch keine Rückmeldung erhalten.
+? c Почему автор называет этот стиль «грамматикой неответственности»? | в предложении исчезают люди | он устарел | его любят юристы || enthält keinen einzigen Menschen.
+? c Аргумент против упрощения | теряется точность | это дорого | письма длиннее || den Verlust einer Bedeutung zur Folge.
+? c Как проверяет свои письма сотрудница? | читает свекрови | отдаёт юристу | считает слова || Ich lese jeden Brief meiner Schwiegermutter vor.
+--- schreiben: Два стиля
+Опишите последствия удалённой работы. Первый абзац в Nominalstil, второй о том же для обычного читателя.
+* aufgrund, infolge, hinsichtlich
+* die Zunahme, der Rückgang
+words: 160-230
+--- sprechen: Переведите профессора
+Объясните простыми словами: «die Notwendigkeit der Senkung des Energieverbrauchs infolge steigender Preise».
+* Das bedeutet: …
+* weil …, müssen wir …
+seconds: 120
+=== c1-03
+de: Der längst fällige Satz
+ru: Распространённые определения и связность текста
+goals: разворачивать длинные определения; связывать абзацы; управлять вниманием читателя
+topic: partizip
+--- theorie
+Распространённое определение умещает целое предложение между артиклем и существительным:
+
+die **trotz heftiger Kritik der Anwohner im Mai begonnenen** Bauarbeiten
+
+Разбирают в три шага: 1) артикль **die**, 2) существительное **Bauarbeiten**, 3) всё между ними с конца: начатые → в мае → несмотря на критику жителей.
+
+Особый случай это **zu + Partizip I**: das **zu lösende** Problem, проблема, которую нужно решить. По смыслу это пассив с «нужно» или «можно».
+
+Чтобы текст не рассыпался, абзацы связывают:
+
+| Функция | Средства |
+|---|---|
+| добавить | darüber hinaus, zudem, ferner |
+| противопоставить | hingegen, dagegen, wohingegen |
+| уступить | gleichwohl, dennoch, nichtsdestotrotz |
+| вывести | folglich, demnach, somit |
+| уточнить | das heißt, genauer gesagt, insofern |
+
+**hingegen** стоит не в начале, а после первого члена: Der Norden **hingegen** blieb ruhig.
+--- wortschatz
+fällig | | назревший, подлежащий сроку | Eine längst fällige Reform.
+der Anwohner | die Anwohner | местный житель | Die Anwohner protestieren.
+gleichwohl | | тем не менее | Gleichwohl bleibt ein Problem.
+hingegen | | напротив, же | Ihr Bruder hingegen schwieg.
+demnach | | следовательно | Demnach war er unschuldig.
+darüber hinaus | | сверх того | Darüber hinaus fehlt das Geld.
+erheblich | | значительный | Ein erheblicher Unterschied.
+der Sachverhalt | die Sachverhalte | обстоятельства дела | Ein komplizierter Sachverhalt.
+--- uebung
+c das zu lösende Problem = | проблема, которую нужно решить | решённая проблема | проблема, которая решает || zu + Partizip I.
+c die im Mai begonnenen Arbeiten = Arbeiten, | die im Mai begonnen haben | die im Mai beginnen | die den Mai begonnen || Partizip II.
+g ein kaum zu überseh___ Fehler (окончание причастия целиком: Partizip I + -er) | ender || übersehen + d + er.
+c Der Norden war arm, der Süden ___ reich. | hingegen | folglich | zudem || Противопоставление.
+c Er hatte kein Geld. ___ kaufte er das Haus. | Gleichwohl | Folglich | Demnach || Уступка.
+c Следствие вводит | somit | dennoch | hingegen || Вывод.
+o die von der Regierung lange verschwiegenen Zahlen | цифры, которые правительство долго замалчивало || Читаем с конца.
+m zudem = кроме того; folglich = следовательно; dennoch = тем не менее; hingegen = напротив || Функции связок.
+--- quiz
+c die zu bezahlende Rechnung | счёт, который надо оплатить | оплаченный счёт | счёт, который платит || Долженствование.
+c ___ ist die Methode teuer, ___ dauert sie lange. | Zum einen, zum anderen | Folglich, somit | Weder, als auch || Два довода.
+g die seit Jahren steigend___ Kosten (окончание) | en || После die во множественном.
+c Развернуть: das kaum zu glaubende Ergebnis | das Ergebnis, das man kaum glauben kann | das Ergebnis, das kaum glaubt | das Ergebnis, das geglaubt hat || zu + Partizip I: «можно».
+c Где правильно стоит hingegen? | Mein Bruder hingegen lachte. | Hingegen mein Bruder lachte. | Mein hingegen Bruder lachte. || После первого члена.
+c «Er war müde. Dennoch arbeitete er weiter.» dennoch = | trotzdem | deshalb | außerdem || Уступка.
+g die von niemandem erwartet___ Wendung (окончание) | e || Единственное после die: -e.
+c Абзац с выводом начнёт | Demnach | Darüber hinaus | Hingegen || Вывод из сказанного.
+c erheblich | значительный | наследственный | лёгкий || Книжный синоним groß.
+c Что не нужно делать с длинными определениями? | ставить их по три в каждую фразу | читать с конца | превращать в придаточные || Меру никто не отменял.
+--- hoeren: Der Lektor
+A: Frau Nazarova, ich habe Ihr Manuskript gelesen. Zweimal.
+B: War es so gut?
+A: Beim ersten Mal habe ich den ersten Satz nicht verstanden. Darf ich? „Die durch die infolge der Krise notwendig gewordenen Sparmaßnahmen verursachten Schwierigkeiten …“
+B: Grammatisch ist der Satz richtig!
+A: Grammatisch ist er tadellos. Er ist wie ein Koffer, den Sie so voll gepackt haben, dass man ihn nicht mehr tragen kann.
+B: In meinen Seminaren hat man mir gesagt, so schreibe man wissenschaftlich.
+A: Man kann so schreiben. Man sollte es sich aber, sagen wir, einmal pro Seite erlauben. Darüber hinaus fehlt mir etwas anderes. Zwischen Ihrem zweiten und dritten Absatz ist ein Loch. Sie springen vom Problem zur Lösung.
+B: Das ist doch klar, wie das zusammenhängt.
+A: Für Sie. Der Leser hingegen steht am Rand und schaut hinunter. Bauen Sie ihm eine Brücke. Ein „folglich“, ein „gleichwohl“, notfalls ein ganzer Satz.
+B: Und dann drucken Sie es?
+A: Dann lese ich es ein drittes Mal.
+B: Ist das ein gutes Zeichen?
+A: Frau Nazarova, die meisten lese ich nicht einmal ein erstes Mal zu Ende.
+? c С чем редактор сравнивает предложение? | с переполненным чемоданом | с мостом | с дырой || wie ein Koffer.
+? c Чего не хватает между абзацами? | связи | цифр | цитат || ist ein Loch.
+? c Как понять последнюю фразу? | это похвала | это отказ | это угроза || Большинство рукописей он не дочитывает.
+--- lesen: Die Rückkehr der Bänke
+Die in den neunziger Jahren aus vielen Innenstädten verschwundenen Sitzbänke kehren zurück. Was nach einer Kleinigkeit klingt, ist das Ergebnis einer jahrelang geführten, zeitweise erbitterten Auseinandersetzung darüber, wem der öffentliche Raum gehört.
+Entfernt worden waren die Bänke seinerzeit mit dem Argument, sie zögen Menschen an, die man im Stadtbild lieber nicht sehen wollte. An ihre Stelle traten sogenannte Anlehnhilfen: schräge, bewusst unbequem gestaltete Stangen, auf denen niemand länger als vier Minuten verweilt. Die gewünschte Wirkung blieb nicht aus. Zugleich verschwanden jedoch auch jene, um die es nie gegangen war: ältere Menschen, Eltern mit kleinen Kindern, Leute, die einfach einen Apfel essen wollten.
+Eine 2023 in Augsburg durchgeführte Untersuchung machte die Folgen sichtbar. Straßen ohne Sitzgelegenheiten wurden von über Siebzigjährigen um vierzig Prozent seltener aufgesucht. Die ansässigen Geschäfte verloren somit ausgerechnet jene Kundschaft, die Zeit und nicht selten auch Geld hat. Der Einzelhandel, einst treibende Kraft der Entfernung, fordert nun das Gegenteil.
+Gleichwohl wäre es voreilig, von einem Umdenken zu sprechen. Viele der neu aufgestellten Bänke verfügen über mittig angebrachte Armlehnen, die offiziell das Aufstehen erleichtern, inoffiziell hingegen das Liegen verhindern. Die eigentlich zu beantwortende Frage bleibt demnach offen: ob eine Stadt ein Ort ist, an dem man sein darf, oder lediglich einer, durch den man geht.
+Auf einer der Augsburger Bänke klebt seit dem Frühjahr ein handgeschriebener Zettel: „Bitte Platz nehmen. Es kostet nichts.“
+? c Почему скамейки убрали? | чтобы отпугнуть нежелательных людей | не было денег | ради парковки || Menschen, die man lieber nicht sehen wollte.
+? c Кто теперь требует их вернуть? | торговцы | полиция | школьники || Der Einzelhandel fordert nun das Gegenteil.
+? c Зачем подлокотник посередине на самом деле? | чтобы не лежали | для красоты | для колясок || das Liegen verhindern.
+--- schreiben: Мост между абзацами
+Напишите колонку о том, как изменился ваш город. Не меньше пяти связок и двух распространённых определений.
+* darüber hinaus, gleichwohl, demnach
+* die einst …, heute … Straße
+words: 160-230
+--- sprechen: Мини-доклад
+Выступите на две минуты: проблема, аргумент, возражение, вывод. Обозначайте переходы вслух.
+* zum einen … zum anderen …
+* folglich …
+seconds: 120
+=== c1-04
+de: Trotz allem: der Genitiv lebt
+ru: Genitiv и книжные предлоги
+goals: выбирать падеж осознанно; понимать, что книжно, а что разговорно; писать официально
+topic: genitiv
+--- theorie
+Слухи о смерти Genitiv преувеличены. В речи его теснит Dativ, в письме он правит.
+
+Предлоги с Genitiv: **wegen, trotz, während, (an)statt, innerhalb, außerhalb, aufgrund, anlässlich, angesichts, mithilfe, zugunsten, mangels, seitens, anhand**.
+
+Есть глаголы с Genitiv, почти все из суда и книг: **sich einer Sache bewusst sein** (осознавать), **bedürfen** (нуждаться), **gedenken** (чтить память), **sich enthalten** (воздержаться), jemanden **eines Verbrechens beschuldigen** (обвинить).
+
+И застывшие обороты: **eines Tages** (однажды), **meines Erachtens** (по моему мнению), **schweren Herzens** (скрепя сердце), **guten Mutes** (в добром расположении), **letzten Endes** (в конечном счёте).
+
+Разговорное «wegen dem Regen» на письме исправят на **wegen des Regens**. А вот **trotz allem** и **wegen mir** слышно повсюду, и это норма.
+
+Отсюда название известной книги: «Der Dativ ist dem Genitiv sein Tod».
+--- wortschatz
+angesichts (Gen.) | | ввиду, перед лицом | Angesichts der Lage …
+anlässlich (Gen.) | | по случаю | Anlässlich des Jubiläums.
+bedürfen (Gen.) | | нуждаться | Das bedarf einer Erklärung.
+sich bewusst sein (Gen.) | | осознавать | Ich bin mir der Gefahr bewusst.
+meines Erachtens | | по моему мнению | Meines Erachtens ist das falsch.
+mangels (Gen.) | | за недостатком | Mangels Beweisen freigesprochen.
+zugunsten (Gen.) | | в пользу | Zugunsten der Kinder.
+schweren Herzens | | скрепя сердце | Schweren Herzens sagte er ab.
+--- uebung
+c wegen ___ schlechten Wetters | des | dem | der || wegen с Genitiv.
+c Das bedarf ___ Erklärung. | einer | eine | einem || bedürfen с Genitiv.
+g innerhalb ein___ Woche (окончание) | er || die Woche, Genitiv einer.
+c Скрепя сердце | schweren Herzens | schwerem Herzen | schweres Herz || Застывший Genitiv.
+c Ich bin mir ___ Risikos bewusst. | des | dem | das || sich bewusst sein с Genitiv.
+g mein___ Erachtens (окончание) | es || meines Erachtens.
+c anlässlich ___ Geburtstags | seines | seinem | seinen || anlässlich с Genitiv.
+o Eines Tages stand er wieder vor der Tür. | Однажды он снова стоял у двери. || eines Tages: один день.
+--- quiz
+c trotz ___ Verspätung | der | die | den || trotz с Genitiv.
+g angesichts d___ Lage (артикль, окончание) | er || die Lage, Genitiv der.
+c На письме правильно | wegen des Lärms | wegen den Lärm | wegen dem Lärm || Норма письменного языка.
+c Man beschuldigt ihn ___ Diebstahls. | des | dem | den || beschuldigen + Genitiv.
+c «letzten Endes» | в конечном счёте | в последний день | без конца || Застывший оборот.
+g Sie enthielt sich d___ Stimme. (артикль, окончание) | er || sich der Stimme enthalten.
+c Mangels Beweisen wurde er freigesprochen. Почему? | не хватило доказательств | он признался | суд закрыт || mangels: из-за нехватки.
+c zugunsten | в пользу | вместо | вопреки || От Gunst, благосклонность.
+c Что звучит разговорно? | wegen dem Auto | aufgrund des Autos | wegen des Autos || Dativ после wegen.
+c «Der Dativ ist dem Genitiv sein Tod» смешно, потому что | фраза сама убивает Genitiv | это цитата Гёте | здесь нет глагола || Правильно было бы des Genitivs Tod.
+--- hoeren: Die Grabrede für den Genitiv
+A: Liebe Trauergemeinde, wir haben uns heute versammelt, um des Genitivs zu gedenken.
+B: Entschuldigung. Ich bin noch da.
+A: Bitte?
+B: Hier hinten. Wegen des schlechten Wetters etwas verspätet.
+A: Aber laut Medien sind Sie seit 2004 tot!
+B: Angesichts der Umstände geht es mir recht gut. In der Umgangssprache, zugegeben, werde ich seltener eingeladen. Aber gehen Sie einmal auf ein Amt. Oder lesen Sie einen Beipackzettel. Außerhalb der Kneipe bin ich gefragter denn je.
+A: Und der Dativ?
+B: Ein netter Kerl. Hilft jedem, dankt jedem, steht jedem nahe. Letzten Endes fehlt es ihm aber an Eleganz. Sagen Sie einmal „schweren Herzens“ im Dativ.
+A: „Mit schwerem Herzen.“
+B: Na gut. Das war nicht schlecht. „Eines Tages“?
+A: „An einem Tag.“
+B: Sehen Sie! Klingt wie ein Zahnarzttermin. Mit „eines Tages“ beginnt ein Märchen.
+A: Und was machen wir jetzt mit den ganzen Blumen?
+B: Legen Sie sie dem Präteritum hin. Es sah heute Morgen ziemlich blass aus.
+? c Где Genitiv «востребован как никогда»? | в ведомствах и инструкциях | в пивной | в чатах || Außerhalb der Kneipe.
+? c Чего, по его словам, не хватает Dativ? | элегантности | друзей | правил || fehlt es ihm an Eleganz.
+? c Кто следующий «в опасности»? | Präteritum | Dativ | Akkusativ || Es sah ziemlich blass aus.
+--- lesen: Wer entscheidet, was richtig ist?
+Anders als das Französische kennt das Deutsche keine Akademie, die über die Sprache wacht. Es gibt den Duden, einen Rat für Rechtschreibung und achtzig Millionen Menschen, die einander korrigieren. Angesichts dessen ist es erstaunlich, wie hartnäckig sich der Glaube hält, irgendwo müsse eine Instanz existieren, die mithilfe eines Stempels zwischen richtig und falsch unterscheide.
+Tatsächlich beschreibt der Duden, was geschrieben wird, und schreibt es nicht vor. Wird eine Form lange genug von genügend Menschen verwendet, so findet sie eines Tages Aufnahme, zunächst mit dem Vermerk „umgangssprachlich“, der später stillschweigend entfällt. „Wegen dem“ hat diesen Weg zur Hälfte zurückgelegt. Seitens der Sprachpfleger wird das als Untergang gedeutet. Der Sprachhistorikerin Miriam Voss zufolge handelt es sich hingegen um den Normalzustand: „Hätte sich nie jemand geirrt, sprächen wir heute Althochdeutsch.“
+Voss plädiert gleichwohl nicht für Beliebigkeit. Wer ein Bewerbungsschreiben verfasse, müsse sich der Wirkung seiner Fälle bewusst sein. Nicht, weil der Genitiv klüger mache, sondern weil andere ihn dafür halten. Sprache sei letzten Endes Kleidung: Man könne im Bademantel zur Bank gehen, solle sich dann aber nicht wundern.
+Lernenden, die an der deutschen Grammatik zu verzweifeln drohen, bietet diese Sicht einen gewissen Trost. Auch Muttersprachler zögern bei „innerhalb zwei Monaten“ und „innerhalb zweier Monate“. Der Unterschied besteht meines Erachtens lediglich darin, dass sie dabei nicht rot werden.
+? c Что делает Duden? | описывает употребление | издаёт законы | хранит старые слова || beschreibt, was geschrieben wird.
+? c Как Фосс относится к ошибкам? | это двигатель изменений | это конец языка | их нужно запретить || sprächen wir heute Althochdeutsch.
+? c Зачем тогда следить за падежами? | по ним судят о человеке | иначе не поймут | так велит закон || weil andere ihn dafür halten.
+--- schreiben: Официальный отказ
+Откажитесь от приглашения на юбилей фирмы. Не меньше пяти форм Genitiv.
+* anlässlich, aufgrund, schweren Herzens
+* meines Erachtens
+words: 160-230
+--- sprechen: Норма или живой язык
+Нужно ли исправлять «wegen dem»? Займите позицию и защитите её.
+* meines Erachtens
+* letzten Endes
+seconds: 120
+=== c1-05
+de: Von Wortungetümen
+ru: Как собирать и разбирать слова
+goals: понимать незнакомые слова по частям; пользоваться приставками; создавать собственные
+topic: wortbildung
+--- theorie
+Немецкое слово это конструктор. **Последняя часть главная**: она задаёт род и смысл, остальные её уточняют. Die **Haus**tür это дверь дома, а das Tür**haus** было бы домом для дверей.
+
+Между частями часто вставляют **-s-, -n-, -es-**: Arbeit**s**platz, Sonne**n**brille. После -ung, -heit, -keit, -schaft, -tion **s** стоит всегда: Wohnung**s**markt.
+
+Неотделяемые приставки меняют смысл глагола:
+
+| Приставка | Идея | Пример |
+|---|---|---|
+| ver- | ошибка, исчезновение, превращение | sich verlaufen, verschwinden, verdeutschen |
+| zer- | разрушение | zerreißen |
+| er- | результат | erarbeiten, erfrieren |
+| ent- | удаление, начало | entfernen, entstehen |
+| be- | направленность на предмет | beantworten, bekochen |
+| miss- | неудача | missverstehen |
+
+**sich ver-** почти всегда промах: sich versprechen (оговориться), sich verrechnen, sich verlieben.
+
+Суффиксы прилагательных: **-bar** можно (trinkbar), **-los** без (arbeitslos), **-haft** подобно (märchenhaft).
+--- wortschatz
+zusammensetzen | | составлять | Das Wort setzt sich zusammen aus …
+die Silbe | die Silben | слог | Ein Wort mit acht Silben.
+sich versprechen | | оговориться | Entschuldigung, ich habe mich versprochen.
+missverstehen | | понять неправильно | Du hast mich missverstanden.
+zerreißen | | разорвать | Sie zerriss den Brief.
+entstehen | | возникать | Wie entstehen Wörter?
+unverzichtbar | | незаменимый | Kaffee ist unverzichtbar.
+das Ungetüm | die Ungetüme | чудище | Ein Wortungetüm.
+--- uebung
+a Haustür = дверь дома | die || Род даёт последнее слово: die Tür.
+a Fingerhut = напёрсток | der || der Hut.
+c Wohnung + Markt = | Wohnungsmarkt | Wohnungmarkt | Wohnungenmarkt || После -ung всегда -s-.
+c sich verlaufen | заблудиться | убежать | разбежаться || ver-: ошибка.
+c Er hat den Brief ___. | zerrissen | verrissen | entrissen || zer-: на куски.
+m ver- = промах; zer- = разрушение; ent- = удаление; miss- = неудача || Идеи приставок.
+g Das Wasser ist trink___. (можно пить) | bar || -bar: возможно.
+c unverzichtbar: то, без чего | нельзя обойтись | можно обойтись | легче жить || verzichten auf: отказываться от.
+--- quiz
+a Krankenversicherungskarte = страховая карта | die || die Karte.
+c Handschuh дословно | обувь для руки | рука в сапоге | ручная кожа || der Schuh: ботинок.
+c Ich habe mich ___, ich meinte Dienstag. | versprochen | besprochen | entsprochen || Оговорка.
+c Bus + Haltestelle + Schild. Какой род? | das | die | der || das Schild.
+g Arbeit___platz (соединительный звук) | s || Arbeitsplatz.
+c Der Schnee ist geschmolzen, die Rosen sind ___. | erfroren | gefroren | zerfroren || er-: до конца.
+c arbeitslos | безработный | трудолюбивый | рабочий || -los: без.
+c Die Idee ist gerade erst ___. | entstanden | verstanden | bestanden || entstehen: возникнуть.
+c kinderlos и kindisch | бездетный и ребячливый | детский и детсадовский | многодетный и юный || -los и -isch.
+c Donaudampfschifffahrtsgesellschaft это | общество | корабль | река || Последняя часть: Gesellschaft.
+--- hoeren: Das längste Wort
+A: Willkommen zum Finale von „Wortschlange“! Die Regel ist einfach: Jeder verlängert das Wort des anderen. Herr Pohl, bitte.
+B: Kaffee.
+C: Kaffeetasse.
+B: Kaffeetassenhenkel.
+C: Kaffeetassenhenkelreparatur.
+B: Kaffeetassenhenkelreparaturwerkstatt.
+C: Kaffeetassenhenkelreparaturwerkstattbesitzer.
+B: Kaffeetassenhenkelreparaturwerkstattbesitzerehefrau.
+A: Moment! Was bedeutet das Wort jetzt?
+B: Das ist die Frau des Mannes, dem die Werkstatt gehört, in der man die Henkel von Kaffeetassen repariert.
+A: Akzeptiert. Frau Celik?
+C: Kaffeetassenhenkelreparaturwerkstattbesitzerehefrauengeburtstagstorte.
+A: Gibt es eine solche Torte?
+C: Einmal im Jahr.
+A: Herr Pohl, Sie haben zehn Sekunden.
+B: Ich … nein. Ich gebe auf. Ich habe mich verhaspelt.
+A: Damit gewinnt Frau Celik! Wie haben Sie sich vorbereitet?
+C: Gar nicht. Ich arbeite bei der Rentenversicherung.
+? c О чём последнее слово целиком? | о торте | о жене | о мастерской || Главная часть: Torte.
+? c Почему сдался господин Поль? | запутался в словах | кончилось время | заболел || Ich habe mich verhaspelt.
+? c Почему её последняя фраза смешная? | там такие слова каждый день | пенсии маленькие | она на пенсии || Язык ведомств.
+--- lesen: Dreiundsechzig Buchstaben
+Im Jahr 1999 verabschiedete der Landtag von Mecklenburg-Vorpommern ein Gesetz, dessen Name aus dreiundsechzig Buchstaben bestand: das Rindfleischetikettierungsüberwachungsaufgabenübertragungsgesetz. Es regelte, wer kontrollieren darf, ob auf Rindfleisch das Richtige steht. Als der zuständige Minister den Titel verlas, brach im Saal Gelächter aus. Er entschuldigte sich für die Überlänge.
+2013 wurde das Gesetz aufgehoben, und Zeitungen in aller Welt meldeten den Tod des längsten deutschen Wortes. Die Trauer war verfrüht. Denn anders als ein Tier stirbt ein deutsches Wort nicht aus, solange seine Teile leben. Wer möchte, kann noch heute Abend ein längeres bilden, und niemand wird ihn daran hindern außer der Atem.
+Mark Twain, der an der Sprache verzweifelte und sie dennoch liebte, nannte solche Bildungen „alphabetische Prozessionen“. Dabei sind sie, nüchtern betrachtet, außerordentlich praktisch. Wo andere Sprachen Präpositionen aneinanderreihen, legt das Deutsche die Begriffe einfach nebeneinander wie Kinder ihre Bausteine. Entscheidend ist nur, dass man am Ende anfängt. Ein Gesetz bleibt ein Gesetz, gleichgültig, was davor steht.
+Die schönsten Zusammensetzungen sind ohnehin die kurzen. Feierabend: der Abend, an dem man feiert, dass die Arbeit vorbei ist, auch wenn man dabei nur auf dem Sofa sitzt. Fernweh: das Gegenteil von Heimweh, der Schmerz nach einem Ort, an dem man noch nie war. Und Zweisamkeit, gebaut nach dem Muster der Einsamkeit, nur mit einem Menschen mehr. Keines dieser Wörter hat je ein Landtag verabschiedet. Vielleicht funktionieren sie deshalb so gut.
+? c Почему зал засмеялся? | название закона было чудовищно длинным | министр ошибся | закон был о смехе || die Überlänge.
+? c Почему «смерть» слова преждевременна? | его части живы, и собрать можно любое | закон вернули | газеты солгали || solange seine Teile leben.
+? c Что такое Fernweh? | тоска по местам, где не был | тоска по дому | усталость от дороги || an dem man noch nie war.
+--- schreiben: Придумайте слово
+Придумайте немецкое слово, которого не хватает, и напишите для него словарную статью с примерами и историей.
+* setzt sich zusammen aus …
+* Man benutzt es, wenn …
+words: 160-230
+--- sprechen: Разберите чудовище
+Объясните по частям: Geschwindigkeitsbegrenzungsschild. Потом соберите своё слово из четырёх частей.
+* Man fängt am Ende an: …
+seconds: 120

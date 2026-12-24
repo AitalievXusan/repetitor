@@ -8,7 +8,7 @@ export function Plans({ lessons, planned, proAction, demo, title = 'h2' }: { les
   return (
     <section id="pricing" className="relative z-1 bg-grau-300 py-24">
       <div className="wrap">
-        <div className="max-w-4xl"><Fill as={title} lines={[p.title]} fit={[[13.5, 80]]} /></div>
+        <div className="max-w-4xl"><Fill as={title} lines={[p.title]} fit={[[13.2, 80]]} /></div>
         <div className="mt-12 grid items-start gap-6 lg:grid-cols-[1fr_1.25fr]">
           <div className="reveal">
             <div className="cq bg-white px-6 pb-8 pt-7 sm:px-9">

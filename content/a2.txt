@@ -1,0 +1,385 @@
+=== a2-01
+de: Der Zug fällt heute aus
+ru: Придаточные: weil, dass, wenn
+goals: объяснять причину; понимать объявления; ставить глагол в конец придаточного
+topic: nebensatz
+--- theorie
+После **weil** (потому что), **dass** (что), **wenn** (если, когда) спрягаемый глагол уходит **в самый конец**, а перед союзом ставят запятую:
+
+Ich komme zu spät, **weil** der Zug heute **ausfällt**.
+
+Приставка при этом приклеивается обратно: er fällt aus → weil er **ausfällt**.
+
+Если глаголов два, последним стоит спрягаемый: …, weil ich lange gewartet **habe**. …, weil ich arbeiten **muss**.
+
+Придаточное может идти первым. Тогда главное начинается с глагола: **Wenn es regnet, nehme ich den Bus.** Получается два глагола через запятую, и это правильно.
+
+Есть ещё **denn**. Значит то же, что weil, но порядок слов не меняет: …, denn der Zug **fällt** aus.
+--- wortschatz
+der Zug | die Züge | поезд | Der Zug hat Verspätung.
+die Verspätung | die Verspätungen | опоздание | Zehn Minuten Verspätung.
+das Gleis | die Gleise | путь | Gleis 5, bitte.
+umsteigen | | пересаживаться | Wo muss ich umsteigen?
+der Anschluss | die Anschlüsse | стыковка | Ich habe den Anschluss verpasst.
+verpassen | | опоздать на, упустить | Wir haben den Bus verpasst.
+die Fahrkarte | die Fahrkarten | билет | Wo ist meine Fahrkarte?
+pünktlich | | вовремя | Der Bus kommt pünktlich.
+--- uebung
+c Ich bleibe zu Hause, weil ich krank ___. | bin | ist | habe || Глагол в конце придаточного.
+o Ich glaube, dass er morgen kommt. | Я думаю, что он завтра придёт. || kommt в конце.
+c Wenn ich Zeit habe, ___ ich dich an. | rufe | ich rufe | anrufe || После придаточного сразу глагол.
+c Ich komme später, denn ___. | der Zug hat Verspätung | der Zug Verspätung hat | hat der Zug Verspätung || denn не меняет порядок слов.
+g Er lernt Deutsch, ___ er in Wien arbeiten will. (потому что) | weil || Глагол will стоит в конце.
+c …, weil der Zug heute ___. | ausfällt | fällt aus | aus fällt || Приставка приклеивается.
+c Sie sagt, dass sie keine Zeit ___. | hat | habe ich | haben || dass и глагол в конце.
+t Я думаю, что он болен. | Ich glaube, dass er krank ist. / Ich denke, dass er krank ist. || ist в конце.
+--- quiz
+c Ich bin müde, weil ich schlecht geschlafen ___. | habe | bin | hat || Спрягаемый глагол последний.
+g ___ es regnet, nehme ich den Bus. (если) | Wenn || Условие.
+c Wenn du willst, ___ wir ins Kino. | gehen | wir gehen | gehst || Глагол сразу после запятой.
+o Er kommt nicht, weil er arbeiten muss. | Он не придёт, потому что должен работать. || muss в самом конце.
+c Какой союз не меняет порядок слов? | denn | weil | dass || После denn обычное предложение.
+c Es ist schade, dass du nicht ___. | mitkommst | kommst mit | mit kommst || Отделяемая приставка вместе.
+g Ich weiß, ___ der Zug Verspätung hat. (что) | dass || С двумя s.
+c Ich ziehe um, weil die Wohnung zu klein ___. | ist | sind | war es || Единственное число.
+c Dass и das: где нужно dass? | Ich hoffe, ___ alles gut geht. | ___ Buch ist gut. | Was ist ___? || Союз «что» пишут с двумя s.
+t Если у меня есть время, я читаю. | Wenn ich Zeit habe, lese ich. || Два глагола рядом.
+--- hoeren: Am Bahnhof
+A: Achtung an Gleis sieben! Der ICE nach Hamburg, Abfahrt 14 Uhr 12, fällt heute leider aus.
+B: Das kann nicht sein! Ich habe um sechs einen Termin in Hamburg.
+C: Entschuldigung, wissen Sie, warum der Zug ausfällt?
+B: Nein. Bestimmt, weil es schneit. Drei Zentimeter Schnee und nichts geht mehr.
+C: In der App steht, dass um 15 Uhr ein Zug über Hannover fährt.
+B: Muss man da umsteigen?
+C: Ja, einmal. Wenn er pünktlich ist, sind Sie um halb sechs da.
+B: Wenn er pünktlich ist. Sie sind nicht von hier, oder?
+? c Почему, по мнению мужчины, поезд отменили? | из-за снега | из-за забастовки | из-за поломки || weil es schneit.
+? c Другой поезд идёт через | Ганновер | Гамбург | Берлин || über Hannover.
+? c Последняя фраза значит, что | поезда редко приходят вовремя | женщина заблудилась | он рад || Ирония про пунктуальность.
+--- lesen: Eine Beschwerde
+Sehr geehrte Damen und Herren, am 3. März wollte ich mit dem Zug von Köln nach Dresden fahren. Leider hatte der Zug schon in Köln vierzig Minuten Verspätung. Deshalb habe ich in Frankfurt meinen Anschluss verpasst. Ich musste zwei Stunden warten, weil der nächste Zug auch ausgefallen ist. Am Ende war ich erst um Mitternacht zu Hause, obwohl ich um 19 Uhr ankommen wollte. Ich finde, dass das nicht in Ordnung ist. Ich bitte Sie, mir einen Teil vom Preis zurückzugeben. Die Fahrkarte finden Sie im Anhang. Wenn Sie Fragen haben, können Sie mich gern anrufen. Mit freundlichen Grüßen, Marina Petrova
+? c Почему она опоздала на пересадку? | поезд из Кёльна задержался | проспала | потеряла билет || vierzig Minuten Verspätung.
+? c Во сколько она хотела приехать? | в 19:00 | в полночь | в 21:00 || um 19 Uhr ankommen.
+? c Чего она просит? | вернуть часть денег | новый билет | извинений по телефону || einen Teil vom Preis zurückgeben.
+--- schreiben: Опоздание
+Напишите начальнику: вы опоздаете. Объясните почему и скажите, когда будете.
+* Leider komme ich zu spät, weil …
+* Ich glaube, dass …
+* Es tut mir leid.
+words: 30-40
+--- sprechen: Почему немецкий
+Объясните, почему вы учите немецкий и что сделаете, когда выучите.
+* Ich lerne Deutsch, weil …
+* Wenn ich gut Deutsch spreche, …
+seconds: 45
+=== a2-02
+de: Mir tut alles weh
+ru: У врача: Dativ
+goals: описать, что болит; понимать кому и чему; говорить о самочувствии
+topic: dativ
+--- theorie
+**Dativ** отвечает на вопрос «кому?»: Ich helfe **dem** Mann. Он меняет все артикли:
+
+| | муж. | жен. | ср. | мн. |
+|---|---|---|---|---|
+| Dativ | dem / einem | der / einer | dem / einem | den … **-n** |
+
+Местоимения: mir (мне), dir, ihm, ihr, uns, euch, ihnen, Ihnen.
+
+Dativ всегда требуют предлоги **mit, nach, aus, zu, von, bei, seit** и глаголы **helfen, danken, gefallen, gehören, wehtun, schmecken**.
+
+О здоровье: **Mir tut der Rücken weh.** Дословно «мне делает больно спина». Или коротко: Ich habe Rückenschmerzen. А если совсем по-народному, немец скажет: Ich hab Rücken.
+
+И самое полезное: **Mir geht es gut.**
+--- wortschatz
+der Arzt | die Ärzte | врач | Ich gehe zum Arzt.
+der Rücken | die Rücken | спина | Mir tut der Rücken weh.
+der Kopf | die Köpfe | голова | Mein Kopf tut weh.
+die Schmerzen (Pl.) | | боль | Ich habe starke Schmerzen.
+das Rezept | die Rezepte | рецепт | Hier ist Ihr Rezept.
+die Erkältung | die Erkältungen | простуда | Das ist nur eine Erkältung.
+sich fühlen | | чувствовать себя | Ich fühle mich schlecht.
+Gute Besserung! | | выздоравливайте | Danke. Gute Besserung!
+--- uebung
+c Ich helfe ___ Frau. | der | die | den || die Frau, в Dativ der Frau.
+c Mir tut ___ Rücken weh. | der | den | dem || Спина здесь подлежащее.
+g Ich fahre mit ___ Bus. (артикль, m) | dem || mit всегда с Dativ.
+c Wie geht es ___? (вам) | Ihnen | Sie | Ihr || Es geht mir, dir, Ihnen.
+m ich = mir; du = dir; er = ihm; sie = ihr || Местоимения в Dativ.
+c Das Buch gehört ___ Kind. | dem | das | den || das Kind, в Dativ dem.
+g Er wohnt bei sein___ Eltern. (окончание) | en || Множественное число: seinen Eltern.
+t Мне нравится город. | Die Stadt gefällt mir. / Mir gefällt die Stadt. || gefallen с Dativ.
+--- quiz
+c Seit ___ Woche habe ich Husten. | einer | eine | einen || seit с Dativ.
+c Ich danke ___. (тебе) | dir | dich | du || danken с Dativ.
+g Sie geht zu___ Arzt. (zu + dem слитно) | m || zum это zu dem.
+c Der Kuchen schmeckt ___. | den Kindern | die Kinder | der Kinder || Во множественном Dativ добавляет -n.
+c Kannst du ___ helfen? (мне) | mir | mich | ich || helfen с Dativ.
+o Mir geht es heute nicht gut. | Мне сегодня нехорошо. || Глагол второй.
+c Nach ___ Arbeit gehe ich nach Hause. | der | die | den || nach с Dativ.
+g Ich habe Kopf___. (головная боль) | schmerzen || Kopfschmerzen, множественное число.
+c Gute Besserung! говорят | больному | имениннику | перед едой || Пожелание выздороветь.
+t Это мне не нравится. | Das gefällt mir nicht. || gefallen с Dativ.
+--- hoeren: In der Praxis
+A: Guten Morgen, Herr Ismailov. Was fehlt Ihnen?
+B: Mir tut seit drei Tagen der Rücken weh. Ich kann nachts nicht schlafen.
+A: Arbeiten Sie viel am Computer?
+B: Ja, acht Stunden am Tag. Und ich habe gestern einem Freund beim Umzug geholfen.
+A: Aha. Haben Sie etwas Schweres getragen?
+B: Eine Waschmaschine.
+A: Allein?
+B: Nein, mit meinem Freund. Er hat die Tür aufgehalten.
+A: Ich gebe Ihnen ein Rezept für eine Salbe. Und bitte keine Waschmaschinen mehr!
+? c Как давно болит спина? | три дня | неделю | со вчера || seit drei Tagen.
+? c Что делал его друг? | держал дверь | нёс вторую половину | ничего не знал || Er hat die Tür aufgehalten.
+? c Что прописал врач? | мазь | таблетки | операцию || eine Salbe.
+--- lesen: Krankmeldung
+Liebe Frau Schneider, leider kann ich heute nicht zur Arbeit kommen. Mir geht es seit gestern Abend sehr schlecht. Ich habe Fieber und mir tut der Hals weh. Um zehn Uhr habe ich einen Termin beim Arzt. Danach schicke ich Ihnen die Krankmeldung per E-Mail. Meine Kollegin Aida weiß, was heute wichtig ist, und hilft den Kunden. Wenn Sie Fragen haben, schreiben Sie mir bitte. Ich hoffe, dass ich am Donnerstag wieder gesund bin. In Deutschland sagt man ja: Eine Erkältung dauert mit Arzt sieben Tage und ohne Arzt eine Woche. Viele Grüße, Bekzod Tursunov
+? c Что болит у Бекзода? | горло | спина | живот || mir tut der Hals weh.
+? c Кто поможет клиентам? | Аида | фрау Шнайдер | врач || Meine Kollegin Aida.
+? c Шутка в конце о том, что | простуда проходит за тот же срок сама | врачи дорогие | неделя короткая || Семь дней и неделя это одно и то же.
+--- schreiben: Больничный
+Напишите на работу, что заболели: что болит, когда врач, кто вас заменит.
+* Mir geht es …
+* Ich habe einen Termin beim …
+* Mit freundlichen Grüßen
+words: 32-42
+--- sprechen: На приёме
+Вы у врача. Расскажите, что болит, как давно и что вы делали накануне.
+* Mir tut … weh.
+* seit …
+seconds: 45
+=== a2-03
+de: Wohin mit dem Sofa?
+ru: Предлоги с двумя падежами
+goals: различать «где» и «куда»; расставлять мебель словами; понимать wo и wohin
+topic: wechselpraep
+--- theorie
+Девять предлогов работают с двумя падежами: **in, an, auf, unter, über, vor, hinter, neben, zwischen**.
+
+- **Wohin?** (куда, движение к цели) → Akkusativ: Ich stelle die Lampe **auf den** Tisch.
+- **Wo?** (где, без перемещения) → Dativ: Die Lampe steht **auf dem** Tisch.
+
+Глаголы идут парами:
+
+| Куда (Akk.) | Где (Dat.) |
+|---|---|
+| stellen, ставить | stehen, стоять |
+| legen, класть | liegen, лежать |
+| hängen, вешать | hängen, висеть |
+| setzen, сажать | sitzen, сидеть |
+
+Сокращения: in das → **ins**, in dem → **im**, an dem → **am**, an das → **ans**.
+
+Важно не само движение, а смена места. **Ich laufe im Park** это Dativ: бегаю внутри парка.
+--- wortschatz
+das Sofa | die Sofas | диван | Das Sofa steht im Wohnzimmer.
+der Schrank | die Schränke | шкаф | Der Schrank ist zu groß.
+das Regal | die Regale | полка | Die Bücher stehen im Regal.
+die Wand | die Wände | стена | Das Bild hängt an der Wand.
+der Teppich | die Teppiche | ковёр | Der Teppich liegt unter dem Tisch.
+stellen | | ставить | Stell die Vase auf den Tisch!
+hängen | | вешать, висеть | Wir hängen das Bild an die Wand.
+der Umzug | die Umzüge | переезд | Der Umzug war anstrengend.
+--- uebung
+c Die Bücher stehen ___ Regal. | im | ins | in den || Где? Dativ: in dem.
+c Ich lege das Buch auf ___ Tisch. | den | dem | der || Куда? Akkusativ.
+g Das Bild hängt an ___ Wand. (артикль) | der || Где? die Wand, Dativ der.
+c Wir gehen heute ___ Kino. | ins | im | in dem || Куда? Akkusativ.
+c Der Teppich ___ unter dem Tisch. | liegt | legt | stellt || Где лежит: liegen.
+m stellen = ставить; stehen = стоять; legen = класть; liegen = лежать || Пары «куда» и «где».
+g Stell die Lampe neben ___ Bett! (артикль) | das || Куда? Akkusativ среднего рода.
+t Лампа стоит на столе. | Die Lampe steht auf dem Tisch. || Где? Dativ.
+--- quiz
+c Wo ist die Katze? ___ dem Sofa. | Auf | Aufs | An || Где? auf dem.
+c Er setzt sich ___ Stuhl. | auf den | auf dem | auf der || Куда? Akkusativ.
+g Ich hänge die Jacke in ___ Schrank. (артикль) | den || Куда? Akkusativ.
+c Wohin? требует | Akkusativ | Dativ | Nominativ || Движение к цели.
+c Das Auto steht vor ___ Haus. | dem | das | den || Где? Dativ.
+o Das Sofa steht zwischen dem Fenster und der Tür. | Диван стоит между окном и дверью. || Dativ у обоих слов.
+c Ich ___ die Flasche auf den Tisch. | stelle | stehe | liege || Куда ставлю.
+g Die Kinder spielen i___ Garten. (in + dem) | m || im Garten.
+c Wir laufen jeden Morgen ___ Park. | im | in den | ins || Бег внутри парка: где.
+t Я кладу книгу на стол. | Ich lege das Buch auf den Tisch. || Куда? Akkusativ.
+--- hoeren: Der Umzug
+A: So, wohin kommt das Sofa?
+B: An die Wand, bitte. Neben das Fenster.
+A: Neben das Fenster passt es nicht. Da steht die Heizung.
+B: Dann stellen wir es unter das Bild.
+A: Welches Bild? Ich sehe kein Bild.
+B: Das hängt noch nicht. Es liegt im Auto unter dem Teppich.
+A: Und wo ist der Teppich?
+B: Der Teppich liegt unter dem Kühlschrank. Den trägst du jetzt.
+A: Ich mache erst mal eine Pause. Auf dem Sofa.
+? c Почему диван не поставили у окна? | мешает батарея | там картина | окно открыто || Da steht die Heizung.
+? c Где сейчас картина? | в машине | на стене | под диваном || Es liegt im Auto.
+? c Что нести следующим? | холодильник | ковёр | диван || Den trägst du jetzt: der Kühlschrank.
+--- lesen: Wohnungstausch
+Wir tauschen unsere Wohnung für zwei Wochen im Sommer. Sie liegt im dritten Stock in einem ruhigen Haus. Im Wohnzimmer steht ein großes Sofa, auf dem zwei Personen schlafen können. Zwischen der Küche und dem Schlafzimmer ist das Bad. Vor dem Haus gibt es einen kleinen Park, und hinter dem Haus können Sie Ihr Auto parken. Den Schlüssel legen wir unter die Matte vor der Tür. Bitte stellen Sie die Pflanzen nicht in die Sonne und geben Sie ihnen jeden zweiten Tag Wasser. In den Schrank neben der Tür dürfen Sie nicht sehen. Dort wohnt nichts Schlimmes, nur unser Chaos.
+? c Где парковка? | за домом | перед домом | в парке || hinter dem Haus.
+? c Куда положат ключ? | под коврик | в шкаф | в почтовый ящик || unter die Matte.
+? c Почему нельзя открывать шкаф? | там беспорядок | там животное | он сломан || nur unser Chaos.
+--- schreiben: План комнаты
+Опишите другу свою комнату: что где стоит, лежит и висит.
+* An der Wand hängt …
+* Neben dem Bett steht …
+words: 32-42
+--- sprechen: Переставляем мебель
+Скажите грузчикам, куда поставить стол, шкаф и лампу.
+* Stellen Sie … bitte an/neben/vor …
+seconds: 45
+=== a2-04
+de: Größer, schneller, billiger
+ru: Степени сравнения
+goals: сравнивать вещи; говорить «самый»; выбирать лучшее в магазине
+topic: komparativ
+--- theorie
+Сравнение строят окончанием **-er**, как бы длинно слово ни было: billig → billig**er**, interessant → interessant**er**. Никакого «более».
+
+Превосходная степень: **am …-sten**: am billigsten, am schnellsten. Перед существительным: **das billigste** Handy.
+
+Короткие слова с a, o, u часто получают умлаут: alt → **ä**lter, groß → gr**ö**ßer, jung → j**ü**nger.
+
+| | больше | больше всего |
+|---|---|---|
+| gut | besser | am besten |
+| viel | mehr | am meisten |
+| gern | lieber | am liebsten |
+| hoch | höher | am höchsten |
+
+Разница: größer **als** (чем). Равенство: so groß **wie** (такой же, как). Перепутать als и wie любят и сами немцы, но в школе за это снижают оценку.
+--- wortschatz
+billig | | дешёвый | Das ist billiger.
+schnell | | быстрый | Das Fahrrad ist schneller.
+besser | | лучше | Mir geht es besser.
+lieber | | охотнее | Ich trinke lieber Tee.
+der Preis | die Preise | цена | Der Preis ist gut.
+das Angebot | die Angebote | предложение, акция | Das ist heute im Angebot.
+vergleichen | | сравнивать | Wir vergleichen die Preise.
+anprobieren | | примерять | Kann ich die Hose anprobieren?
+--- uebung
+c Berlin ist größer ___ München. | als | wie | dann || Разница: als.
+c Er ist so alt ___ ich. | wie | als | so || Равенство: so … wie.
+g Tee ist gut, aber Kaffee ist ___. (лучше) | besser || gut, besser, am besten.
+g Im Sommer ist es ___ als im Winter. (warm) | wärmer || a получает умлаут.
+c Ich trinke ___ Kaffee als Tee. | lieber | gerner | mehr gern || gern, lieber.
+m gut = besser; viel = mehr; gern = lieber; hoch = höher || Четыре исключения.
+c Dieser Zug ist ___ schnellsten. | am | der | im || Без существительного: am …-sten.
+t Эта квартира дешевле. | Diese Wohnung ist billiger. / Die Wohnung ist billiger. || billig + er.
+--- quiz
+c Das ist ___ Restaurant der Stadt. | das beste | am besten | das besser || Перед существительным с артиклем.
+g Mein Bruder ist ___ als ich. (jung) | jünger || Умлаут.
+c «Интереснее» | interessanter | mehr interessant | interessantest || Всегда -er.
+c Sie spricht am ___ Deutsch. | besten | bessere | gut || am besten.
+g Der Berg ist ___ als der Turm. (hoch) | höher || c выпадает.
+c Heute ist es nicht so kalt ___ gestern. | wie | als | dann || nicht so … wie.
+o Mein neues Handy ist schneller als mein altes. | Мой новый телефон быстрее старого. || als перед вторым предметом.
+c Was machst du ___? Lesen! | am liebsten | lieber | gern am || gern, lieber, am liebsten.
+g Wer isst am ___? (viel) | meisten || viel, mehr, am meisten.
+t Я охотнее пью чай. | Ich trinke lieber Tee. || lieber.
+--- hoeren: Im Elektronikmarkt
+A: Kann ich Ihnen helfen?
+B: Ja, ich suche ein Handy. Es soll billiger sein als mein altes und eine bessere Kamera haben.
+A: Dieses hier hat die beste Kamera. Es kostet 899 Euro.
+B: Das ist aber nicht billiger.
+A: Nein. Aber schöner. Und dieses hier ist kleiner, leichter und kostet nur 249 Euro.
+B: Ist die Kamera so gut wie bei dem anderen?
+A: Ehrlich gesagt, nein. Aber der Akku hält länger.
+B: Gut, das nehme ich. Ich fotografiere sowieso nur meine Katze.
+A: Dann ist es das beste Handy für Sie.
+? c Чем лучше телефон за 249 евро? | дольше держит батарея | лучше камера | больше экран || der Akku hält länger.
+? c Сколько стоит телефон с лучшей камерой? | 899 € | 249 € | 499 € || 899 Euro.
+? c Что фотографирует покупатель? | кошку | детей | еду || nur meine Katze.
+--- lesen: Stadt oder Land?
+Seit zwei Jahren wohnt Familie Berger nicht mehr in Stuttgart, sondern in einem kleinen Dorf. Das Haus ist größer als die alte Wohnung, und die Miete ist trotzdem niedriger. Die Luft ist besser, die Kinder spielen mehr draußen, und nachts ist es viel ruhiger. Aber nicht alles ist einfacher. Der Weg zur Arbeit ist länger: Herr Berger fährt jetzt eine Stunde. Der nächste Supermarkt ist acht Kilometer weit weg, und der Bus fährt nur dreimal am Tag. „Am schwierigsten war der erste Winter“, sagt Frau Berger. „Aber zurück in die Stadt? Nein. Am liebsten bleiben wir hier, bis wir alt sind.“
+? c Что стало хуже? | дорога на работу | воздух | цена аренды || Der Weg ist länger.
+? c Автобус ходит | три раза в день | каждый час | раз в неделю || dreimal am Tag.
+? c Что решила семья? | остаться в деревне | вернуться в город | купить машину || Am liebsten bleiben wir hier.
+--- schreiben: Два города
+Сравните два города, которые знаете. Где лучше жить и почему?
+* … ist größer als …
+* nicht so … wie …
+* Am schönsten ist …
+words: 32-42
+--- sprechen: Что выбрать
+Вы выбираете между автобусом, машиной и велосипедом. Сравните их вслух.
+* schneller, billiger, besser
+seconds: 45
+=== a2-05
+de: Ein guter Tag
+ru: Прилагательные с окончаниями
+goals: описать одежду и людей; ставить окончания после der и ein; не бояться таблицы
+topic: adjektiv
+--- theorie
+Прилагательное после «ist» не меняется: Der Tag ist **gut**. Перед существительным получает окончание. Логика одна: **род должен быть виден хотя бы раз**.
+
+После **der, die, das** род уже виден, поэтому окончаний только два: **-e** и **-en**.
+
+После **ein** род не виден, и его показывает прилагательное:
+
+| | муж. | ср. | жен. | мн. |
+|---|---|---|---|---|
+| Nom. | ein gut**er** Tag | ein gut**es** Buch | eine gut**e** Idee | gut**e** Tage |
+| Akk. | einen gut**en** Tag | ein gut**es** Buch | eine gut**e** Idee | gut**e** Tage |
+| Dat. | einem gut**en** Tag | einem gut**en** Buch | einer gut**en** Idee | gut**en** Tagen |
+
+В Dativ всегда **-en**. Сомневаетесь, говорите -en: угадаете чаще, чем промахнётесь.
+
+Поэтому и здороваются **Guten Tag**: это сокращённое «Ich wünsche einen guten Tag», то есть Akkusativ.
+--- wortschatz
+das Kleid | die Kleider | платье | Ein schönes Kleid!
+die Hose | die Hosen | брюки | Die Hose passt nicht.
+der Mantel | die Mäntel | пальто | Ein warmer Mantel.
+der Schuh | die Schuhe | ботинок | Neue Schuhe, bitte.
+die Größe | die Größen | размер | Welche Größe haben Sie?
+passen | | подходить по размеру | Die Jacke passt mir.
+bequem | | удобный | Sehr bequeme Schuhe.
+hell | | светлый | Ein helles Hemd.
+--- uebung
+c Das ist ein ___ Tag. | guter | gutes | guten || der Tag после ein: -er.
+c Ich suche einen ___ Mantel. | warmen | warmer | warme || Akkusativ мужского рода.
+g Sie trägt ein schön___ Kleid. (окончание) | es || das Kleid после ein.
+c Die ___ Schuhe sind bequem. | neuen | neue | neuer || Множественное после die: -en.
+c Mit einer ___ Freundin gehe ich gern einkaufen. | guten | gute | guter || Dativ всегда -en.
+g Der rot___ Pullover gefällt mir. (окончание) | e || После der в Nominativ: -e.
+o Ich brauche eine neue Hose. | Мне нужны новые брюки. || eine neue.
+c Почему «Guten Tag»? | это Akkusativ | это множественное | это ошибка || einen guten Tag wünschen.
+--- quiz
+c Das ist eine ___ Idee. | gute | guter | gutes || die Idee.
+g Ich habe ein neu___ Handy. (окончание) | es || das Handy.
+c Wir haben ___ Kinder. | kleine | kleinen | kleiner || Множественное без артикля.
+c Er wohnt in einem ___ Haus. | alten | altes | alter || Dativ.
+g Die klein___ Katze schläft. (окончание) | e || После die в единственном: -e.
+c Kennst du den ___ Mann dort? | alten | alte | alter || Akkusativ мужского рода.
+c Der Kaffee ist ___. | heiß | heißer | heiße || После ist без окончания.
+o Sie trägt einen langen schwarzen Mantel. | На ней длинное чёрное пальто. || Оба прилагательных на -en.
+g Das ist mein best___ Freund. (окончание) | er || mein работает как ein.
+t Это хорошая книга. | Das ist ein gutes Buch. || das Buch.
+--- hoeren: Im Kaufhaus
+A: Entschuldigung, ich suche ein elegantes Kleid für eine Hochzeit.
+B: Gern. Welche Farbe? Wir haben ein schönes blaues und ein rotes.
+A: Das rote gefällt mir. Haben Sie es in Größe vierzig?
+B: Moment. Nein, leider nur in achtunddreißig.
+A: Dann probiere ich das blaue an. Und ich brauche noch bequeme Schuhe. Mit hohen Schuhen kann ich nicht tanzen.
+B: Wessen Hochzeit ist es denn?
+A: Meine.
+B: Oh! Dann brauchen Sie wohl ein weißes Kleid?
+A: Nein, ein bequemes.
+? c Почему она не взяла красное платье? | нет размера | дорого | не нравится || leider nur in achtunddreißig.
+? c Чья это свадьба? | её собственная | подруги | сестры || Meine.
+? c Что для неё важнее всего? | удобство | белый цвет | цена || Nein, ein bequemes.
+--- lesen: Verloren und gefunden
+Am letzten Freitag habe ich im Bus Nummer 12 eine kleine schwarze Tasche verloren. In der Tasche waren ein altes Handy, ein roter Schlüssel und ein dickes Notizbuch mit grünem Umschlag. Das Handy und die Tasche sind nicht wichtig, aber in dem Notizbuch steht mein ganzes Leben: alle wichtigen Termine, neue deutsche Wörter und das Rezept für den besten Kuchen meiner lieben Großmutter. Haben Sie das Buch gefunden? Dann bekommen Sie von mir einen großen Kuchen. Bitte rufen Sie mich am Abend an. Vielen herzlichen Dank! Kamila
+? c Что для Камилы важнее всего? | записная книжка | телефон | сумка || darin steht mein ganzes Leben.
+? c Какого цвета обложка? | зелёная | чёрная | красная || mit grünem Umschlag.
+? c Что получит нашедший? | пирог | деньги | телефон || einen großen Kuchen.
+--- schreiben: Как меня узнать
+Вы встречаете незнакомого человека на вокзале. Напишите, как вы выглядите и во что одеты.
+* Ich trage einen …en Mantel
+* Ich habe …e Haare
+words: 32-42
+--- sprechen: В магазине
+Опишите одежду, которую ищете: цвет, размер, для чего.
+* Ich suche ein …es …
+* in Größe …
+seconds: 45

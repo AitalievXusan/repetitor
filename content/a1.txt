@@ -1,0 +1,378 @@
+=== a1-01
+de: Eine Brezel, bitte
+ru: Заказываем: ein, eine, einen
+goals: заказать еду и напитки; различать Nominativ и Akkusativ; попросить счёт
+topic: akkusativ
+--- theorie
+Когда предмет что-то делает, он в Nominativ: **Der Kaffee ist heiß.** Когда с ним что-то делают, он в Akkusativ: **Ich nehme den Kaffee.**
+
+Меняется только мужской род:
+
+| | мужской | женский | средний |
+|---|---|---|---|
+| Nominativ | der / ein | die / eine | das / ein |
+| Akkusativ | **den / einen** | die / eine | das / ein |
+
+Akkusativ требуют глаголы **haben, nehmen, möchten, kaufen, essen, trinken** и предлог **für**.
+
+Вежливый заказ: **Ich möchte einen Tee.** или **Ich hätte gern einen Tee.** Фраза «Ich will einen Tee» звучит как у трёхлетнего.
+--- wortschatz
+der Kaffee | die Kaffees | кофе | Einen Kaffee, bitte.
+die Brezel | die Brezeln | брецель | Ich nehme eine Brezel.
+das Brötchen | die Brötchen | булочка | Zwei Brötchen, bitte.
+der Kuchen | die Kuchen | пирог | Der Kuchen ist sehr gut.
+die Rechnung | die Rechnungen | счёт | Die Rechnung, bitte!
+nehmen | | брать | Was nehmen Sie?
+bezahlen | | платить | Ich möchte bezahlen.
+zusammen | | вместе | Zusammen oder getrennt?
+--- uebung
+c Ich möchte ___ Tee. | einen | ein | eine || der Tee, в Akkusativ einen.
+c Wir nehmen ___ Brezel. | eine | einen | ein || Женский род не меняется.
+g Ich habe ___ Hund. (один, m) | einen || der Hund, поэтому einen.
+g Sie kauft ___ Brot. (одно, n) | ein || Средний род не меняется.
+c ___ Kuchen ist gut. | Der | Den | Das || Пирог здесь подлежащее: Nominativ.
+o Ich hätte gern einen Kaffee. | Я бы хотел кофе. || Самый вежливый заказ.
+t Счёт, пожалуйста! | Die Rechnung, bitte! / Die Rechnung bitte! || Можно и Ich möchte bezahlen.
+c Zusammen oder getrennt? Официант спрашивает | как платить | что заказать | где сесть || Один счёт или раздельно.
+--- quiz
+c Ich nehme ___ Salat. | den | der | das || der Salat, Akkusativ den.
+c Hast du ___ Lampe? | eine | einen | ein || die Lampe.
+g Er trinkt ___ Kaffee. (артикль ein) | einen || Akkusativ мужского рода.
+c Что звучит вежливее? | Ich hätte gern ein Wasser. | Ich will ein Wasser. | Wasser! || hätte gern это «хотел бы».
+c Das Geschenk ist für ___ Lehrer. | den | der | dem || für всегда с Akkusativ.
+g Was ___ Sie? (nehmen) | nehmen || Sie и форма как в словаре.
+c Какой род меняется в Akkusativ? | только мужской | все три | только женский || der становится den.
+o Ich möchte bitte bezahlen. | Я хотел бы расплатиться. || Второй глагол в конце.
+c ___ Brötchen kostet 50 Cent. | Das | Den | Die || Подлежащее среднего рода.
+t Я беру брецель. | Ich nehme eine Brezel. || die Brezel.
+--- hoeren: Im Café
+A: Guten Tag! Was möchten Sie?
+B: Ich hätte gern einen Kaffee und ein Stück Kuchen.
+A: Apfelkuchen oder Käsekuchen?
+B: Käsekuchen, bitte. Und meine Freundin nimmt eine Brezel und einen Tee.
+A: Möchten Sie den Tee mit Zitrone?
+B: Ja, gern. Was kostet das zusammen?
+A: Das macht zwölf Euro achtzig.
+B: Hier sind fünfzehn. Stimmt so!
+? c Какой пирог выбрали? | чизкейк | яблочный | никакой || Käsekuchen, bitte.
+? c Чай будет | с лимоном | с молоком | без всего || mit Zitrone? Ja, gern.
+? c Stimmt so значит | сдачи не надо | всё неверно | повторите || Так оставляют чаевые.
+--- lesen: Bäckerei Sommer
+Willkommen in der Bäckerei Sommer! Unsere Brötchen sind jeden Morgen frisch. Heute im Angebot: ein Kaffee und eine Brezel für nur drei Euro. Am Wochenende haben wir auch Kuchen und Torten. Wir sind von Montag bis Freitag von sechs bis achtzehn Uhr für Sie da. Am Samstag schließen wir um dreizehn Uhr. Sonntag ist Ruhetag.
+? c Что дают за три евро? | кофе и брецель | кофе и торт | две булочки || ein Kaffee und eine Brezel.
+? c Когда пекарня закрывается в субботу? | в 13:00 | в 18:00 | закрыта весь день || Am Samstag schließen wir um dreizehn Uhr.
+? c Ruhetag это | выходной | праздник | распродажа || В этот день закрыто.
+--- schreiben: Заказ на работу
+Напишите сообщение в кафе: вы хотите заказать три напитка и что-нибудь поесть.
+* Ich möchte … bestellen.
+* einen, eine, ein
+* Vielen Dank!
+words: 25-35
+--- sprechen: У стойки
+Закажите завтрак: напиток, еду и попросите счёт.
+* Ich hätte gern …
+* Was kostet das?
+seconds: 30
+=== a1-02
+de: Ich kann, ich muss, ich will
+ru: Модальные глаголы
+goals: говорить, что можете и должны; просить разрешения; ставить второй глагол в конец
+topic: modalverben
+--- theorie
+Модальный глагол занимает второе место, а главный уходит **в самый конец** и не меняется:
+
+**Ich kann heute nicht kommen.** Я не могу сегодня прийти.
+
+| | können | müssen | dürfen | wollen |
+|---|---|---|---|---|
+| ich | kann | muss | darf | will |
+| du | kannst | musst | darfst | willst |
+| er, sie | kann | muss | darf | will |
+| wir, Sie | können | müssen | dürfen | wollen |
+
+У ich и er форма одинаковая, без окончания: ich kann, er kann.
+
+Осторожно с отрицанием. **Du musst nicht** значит «ты не обязан», а «нельзя» это **du darfst nicht**.
+--- wortschatz
+können | | мочь, уметь | Ich kann schwimmen.
+müssen | | быть должным | Ich muss arbeiten.
+dürfen | | иметь разрешение | Darf ich hier rauchen?
+wollen | | хотеть | Er will schlafen.
+helfen | | помогать | Können Sie mir helfen?
+arbeiten | | работать | Sie muss heute arbeiten.
+heute | | сегодня | Heute kann ich nicht.
+leider | | к сожалению | Leider muss ich gehen.
+--- uebung
+c Ich ___ heute nicht kommen. | kann | könne | kannst || ich kann, без окончания.
+c Hier ___ man nicht rauchen. (нельзя) | darf | muss | will || nicht dürfen это запрет.
+g Er ___ Deutsch lernen. (müssen) | muss || er muss, без -t.
+o Ich muss morgen früh aufstehen. | Мне завтра рано вставать. || Второй глагол в конце.
+c Du musst nicht kommen значит | можешь не приходить | тебе нельзя приходить | ты придёшь || Это не запрет, а свобода.
+g ___ ich hier sitzen? (можно ли) | Darf || Просьба о разрешении.
+t Она хочет спать. | Sie will schlafen. / Sie möchte schlafen. || Второй глагол в начальной форме.
+c Где стоит второй глагол? | в конце | на втором месте | в начале || Ich kann gut Deutsch sprechen.
+--- quiz
+c Wir ___ jetzt gehen. | müssen | muss | müsst || wir müssen.
+c Kannst du mir ___? | helfen | hilfst | geholfen || Начальная форма.
+g Ich ___ nicht schwimmen. (können) | kann || ich kann.
+c «Нельзя фотографировать» | Man darf nicht fotografieren. | Man muss nicht fotografieren. | Man will nicht fotografieren. || dürfen отвечает за разрешение.
+c Er ___ heute Pizza essen. | will | wollt | wille || er will.
+o Können Sie bitte langsam sprechen? | Вы можете говорить медленно? || Полезная фраза на все случаи.
+g Ihr ___ hier warten. (müssen) | müsst || ihr müsst.
+c Darf ich? это вопрос о | разрешении | умении | желании || dürfen.
+t Я должен работать. | Ich muss arbeiten. || ich muss.
+c Du ___ gut kochen! | kannst | kann | können || du kannst.
+--- hoeren: Am Telefon
+A: Praxis Doktor Lange, guten Tag.
+B: Guten Tag, hier ist Aigerim Sadykova. Ich kann morgen leider nicht kommen. Ich muss arbeiten.
+A: Kein Problem. Können Sie am Donnerstag?
+B: Donnerstag geht. Darf ich am Nachmittag kommen?
+A: Ja, um fünfzehn Uhr dreißig.
+B: Sehr gut. Muss ich etwas mitbringen?
+A: Ja, bitte Ihre Versicherungskarte.
+? c Почему она не придёт завтра? | работает | болеет | уезжает || Ich muss arbeiten.
+? c Новое время приёма | четверг, 15:30 | четверг, 13:30 | завтра, 15:30 || um fünfzehn Uhr dreißig.
+? c Что взять с собой? | страховую карту | паспорт | деньги || Versicherungskarte.
+--- lesen: Hausordnung
+Liebe Mieterinnen und Mieter! Von 22 bis 6 Uhr müssen Sie leise sein. Auch am Sonntag darf man nicht laut arbeiten. Fahrräder dürfen nicht im Flur stehen. Sie können sie in den Keller bringen. Den Müll müssen Sie trennen: Papier, Bio, Plastik und Rest. Haben Sie Fragen? Dann können Sie Herrn Klein anrufen. Vielen Dank!
+? c Где нельзя ставить велосипед? | в подъезде | в подвале | на улице || nicht im Flur.
+? c Что нельзя в воскресенье? | шуметь инструментами | выносить мусор | звонить соседу || nicht laut arbeiten.
+? c С мусором нужно | сортировать | сжигать | хранить дома || Den Müll müssen Sie trennen.
+--- schreiben: Не могу прийти
+Напишите коллеге: вы не можете прийти сегодня, объясните почему и предложите другой день.
+* Leider kann ich …
+* Ich muss …
+* Kannst du am …?
+words: 25-35
+--- sprechen: Что я умею
+Расскажите, что вы умеете, что должны сделать завтра и чего хотите.
+* Ich kann …
+* Morgen muss ich …
+* Ich will …
+seconds: 30
+=== a1-03
+de: Mein Tag
+ru: Время и отделяемые приставки
+goals: рассказать о своём дне; называть время; разрывать глагол пополам
+topic: trennbar
+--- theorie
+У многих немецких глаголов приставка отрывается и уезжает в конец предложения:
+
+**aufstehen** (вставать): Ich **stehe** um sieben Uhr **auf**.
+**anrufen** (звонить): Er **ruft** seine Mutter **an**.
+
+Поэтому не отвечайте немцу, пока он не договорил. Самое важное он скажет в конце.
+
+Отделяются **auf-, an-, aus-, ein-, mit-, ab-, zu-, vor-**. Никогда не отделяются **be-, ge-, er-, ver-, zer-, ent-**.
+
+С модальным глаголом слово снова целое: Ich muss um sieben **aufstehen**.
+
+Время: **um** sieben Uhr (в семь), **am** Montag, **am** Abend, но **in der** Nacht. Осторожно: **halb acht** это 7:30, половина восьмого, как и по-русски.
+--- wortschatz
+aufstehen | | вставать | Ich stehe um sechs auf.
+frühstücken | | завтракать | Wir frühstücken um acht.
+anfangen | | начинаться | Der Kurs fängt um neun an.
+einkaufen | | делать покупки | Er kauft am Samstag ein.
+anrufen | | звонить | Ruf mich bitte an!
+fernsehen | | смотреть телевизор | Abends sehe ich fern.
+die Uhr | die Uhren | часы | Es ist zehn Uhr.
+der Abend | die Abende | вечер | Am Abend lese ich.
+--- uebung
+o Ich stehe um sieben Uhr auf. | Я встаю в семь. || auf в самом конце.
+g Er ruft seine Mutter ___. (anrufen) | an || Приставка возвращается в конец.
+c Halb acht это | 7:30 | 8:30 | 8:00 || Половина восьмого.
+c Der Film ___ um 20 Uhr an. | fängt | anfängt | fangt || anfangen: er fängt an.
+c ___ Montag habe ich Zeit. | Am | Um | Im || День недели с am.
+g Der Kurs beginnt ___ neun Uhr. | um || Час всегда с um.
+c Какой глагол не разделяется? | verstehen | aufstehen | mitkommen || ver- не отрывается.
+c Ich muss heute ___. | einkaufen | kaufe ein | ein kaufen || После модального слово целое.
+--- quiz
+c Sie ___ am Samstag ein. | kauft | einkauft | kaufen || einkaufen: sie kauft ein.
+g Wann stehst du ___? | auf || aufstehen.
+c 9:30 это | halb zehn | halb neun | neun halb || Половина десятого.
+c ___ Abend lese ich. | Am | Um | In || am Abend.
+o Rufst du mich morgen an? | Позвонишь мне завтра? || Вопрос: глагол впереди.
+c Ich komme gern ___. | mit | auf | zu || mitkommen: пойти вместе.
+g ___ der Nacht schlafe ich. | In || Ночь единственная с in.
+c Viertel nach drei это | 3:15 | 2:45 | 3:45 || nach это «после».
+t Я звоню в восемь. | Ich rufe um acht an. / Ich rufe um acht Uhr an. || Приставка в конце.
+c Er kann heute nicht ___. | mitkommen | kommt mit | mit kommt || С модальным целиком.
+--- hoeren: Zwei Kollegen
+A: Wann stehst du eigentlich auf?
+B: Um halb sechs. Mein Zug fährt um Viertel nach sechs ab.
+A: Oh je! Ich stehe erst um sieben auf und frühstücke im Büro.
+B: Und wann hörst du auf?
+A: Um fünf. Dann kaufe ich ein und hole meinen Sohn ab.
+B: Kommst du am Freitag mit ins Kino? Der Film fängt um acht an.
+A: Gern! Ich rufe dich morgen an.
+? c Во сколько встаёт второй коллега? | в 5:30 | в 6:30 | в 6:15 || Um halb sechs.
+? c Где завтракает первый? | на работе | дома | в поезде || im Büro.
+? c Когда начинается фильм? | в 20:00 | в 17:00 | в 19:30 || um acht.
+--- lesen: Ein Tag von Olga
+Olga ist Krankenschwester. Sie steht um fünf Uhr auf, denn ihre Arbeit fängt um sechs an. In der Pause trinkt sie Kaffee und ruft ihre Schwester an. Um vierzehn Uhr hört sie auf und fährt nach Hause. Am Nachmittag kauft sie ein und lernt eine Stunde Deutsch. Am Abend kocht sie, sieht ein bisschen fern und geht früh schlafen. Am Wochenende hat sie frei. Dann steht sie erst um zehn auf.
+? c Когда начинается её работа? | в 6 | в 5 | в 14 || Ihre Arbeit fängt um sechs an.
+? c Что она делает после обеда? | покупки и немецкий | спит | работает || kauft sie ein und lernt Deutsch.
+? c В выходные Ольга встаёт | в десять | в пять | в шесть || erst um zehn.
+--- schreiben: Мой день
+Опишите свой обычный день: когда встаёте, работаете, отдыхаете.
+* Ich stehe um … auf.
+* Dann …
+* Am Abend …
+words: 28-38
+--- sprechen: День по часам
+Расскажите о своём завтрашнем дне и назовите минимум три времени.
+* um halb …
+* am Nachmittag
+seconds: 30
+=== a1-04
+de: Keine Zeit, kein Problem
+ru: nicht и kein
+goals: отрицать правильно; говорить «моего» и «твоего»; описывать квартиру
+topic: negation
+--- theorie
+Два отрицания и простое правило.
+
+**kein** отрицает существительное, перед которым стоял бы ein или вообще ничего: Ich habe **kein** Auto. Ich habe **keine** Zeit.
+
+**nicht** отрицает всё остальное: Ich arbeite **nicht**. Das ist **nicht** gut. Das ist **nicht mein** Auto.
+
+kein меняется как ein: Ich habe **keinen** Hund.
+
+Где стоит nicht? Перед тем, что отрицает: **nicht heute**, **nicht gut**, **nicht in Berlin**. Если отрицают всё действие, в конце: Ich kenne ihn **nicht**.
+
+| | мой | твой | его | её | ваш |
+|---|---|---|---|---|---|
+| | mein | dein | sein | ihr | Ihr |
+
+На вопрос с отрицанием возражают словом **doch**: Hast du keine Zeit? **Doch!** (Есть!)
+--- wortschatz
+das Zimmer | die Zimmer | комната | Die Wohnung hat zwei Zimmer.
+die Küche | die Küchen | кухня | Die Küche ist klein.
+der Balkon | die Balkone | балкон | Wir haben keinen Balkon.
+die Miete | die Mieten | аренда | Die Miete ist hoch.
+der Nachbar | die Nachbarn | сосед | Mein Nachbar ist nett.
+teuer | | дорогой | Das ist zu teuer.
+laut | | громкий | Die Straße ist laut.
+doch | | а вот и нет | Doch, ich habe Zeit!
+--- uebung
+c Ich habe ___ Auto. | kein | nicht | keinen || das Auto, поэтому kein.
+c Das ist ___ gut. | nicht | kein | keine || Перед прилагательным nicht.
+g Wir haben ___ Balkon. (нет, m) | keinen || der Balkon, Akkusativ.
+g Ich habe ___ Zeit. (нет) | keine || die Zeit.
+c Hast du keinen Hunger? Вы голодны. | Doch! | Ja! | Nein! || doch возражает на «не».
+c Das ist nicht ___ Tasche. (моя) | meine | mein | meinen || die Tasche.
+o Ich arbeite heute nicht. | Я сегодня не работаю. || nicht в конце.
+t У меня нет проблем. | Ich habe keine Probleme. / Ich habe kein Problem. || Во множественном числе keine.
+--- quiz
+c Er trinkt ___ Kaffee. | keinen | nicht | kein || der Kaffee, Akkusativ.
+c Ich wohne ___ in Berlin. | nicht | kein | keine || Перед местом nicht.
+g Sie hat ___ Kinder. (нет) | keine || Множественное число.
+c Das ist ___ Nachbar. (её) | ihr | sein | dein || ihr это «её».
+c Kommst du nicht mit? Вы идёте. | Doch! | Ja! | Nein! || doch.
+o Die Wohnung ist nicht teuer. | Квартира не дорогая. || nicht перед teuer.
+g Ich kenne ihn ___. | nicht || Отрицание всего действия в конце.
+c Wo ist ___ Schlüssel? (твой) | dein | deine | deinen || der Schlüssel, Nominativ.
+t У меня нет времени. | Ich habe keine Zeit. || die Zeit.
+c Haben Sie ___ Fragen? (нет) | keine | nicht | kein || Множественное число.
+--- hoeren: Die Wohnung
+A: Guten Tag, ist die Wohnung noch frei?
+B: Ja. Sie hat zwei Zimmer, eine Küche und ein Bad.
+A: Hat sie auch einen Balkon?
+B: Nein, leider keinen Balkon. Aber einen Garten für alle.
+A: Und ist die Straße laut?
+B: Nein, gar nicht. Hier fahren nicht viele Autos.
+A: Wie hoch ist die Miete?
+B: Siebenhundert Euro. Das ist nicht teuer.
+? c Чего нет в квартире? | балкона | кухни | ванной || leider keinen Balkon.
+? c Улица | тихая | шумная | закрытая || gar nicht laut.
+? c Сколько стоит аренда? | 700 € | 600 € | 1700 € || Siebenhundert Euro.
+--- lesen: Mein Nachbar
+Mein Nachbar heißt Herr Vogel. Er ist nicht jung und er hat keine Familie, aber er ist nie allein. Er hat drei Katzen und einen Papagei. Der Papagei spricht sehr laut, leider nicht sehr höflich. Am Sonntag darf man in Deutschland nicht laut sein. Der Papagei weiß das nicht. Trotzdem mag ich Herrn Vogel. Er hat kein Auto, aber er hilft mir immer mit dem Fahrrad.
+? c Сколько кошек у господина Фогеля? | три | две | ни одной || drei Katzen.
+? c Чего не знает попугай? | что в воскресенье нельзя шуметь | как зовут хозяина | где живёт || Der Papagei weiß das nicht.
+? c С чем помогает сосед? | с велосипедом | с машиной | с кошками || mit dem Fahrrad.
+--- schreiben: Моя квартира
+Опишите свою квартиру: что в ней есть и чего нет.
+* Meine Wohnung hat …
+* Ich habe keinen …
+* Die Straße ist (nicht) …
+words: 28-38
+--- sprechen: Звонок хозяину
+Вы звоните по объявлению. Спросите о комнатах, балконе и цене.
+* Ist die Wohnung noch frei?
+* Hat sie …?
+seconds: 30
+=== a1-05
+de: Was hast du gemacht?
+ru: Рассказываем о вчера
+goals: строить Perfekt; выбирать haben или sein; рассказать о выходных
+topic: perfekt
+--- theorie
+В разговоре о прошлом немцы пользуются **Perfekt**. Он из двух частей: **haben** или **sein** на втором месте и причастие в конце.
+
+**Ich habe gestern gearbeitet.** Я вчера работал.
+
+Причастие правильных глаголов: **ge-** + основа + **-t**: machen → **gemacht**, kaufen → **gekauft**.
+Неправильные заканчиваются на **-en**: essen → gegessen, trinken → getrunken, sehen → gesehen. Их учат наизусть.
+
+**sein** берут глаголы, где вы перемещаетесь или меняете состояние: gehen → ist gegangen, fahren → ist gefahren, kommen → ist gekommen, aufstehen → ist aufgestanden. И сам **bleiben** (оставаться): ist geblieben.
+
+Все остальные берут **haben**.
+
+«Был» и «имел» обычно говорят короче: **ich war**, **ich hatte**.
+--- wortschatz
+gestern | | вчера | Gestern war ich müde.
+das Wochenende | die Wochenenden | выходные | Wie war dein Wochenende?
+gemacht | | сделал | Was hast du gemacht?
+gegangen | | пошёл | Ich bin ins Kino gegangen.
+gegessen | | съел | Wir haben Pizza gegessen.
+gefahren | | поехал | Sie ist nach Bonn gefahren.
+müde | | уставший | Er war sehr müde.
+letzte Woche | | на прошлой неделе | Letzte Woche war ich krank.
+--- uebung
+c Ich ___ gestern Pizza gegessen. | habe | bin | hat || essen это не движение.
+c Wir ___ nach Köln gefahren. | sind | haben | ist || Движение: sein.
+g Was hast du am Samstag ___? (machen) | gemacht || ge + mach + t.
+g Er ist ins Kino ___. (gehen) | gegangen || Неправильный глагол.
+o Ich habe gestern lange gearbeitet. | Я вчера долго работал. || Причастие в конце.
+c Ich ___ gestern krank. | war | hatte | bin || «Был» это war.
+m essen = gegessen; trinken = getrunken; sehen = gesehen; kommen = gekommen || Четыре частых причастия.
+t Я купил хлеб. | Ich habe Brot gekauft. / Ich habe ein Brot gekauft. || kaufen с haben.
+--- quiz
+c Sie ___ um sechs aufgestanden. | ist | hat | war || Изменение состояния: sein.
+g Wir haben einen Film ___. (sehen) | gesehen || Неправильный глагол.
+c Ich bin zu Hause ___. | geblieben | gebleibt | bleiben || bleiben берёт sein.
+c Hast du gut ___? | geschlafen | geschläft | schlafen || schlafen: geschlafen.
+g Ich ___ gestern keine Zeit. (haben) | hatte || Короткая форма.
+o Wann bist du nach Hause gekommen? | Когда ты пришёл домой? || kommen с sein.
+c Er ___ Kaffee getrunken. | hat | ist | war || trinken с haben.
+c Причастие от kaufen | gekauft | gekaufen | kauft || Правильный глагол на -t.
+t Мы поехали в Берлин. | Wir sind nach Berlin gefahren. || fahren с sein.
+c Letzte Woche ___ ich in München. | war | hatte | habe || Где-то быть: war.
+--- hoeren: Montagmorgen
+A: Na, wie war dein Wochenende?
+B: Schön! Am Samstag sind wir an den See gefahren. Das Wasser war kalt, aber ich bin trotzdem geschwommen.
+A: Wirklich? Und am Sonntag?
+B: Am Sonntag habe ich lange geschlafen und dann mit meiner Mutter gekocht. Und du?
+A: Ich bin zu Hause geblieben. Ich habe die ganze Wohnung geputzt.
+B: Die ganze Wohnung?
+A: Na ja. Die Küche.
+? c Что делали в субботу? | ездили на озеро | готовили | убирали || an den See gefahren.
+? c Вода была | холодная | тёплая | грязная || Das Wasser war kalt.
+? c Что на самом деле убрал второй? | кухню | всю квартиру | ничего || Na ja. Die Küche.
+--- lesen: Postkarte aus Hamburg
+Liebe Dina, viele Grüße aus Hamburg! Wir sind am Freitag mit dem Zug gekommen. Der Zug war natürlich zu spät. Am Samstag haben wir den Hafen gesehen und ein Schiff fotografiert. Dann haben wir Fischbrötchen gegessen. Das war sehr lecker! Am Abend sind wir in ein Konzert gegangen. Heute regnet es, aber das ist hier normal. Morgen fahren wir nach Hause. Bis bald! Dein Rustam
+? c На чём приехали? | на поезде | на корабле | на машине || mit dem Zug.
+? c Что ели? | булочки с рыбой | пиццу | брецели || Fischbrötchen.
+? c Какая погода сегодня? | дождь | снег | солнце || Heute regnet es.
+--- schreiben: Мои выходные
+Напишите другу, что вы делали в прошлые выходные.
+* Am Samstag habe ich …
+* Am Sonntag bin ich …
+* Es war …
+words: 28-38
+--- sprechen: Вчера
+Расскажите, что вы делали вчера: утром, днём и вечером.
+* Zuerst habe ich …
+* Dann bin ich …
+seconds: 30

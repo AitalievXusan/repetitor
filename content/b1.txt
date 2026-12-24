@@ -1,0 +1,428 @@
+=== b1-01
+de: Könnten Sie das bitte wiederholen?
+ru: Konjunktiv II: вежливость и мечты
+goals: вежливо просить; говорить о нереальном; давать советы
+topic: konjunktiv2
+--- theorie
+Konjunktiv II соответствует русской частице «бы». Он нужен в трёх случаях: вежливая просьба, совет и мечта.
+
+**Könnten Sie mir helfen?** Не могли бы вы помочь? **An deiner Stelle würde ich warten.** На твоём месте я бы подождал. **Wenn ich Zeit hätte, würde ich mehr lesen.** Было бы время, читал бы больше.
+
+Большинству глаголов хватает **würde** + начальная форма. У самых частых есть свои формы:
+
+| | ich / er | wir / Sie |
+|---|---|---|
+| sein | wäre | wären |
+| haben | hätte | hätten |
+| können | könnte | könnten |
+| müssen | müsste | müssten |
+| dürfen | dürfte | dürften |
+| sollen | sollte | sollten |
+
+Условие можно начать без wenn, тогда глагол выходит вперёд: **Hätte ich Zeit, käme ich mit.**
+
+«Ich will» звучит резко, «ich möchte» вежливо, «ich hätte gern» ещё мягче, а «ich würde mich freuen, wenn …» открывает почти любую дверь.
+--- wortschatz
+die Bitte | die Bitten | просьба | Ich hätte eine Bitte.
+der Vorschlag | die Vorschläge | предложение | Ein guter Vorschlag!
+wiederholen | | повторять | Könnten Sie das wiederholen?
+an deiner Stelle | | на твоём месте | An deiner Stelle würde ich fragen.
+der Rat | die Ratschläge | совет | Danke für den Rat.
+unhöflich | | невежливый | Das klingt unhöflich.
+sich freuen über (Akk.) | | радоваться чему-то | Ich würde mich über eine Antwort freuen.
+der Traum | die Träume | мечта, сон | Das wäre ein Traum!
+--- uebung
+c ___ Sie mir bitte helfen? | Könnten | Können würden | Konnten || konnten без умлаута это прошедшее время.
+g Wenn ich mehr Geld ___, würde ich reisen. (haben) | hätte || hätte.
+c An deiner Stelle ___ ich zum Arzt gehen. | würde | wurde | werde || wurde это прошедшее от werden.
+g Es ___ schön, wenn du kommst. (sein) | wäre || wäre.
+o Ich hätte gern einen Termin für nächste Woche. | Я хотел бы записаться на следующую неделю. || Вежливая просьба.
+c Du ___ mehr schlafen. (совет) | solltest | solltet | sollst du || du solltest.
+c Hätte ich Zeit, ___ ich dir. | würde ich helfen | hülfe ich helfen | helfe werde || Условие без wenn.
+t Не могли бы вы повторить? | Könnten Sie das wiederholen? / Könnten Sie das bitte wiederholen? / Könnten Sie wiederholen? || Самая полезная фраза уровня.
+--- quiz
+c Что вежливее всего? | Könnten Sie das Fenster schließen? | Fenster zu! | Sie müssen das Fenster schließen. || Konjunktiv II смягчает просьбу.
+g Wenn ich du ___, würde ich anrufen. (sein) | wäre || wenn ich du wäre.
+c Ich ___ gern ein Zimmer reservieren. | würde | werde | wurde || würde gern.
+c Wenn es nicht regnen ___, gingen wir spazieren. | würde | wird | wurde || Нереальное условие.
+g ___ ich hier kurz warten? (dürfen, очень вежливо) | Dürfte || dürfte.
+c Es wäre besser, wenn du früher ___. | kämst | kommst | gekommen || Нереальное: kämst.
+o Wenn ich reich wäre, würde ich trotzdem arbeiten. | Был бы я богат, всё равно работал бы. || Два глагола через запятую.
+c «Ich hätte da eine Frage» значит, что вопрос | есть прямо сейчас | был раньше | не важен || Просто вежливая форма.
+g Wir ___ dir helfen, aber wir haben keine Zeit. (können) | könnten || Возможность, которой нет.
+t На твоём месте я бы подождал. | An deiner Stelle würde ich warten. || würde + warten.
+--- hoeren: Beim Amt
+A: Guten Morgen. Ich würde gern einen neuen Aufenthaltstitel beantragen.
+B: Haben Sie einen Termin?
+A: Nein. Könnte ich vielleicht ohne Termin …?
+B: Das wäre schön, geht aber leider nicht. Der nächste freie Termin ist in elf Wochen.
+A: In elf Wochen? Mein Titel läuft aber in sechs Wochen ab. Was würden Sie an meiner Stelle tun?
+B: Ich würde online schauen, jeden Morgen um sieben. Dann werden abgesagte Termine wieder frei.
+A: Könnten Sie das bitte noch einmal wiederholen? Um sieben?
+B: Um sieben. Punkt sieben. Um zwei nach sieben ist alles weg.
+A: Und wenn ich keinen Termin finde?
+B: Dann schreiben Sie uns eine E-Mail. Sie bekommen eine Bestätigung, und damit dürfen Sie erst mal weiter hier wohnen und arbeiten. Drucken Sie sie aus!
+A: Ausdrucken? Könnte ich sie nicht einfach auf dem Handy zeigen?
+B: Theoretisch ja. Aber an Ihrer Stelle würde ich sie ausdrucken. Zweimal.
+A: Vielen Dank. Sie waren sehr nett.
+B: Gern. Sagen Sie das bitte niemandem.
+? c В чём проблема? | запись только через 11 недель | нет документов | закрыто || Der nächste freie Termin ist in elf Wochen.
+? c Что советует сотрудница? | проверять сайт в семь утра | прийти завтра | позвонить || jeden Morgen um sieben.
+? c Что нужно распечатать? | подтверждение | паспорт | расписание || die Bestätigung.
+--- lesen: Der höfliche Zettel
+In deutschen Mietshäusern spricht man selten direkt über Probleme. Man schreibt einen Zettel. Der klassische Zettel beginnt mit „Liebe Nachbarn“ und endet mit „Vielen Dank für Ihr Verständnis“. Dazwischen steht Krieg.
+„Es wäre schön, wenn die Person aus dem vierten Stock ihre Schuhe nicht mehr vor die Tür stellen würde“, liest man da. Oder: „Könnte derjenige, der nachts um zwei Schlagzeug spielt, das vielleicht nachmittags tun?“ Je höflicher der Konjunktiv, desto wütender der Autor. Wer „würde“, „könnte“ und „wäre“ in einem Satz benutzt, schläft seit Wochen schlecht.
+Eine Studentin aus Leipzig sammelt solche Zettel seit fünf Jahren. Ihr Lieblingszettel hing an einer Waschmaschine: „Ich würde mich freuen, meine Socken wiederzusehen. Sie sind blau. Ich bin nicht böse. Nur traurig.“ Zwei Tage später lagen die Socken gewaschen und gefaltet auf der Maschine, daneben ein zweiter Zettel: „Es tut mir leid. Ich hätte früher schauen sollen. Möchten Sie einen Kaffee?“ Die beiden sind heute verheiratet.
+? c Чем вежливее записка, тем её автор | злее | добрее | моложе || desto wütender der Autor.
+? c Где висела любимая записка студентки? | на стиральной машине | на двери | в лифте || an einer Waschmaschine.
+? c Чем закончилась история с носками? | свадьбой | ссорой | ничем || Die beiden sind heute verheiratet.
+--- schreiben: Вежливая записка
+Сосед сверху каждый вечер двигает мебель. Напишите записку: вежливо, но понятно.
+* Es wäre schön, wenn …
+* Könnten Sie vielleicht …
+* Vielen Dank für Ihr Verständnis
+words: 60-90
+--- sprechen: Совет другу
+Друг хочет уволиться без нового места. Что бы вы сделали на его месте?
+* An deiner Stelle würde ich …
+* Du solltest …
+* Wenn ich …, würde ich …
+seconds: 60
+=== b1-02
+de: Die Frau, die alles weiß
+ru: Relativsätze: который
+goals: описывать людей и вещи; выбирать падеж для «который»; соединять два предложения
+topic: relativsatz
+--- theorie
+Слово «который» совпадает с артиклем: **der Mann, der** dort steht. Перед ним всегда запятая, а глагол уходит в конец.
+
+**Род и число** берут у слова, к которому относится «который». **Падеж** берут из самого придаточного:
+
+- der Mann, **der** hier wohnt (он живёт, Nominativ)
+- der Mann, **den** ich kenne (я знаю его, Akkusativ)
+- der Mann, **dem** ich helfe (я помогаю ему, Dativ)
+
+Формы те же, что у артикля, кроме Dativ множественного числа: **denen**. Die Leute, **denen** ich helfe.
+
+Предлог ставят перед «который»: die Firma, **bei der** ich arbeite. Место можно заменить словом **wo**: die Stadt, **wo** ich wohne.
+
+После alles, nichts, etwas и целого предложения берут **was**: Das ist alles, **was** ich weiß.
+--- wortschatz
+die Kollegin | die Kolleginnen | коллега (ж) | Die Kollegin, die neben mir sitzt.
+die Firma | die Firmen | фирма | Die Firma, bei der ich arbeite.
+der Chef | die Chefs | начальник | Der Chef, den alle mögen.
+kennenlernen | | познакомиться | Wo habt ihr euch kennengelernt?
+sich erinnern an (Akk.) | | помнить | Ich erinnere mich an ihn.
+zuverlässig | | надёжный | Sie ist sehr zuverlässig.
+die Eigenschaft | die Eigenschaften | качество | Welche Eigenschaften sind wichtig?
+der Vertrag | die Verträge | договор | Der Vertrag, den ich unterschrieben habe.
+--- uebung
+c Das ist der Mann, ___ ich gestern gesehen habe. | den | der | dem || Кого видел: Akkusativ.
+c Die Frau, ___ dort steht, ist meine Chefin. | die | der | den || Она стоит: Nominativ.
+g Das Kind, ___ ich helfe, heißt Ali. | dem || helfen с Dativ.
+c Die Leute, mit ___ ich arbeite, sind nett. | denen | den | die || Dativ множественного: denen.
+c Das ist alles, ___ ich weiß. | was | das | dass || После alles: was.
+o Das Buch, das du mir gegeben hast, ist spannend. | Книга, которую ты мне дал, увлекательная. || hast в конце придаточного.
+g Die Firma, bei ___ ich arbeite, ist klein. | der || die Firma, Dativ der.
+t Женщина, которая здесь живёт. | Die Frau, die hier wohnt. / Die Frau, die hier lebt. || die … die.
+--- quiz
+c Der Film, ___ wir gesehen haben, war lang. | den | der | dem || Что видели: Akkusativ.
+c Das Auto, ___ vor dem Haus steht, ist neu. | das | was | dem || Nominativ среднего рода.
+g Meine Freundin, ___ in Wien lebt, kommt morgen. | die || Она живёт.
+c Der Arzt, zu ___ ich gehe, spricht Russisch. | dem | den | der || zu с Dativ.
+c Es gibt nichts, ___ er nicht kann. | was | das | der || После nichts: was.
+g Die Kinder, ___ ich Deutsch beibringe, sind klug. | denen || Кому: Dativ множественного.
+c Где стоит глагол в Relativsatz? | в конце | на втором месте | в начале || Как в любом придаточном.
+o Der Schlüssel, den ich suche, ist rot. | Ключ, который я ищу, красный. || Кого, что: den.
+c Die Stadt, ___ ich geboren bin, ist klein. | in der | in die | der || Где: in der.
+c Падеж слова «который» зависит от | придаточного | главного | порядка слов || Из главного берут только род и число.
+--- hoeren: Die neue Kollegin
+A: Hast du schon die neue Kollegin kennengelernt?
+B: Meinst du die, die jeden Tag mit dem Rennrad kommt?
+A: Nein, die, der der Drucker gehorcht.
+B: Ach, die! Der Drucker, der seit 2019 nicht funktioniert?
+A: Genau der. Sie hat etwas gemacht, was niemand verstanden hat, und jetzt druckt er.
+B: Das ist unglaublich. Woher kommt sie?
+A: Aus Samarkand. Sie hat vorher bei einer Firma gearbeitet, die Software für Krankenhäuser macht. Und sie spricht fünf Sprachen.
+B: Und was macht sie bei uns?
+A: Sie ersetzt Herrn Krause.
+B: Den Herrn Krause, dem der Drucker nicht einmal geantwortet hat?
+A: Den. Übrigens, der Kuchen, der in der Küche steht, ist auch von ihr.
+B: Weißt du was? Ich glaube, das ist die Person, auf die wir zehn Jahre gewartet haben.
+A: Dann sag ihr das. Aber erst nach der Pause. Sie repariert gerade die Kaffeemaschine.
+? c Что починила новая сотрудница? | принтер | велосипед | компьютер || jetzt druckt er.
+? c Где она работала раньше? | в фирме с софтом для больниц | в больнице | в пекарне || Software für Krankenhäuser.
+? c Кого она заменяет? | господина Краузе | начальника | никого || Sie ersetzt Herrn Krause.
+--- lesen: Wen sucht die Firma wirklich?
+Stellenanzeigen haben eine eigene Sprache, die man zuerst lernen muss. „Wir suchen einen Menschen, der flexibel ist“, steht da. Das bedeutet: Sie arbeiten auch am Samstag. „Eine Person, die gern Verantwortung übernimmt“ macht die Arbeit von zwei Leuten. Und das „junge, dynamische Team, in dem Sie sich wohlfühlen“, ist ein Team, das noch nie Urlaub hatte.
+Karin Lorenz, die seit zwanzig Jahren in einer Personalabteilung arbeitet, lacht darüber. „Es gibt Sätze, die in jeder Anzeige stehen und die niemand glaubt“, sagt sie. Ihr Rat an alle, denen die deutsche Bewerbung Angst macht: Schreiben Sie einen Brief, den wirklich nur Sie schreiben können. Der Bewerber, an den sie sich am besten erinnert, schrieb nur drei Sätze: „Ich kann nicht alles, was Sie suchen. Das, was ich nicht kann, lerne ich schnell. Fragen Sie den Chef, bei dem ich sechs Jahre war.“ Sie hat gefragt. Der Mann, den sie damals eingestellt hat, leitet heute die Abteilung.
+? c Что на самом деле значит «flexibel»? | работа по субботам | свободный график | удалёнка || Sie arbeiten auch am Samstag.
+? c Что советует Карин Лоренц? | написать своё, а не шаблон | писать длинно | врать || einen Brief, den nur Sie schreiben können.
+? c Кем стал запомнившийся ей кандидат? | руководителем отдела | её мужем | конкурентом || leitet heute die Abteilung.
+--- schreiben: Человек, который помог
+Напишите о человеке, который помог вам в новой стране, городе или на работе.
+* Das ist eine Person, die …
+* …, dem/der ich danken möchte
+words: 60-90
+--- sprechen: Угадай, кто это
+Опишите известного человека, не называя имени. Используйте «который» не меньше трёх раз.
+* ein Mensch, der …
+* die Stadt, in der …
+seconds: 60
+=== b1-03
+de: Hier wird gebaut
+ru: Passiv: неважно, кто это сделал
+goals: читать инструкции и таблички; говорить о процессе; переводить активную фразу в пассив
+topic: passiv
+--- theorie
+Passiv нужен, когда важно действие, а не тот, кто его делает: **Das Haus wird gebaut.** Дом строят.
+
+Формула: **werden** + Partizip II.
+
+| Время | Пример |
+|---|---|
+| Präsens | Das Auto **wird** repariert. |
+| Präteritum | Das Auto **wurde** repariert. |
+| Perfekt | Das Auto **ist** repariert **worden**. |
+
+Обратите внимание: worden, а не geworden.
+
+Кто сделал, добавляют через **von** + Dativ: Das Bild wurde **von einem Kind** gemalt.
+
+С модальным глаголом: Das Formular **muss** ausgefüllt **werden**.
+
+Немцы любят Passiv за то, что он никого не обвиняет. «Der Kaffee wurde getrunken» говорят на кухне в офисе, когда точно знают, кем.
+
+Бывает и без подлежащего: **Hier wird nicht geraucht.** Здесь не курят. Это приказ.
+--- wortschatz
+das Formular | die Formulare | бланк | Das Formular muss ausgefüllt werden.
+ausfüllen | | заполнять | Bitte füllen Sie das Formular aus.
+die Unterschrift | die Unterschriften | подпись | Hier fehlt eine Unterschrift.
+herstellen | | производить | Wo wird das hergestellt?
+reparieren | | ремонтировать | Der Aufzug wird repariert.
+die Baustelle | die Baustellen | стройка | Vorsicht, Baustelle!
+liefern | | доставлять | Das Paket wird morgen geliefert.
+erfinden | | изобретать | Wer hat das erfunden?
+--- uebung
+c Das Haus ___ gerade gebaut. | wird | ist | hat || Процесс: werden.
+c Das Paket ___ gestern geliefert. | wurde | würde | wird || Прошедшее без умлаута.
+g Das Formular muss ausgefüllt ___. | werden || С модальным: Partizip + werden.
+c Der Brief ist schon geschrieben ___. | worden | geworden | werden || В Passiv: worden.
+c Das Bild wurde ___ meiner Tochter gemalt. | von | bei | für || Исполнитель через von.
+o Hier wird nicht geraucht. | Здесь не курят. || Запрет без подлежащего.
+g Die Brücke ___ 1889 gebaut. (Präteritum) | wurde || wurde gebaut.
+t Машину ремонтируют. | Das Auto wird repariert. / Das Auto wird gerade repariert. || Процесс в настоящем.
+--- quiz
+c Bier ___ aus Wasser, Hopfen und Malz gemacht. | wird | ist | werden || Единственное число.
+g Der Dieb ___ gestern gefasst. | wurde || Прошедшее.
+c Die Rechnung ___ noch bezahlt werden. | muss | wird | ist || С модальным глаголом.
+c Активная фраза: Man baut hier eine Schule. В пассиве: | Hier wird eine Schule gebaut. | Hier baut eine Schule. | Hier ist eine Schule bauen. || man исчезает.
+g Das Fenster ist repariert ___. | worden || Perfekt Passiv.
+c «Der Kuchen wurde gegessen» не сообщает, | кто съел | что съели | когда || В этом и прелесть пассива.
+c Die Pakete ___ morgen geliefert. | werden | wird | worden || Множественное число.
+o Das Telefon wurde von Philipp Reis erfunden. | Телефон изобрёл Филипп Райс. || von и имя.
+c wurde и würde: где Passiv? | Er wurde gefragt. | Er würde fragen. | Er würde gern fragen. || würde это «бы».
+t Здесь строят школу. | Hier wird eine Schule gebaut. || werden + Partizip.
+--- hoeren: Der Aufzug
+A: Hausverwaltung Brandt, guten Tag.
+B: Guten Tag, Rahimov, Lindenstraße 9. Der Aufzug funktioniert schon wieder nicht.
+A: Das ist uns bekannt. Er wird gerade repariert.
+B: Das wurde mir letzte Woche auch gesagt. Und die Woche davor.
+A: Es wurde ein Ersatzteil bestellt. Es muss nur noch geliefert werden.
+B: Von wo denn? Vom Mond?
+A: Aus Stuttgart. Aber der Mitarbeiter, von dem es verschickt wird, ist im Urlaub.
+B: Ich wohne im sechsten Stock. Meine Mutter ist 78 und wird seit drei Wochen von mir nach oben getragen.
+A: Das tut mir sehr leid. Ich kann Ihnen anbieten, dass die Miete für diesen Monat reduziert wird.
+B: Um wie viel?
+A: Das wird noch geprüft.
+B: Von wem?
+A: Von dem Kollegen in Stuttgart.
+? c Почему лифт ещё не работает? | ждут запчасть | нет денег | его меняют || Es muss nur noch geliefert werden.
+? c На каком этаже живёт мужчина? | на шестом | на девятом | на третьем || im sechsten Stock.
+? c Что ему предложили? | снизить аренду | переехать | подождать месяц || dass die Miete reduziert wird.
+--- lesen: Wie eine Brezel gemacht wird
+Zuerst wird aus Mehl, Wasser, Salz, Hefe und etwas Butter ein fester Teig gemacht. Der Teig wird zehn Minuten geknetet und muss dann ruhen. Danach wird er in Stücke geteilt, und jedes Stück wird zu einer langen Rolle geformt: in der Mitte dick, an den Enden dünn. Jetzt kommt der Moment, vor dem jeder Lehrling Angst hat. Die Rolle wird mit einer schnellen Bewegung in die Luft geworfen, gedreht und wieder gefangen. Ein guter Bäcker braucht dafür zwei Sekunden. Beim ersten Mal liegt der Teig meistens auf dem Boden.
+Bevor die Brezel gebacken wird, wird sie kurz in Lauge getaucht. Dadurch bekommt sie ihre braune Farbe. Der Legende nach wurde das durch einen Fehler entdeckt: In München wurden Brezeln 1839 aus Versehen nicht mit Zuckerwasser, sondern mit einer Reinigungslösung bestrichen. Sie wurden trotzdem verkauft. Niemand wurde krank, alle wollten mehr.
+Zum Schluss wird grobes Salz darauf gestreut. Gegessen wird die Brezel am besten am selben Tag. Am nächsten Tag kann sie nur noch als Werkzeug benutzt werden.
+? c Какой момент пугает учеников? | когда крутят тесто в воздухе | когда месят | когда солят || in die Luft geworfen.
+? c Откуда коричневый цвет? | от щёлочного раствора | от сахара | от масла || in Lauge getaucht.
+? c Что говорят о вчерашней брецели? | твёрдая как инструмент | вкуснее | дешевле || als Werkzeug benutzt.
+--- schreiben: Как это делается
+Опишите, как готовят блюдо вашей страны. Используйте Passiv.
+* Zuerst wird … geschnitten.
+* Danach wird …
+* Zum Schluss …
+words: 60-90
+--- sprechen: Что сломалось
+Позвоните в управляющую компанию: объясните, что сломалось и что нужно сделать.
+* … muss repariert werden
+* Wann wird …?
+seconds: 60
+=== b1-04
+de: Obwohl es regnet
+ru: Цель и препятствие: um … zu, damit, obwohl
+goals: объяснять, зачем вы это делаете; возражать; писать связный текст
+topic: konnektoren
+--- theorie
+**Зачем?** Если действует один и тот же человек, берут **um … zu**: Ich lerne, **um** die Prüfung **zu bestehen**. Если люди разные, берут **damit**: Ich erkläre es, **damit** du es verstehst.
+
+У отделяемых глаголов zu встаёт внутрь: um früh auf**zu**stehen.
+
+**Несмотря на**: два способа и разный порядок слов.
+
+- **obwohl** + придаточное, глагол в конце: Ich gehe raus, **obwohl** es **regnet**.
+- **trotzdem** + глагол сразу после: Es regnet. **Trotzdem gehe** ich raus.
+
+То же с причиной и следствием: weil … глагол в конце, **deshalb** и сразу глагол: Es regnet, **deshalb bleibe** ich zu Hause.
+
+После многих глаголов и выражений нужен **zu + Infinitiv** без um: Ich versuche, pünktlich **zu** sein. Es ist schwer, früh auf**zu**stehen. Но после модальных глаголов zu не ставят никогда.
+--- wortschatz
+das Ziel | die Ziele | цель | Mein Ziel ist B2.
+versuchen | | пытаться | Ich versuche, mehr zu lesen.
+die Prüfung | die Prüfungen | экзамен | Er hat die Prüfung bestanden.
+bestehen | | сдать (успешно) | Ich möchte die Prüfung bestehen.
+trotzdem | | всё равно, тем не менее | Trotzdem mache ich weiter.
+deshalb | | поэтому | Deshalb bin ich hier.
+sich gewöhnen an (Akk.) | | привыкать | Ich gewöhne mich an das Wetter.
+aufgeben | | сдаваться, бросать | Gib nicht auf!
+--- uebung
+c Ich spare Geld, ___ ein Auto zu kaufen. | um | damit | für || Один и тот же человек: um … zu.
+c Ich spreche langsam, ___ alle mich verstehen. | damit | um | dass || Разные люди: damit.
+c Es ist kalt. ___ gehe ich schwimmen. | Trotzdem | Obwohl | Weil || После trotzdem сразу глагол.
+g ___ er krank ist, arbeitet er. (хотя) | Obwohl || Глагол ist в конце.
+c Ich versuche, früher ___. | aufzustehen | zu aufstehen | aufstehen zu || zu внутри глагола.
+o Ich lerne Deutsch, um in Wien zu studieren. | Я учу немецкий, чтобы учиться в Вене. || zu перед глаголом в конце.
+c Der Bus kommt nicht, deshalb ___ zu Fuß. | gehe ich | ich gehe | ich zu gehen || После deshalb глагол.
+c Ich kann heute nicht ___. | kommen | zu kommen | um zu kommen || После модального без zu.
+--- quiz
+c Sie arbeitet viel, ___ ihre Kinder studieren können. | damit | um | trotzdem || Люди разные.
+g Er geht joggen, um fit ___ bleiben. | zu || um … zu.
+c ___ es spät ist, bin ich nicht müde. | Obwohl | Trotzdem | Deshalb || Придаточное с глаголом в конце.
+c Ich habe keine Lust, ___. | zu kochen | kochen | um kochen || Lust haben, zu …
+c Es ist wichtig, viel ___. | zu trinken | trinken | getrunken || Es ist wichtig, zu …
+o Er ist müde, trotzdem arbeitet er weiter. | Он устал, но всё равно работает дальше. || trotzdem и глагол.
+g Ich bin hier, ___ dir zu helfen. | um || Цель с zu.
+c Ich hoffe, dich bald ___. | wiederzusehen | zu wiedersehen | wiedersehen || Отделяемая приставка.
+c Du musst mehr ___. | üben | zu üben | geübt || После müssen без zu.
+t Хотя идёт дождь, я иду гулять. | Obwohl es regnet, gehe ich spazieren. || Два глагола через запятую.
+--- hoeren: Der Neujahrsvorsatz
+A: Und, was nimmst du dir für das neue Jahr vor?
+B: Ich stehe jeden Tag um sechs auf, um vor der Arbeit zu laufen.
+A: Das hast du letztes Jahr auch gesagt.
+B: Ja, und ich bin auch gelaufen. Im Januar. Zweimal.
+A: Obwohl du dir extra teure Schuhe gekauft hast!
+B: Die Schuhe waren zu schön, um sie schmutzig zu machen.
+A: Weißt du, was bei mir funktioniert hat? Ich habe mir ein ganz kleines Ziel gesetzt. Zehn Minuten Deutsch am Tag, mehr nicht.
+B: Zehn Minuten? Das bringt doch nichts.
+A: Das dachte ich auch. Trotzdem habe ich es versucht. Nach einem halben Jahr habe ich angefangen, länger zu machen, ohne es zu merken.
+B: Und jetzt?
+A: Jetzt streite ich mich mit meinem Vermieter auf Deutsch.
+B: Gewinnst du?
+A: Noch nicht. Deshalb lerne ich weiter.
+? c Сколько раз он бегал в январе? | два | каждый день | ни разу || Im Januar. Zweimal.
+? c Какая цель сработала у второго? | маленькая, 10 минут в день | огромная | никакая || ein ganz kleines Ziel.
+? c Зачем он учит немецкий дальше? | чтобы выигрывать споры с хозяином | для экзамена | ради работы || Deshalb lerne ich weiter.
+--- lesen: Warum lernt man mit fünfzig noch Deutsch?
+Als Gulnara Yusupova mit einundfünfzig nach Dortmund zog, um bei ihrer Tochter zu leben, konnte sie genau drei Wörter: „danke“, „bitte“ und „Kartoffel“. „Damit kommt man weiter, als man denkt“, sagt sie heute.
+Obwohl ihre Tochter alles für sie übersetzen wollte, meldete sie sich nach zwei Monaten zu einem Kurs an. Der Grund war ein Brief von der Krankenkasse. „Ich wollte nicht jedes Mal warten, bis mein Kind von der Arbeit kommt, um meine eigene Post zu verstehen.“ Im Kurs war sie die Älteste. Die Jungen lernten schneller, trotzdem gab sie nicht auf. Um die Artikel zu lernen, klebte sie farbige Zettel auf jeden Gegenstand in der Wohnung. Sogar der Hund bekam einen.
+Nach zwei Jahren bestand sie die Prüfung B1. Heute arbeitet sie in einer Bibliothek und hilft anderen, Formulare auszufüllen. Ob es schwer war? „Natürlich. Deutsch ist eine Sprache, in der man bis zum Ende des Satzes warten muss, um zu erfahren, worum es geht. Aber ich bin Mutter von vier Kindern. Warten kann ich.“
+? c Что заставило Гульнару пойти на курсы? | письмо, которое она не поняла | дочь | работа || ein Brief von der Krankenkasse.
+? c Как она учила артикли? | цветными бумажками на вещах | по приложению | с собакой || farbige Zettel.
+? c Кем она работает? | в библиотеке | в больнице | учителем || in einer Bibliothek.
+--- schreiben: Моя цель
+Напишите, какую цель вы поставили, что вам мешает и почему вы всё равно продолжаете.
+* Ich möchte …, um … zu …
+* Obwohl …
+* Trotzdem …
+words: 60-90
+--- sprechen: Почему вы не сдаётесь
+Расскажите о деле, которое было трудным, но вы его закончили.
+* Es war schwer, … zu …
+* Trotzdem …
+seconds: 60
+=== b1-05
+de: Es war einmal
+ru: Präteritum и Plusquamperfekt
+goals: читать рассказы и новости; рассказать историю по порядку; показать, что было раньше
+topic: praeteritum
+--- theorie
+**Präteritum** это время книг, новостей и сказок. В разговоре его заменяет Perfekt, кроме sein, haben и модальных: war, hatte, konnte, musste.
+
+Правильные глаголы: основа + **-te**: machte, sagte, wohnte. Неправильные меняют гласную и в ich / er не имеют окончания: ging, kam, sah, fand, blieb, schrieb, gab.
+
+| | sagen | gehen |
+|---|---|---|
+| ich, er | sagte | ging |
+| du | sagtest | gingst |
+| wir, sie | sagten | gingen |
+
+**Plusquamperfekt** показывает, что случилось ещё раньше: hatte / war + Partizip II.
+**Nachdem** er **gegessen hatte**, ging er schlafen. После того как поел, пошёл спать.
+
+**als** и **wenn** в прошлом: **als**, если это было один раз, **wenn**, если каждый раз.
+**Als** ich klein war, … **Immer wenn** es regnete, …
+--- wortschatz
+die Geschichte | die Geschichten | история | Eine wahre Geschichte.
+plötzlich | | вдруг | Plötzlich ging das Licht aus.
+nachdem | | после того как | Nachdem er gegessen hatte, …
+während | | в то время как | Während sie schlief, …
+geschehen | | происходить | Was ist geschehen?
+verschwinden | | исчезать | Der Mann verschwand.
+der Koffer | die Koffer | чемодан | Mein Koffer war weg.
+erst | | лишь, только | Erst am Abend kam er zurück.
+--- uebung
+g Er ___ nach Hause. (gehen, Präteritum) | ging || Без окончания.
+c ___ ich klein war, wohnten wir auf dem Land. | Als | Wenn | Wann || Один период в прошлом: als.
+c Immer ___ er kam, brachte er Blumen mit. | wenn | als | wann || Каждый раз: wenn.
+g Nachdem sie gegessen ___, gingen sie spazieren. (haben) | hatten || Раньше прошлого.
+m kommen = kam; sehen = sah; finden = fand; schreiben = schrieb || Меняется гласная.
+c Wir ___ gestern nicht kommen. | konnten | könnten | kannten || Прошедшее без умлаута.
+o Als ich ankam, war der Zug schon weg. | Когда я приехал, поезд уже ушёл. || als и глагол в конце.
+c Nachdem er angekommen ___, rief er an. | war | hatte | ist || ankommen берёт sein: war.
+--- quiz
+g Sie ___ ihm einen Brief. (schreiben, Präteritum) | schrieb || i-e: schrieb.
+c Was geschah zuerst? Nachdem er gefrühstückt hatte, las er Zeitung. | завтрак | газета | одновременно || Plusquamperfekt раньше.
+c Er ___ nichts und ging. | sagte | sagt hatte | gesagt || Правильный глагол.
+c ___ das Telefon klingelte, schlief ich noch. | Als | Wenn | Wann || Один раз.
+g Früher ___ wir kein Auto. (haben) | hatten || hatte + n.
+c Die Kinder ___ im Garten. | spielten | spielteten | gespielt || spielen, spielten.
+g Es ___ einmal ein König. (sein) | war || Начало сказки.
+c Während er kochte, ___ sie den Tisch. | deckte | deckt | hatte gedeckt || Одновременно: Präteritum.
+c Präteritum чаще всего встречается | в книгах и новостях | в чате | в списке покупок || Письменная речь.
+t Когда я был ребёнком, я жил в Ташкенте. | Als ich ein Kind war, wohnte ich in Taschkent. / Als ich Kind war, wohnte ich in Taschkent. / Als ich ein Kind war, lebte ich in Taschkent. || als для прошлого.
+--- hoeren: Der falsche Koffer
+A: Du glaubst nicht, was mir passiert ist, als ich nach Wien geflogen bin.
+B: Erzähl!
+A: Ich kam am Flughafen an, nahm meinen schwarzen Koffer vom Band und fuhr ins Hotel. Dort wollte ich mich für das Bewerbungsgespräch umziehen. Ich machte den Koffer auf und sah: Clownschuhe.
+B: Clownschuhe?
+A: Größe 58. Dazu eine rote Nase und eine Trompete. Ich hatte den falschen Koffer genommen.
+B: Und das Gespräch?
+A: War in vierzig Minuten. Nachdem ich fünf Minuten nur dagesessen hatte, rief ich den Clown an. Seine Nummer stand am Koffer.
+B: Und er?
+A: Er stand gerade in meinem Anzug auf einem Kindergeburtstag und weinte vor Lachen.
+B: Was hast du gemacht?
+A: Ich ging im Pullover zum Gespräch und erzählte genau diese Geschichte.
+B: Hast du die Stelle bekommen?
+A: Ja. Aber die Trompete habe ich ihm erst nach einer Woche zurückgegeben.
+? c Что было в чемодане? | вещи клоуна | костюм | документы || Clownschuhe, eine rote Nase.
+? c Зачем герой приехал в Вену? | на собеседование | в отпуск | на день рождения || Bewerbungsgespräch.
+? c Чем закончилось собеседование? | он получил работу | его не взяли | он опоздал || Hast du die Stelle bekommen? Ja.
+--- lesen: Der Mann im Museum
+In einem kleinen Museum in Norddeutschland arbeitete ein Wächter namens Hinrich Boll. Dreißig Jahre lang saß er auf demselben Stuhl im selben Raum und bewachte dasselbe Bild: eine graue See unter grauem Himmel. Die Besucher blieben selten länger als zehn Sekunden.
+Eines Morgens kam eine Frau, setzte sich auf den Boden und sah das Bild zwei Stunden lang an. Boll wurde nervös. Als sie endlich aufstand, fragte er: „Entschuldigen Sie, was sehen Sie da eigentlich?“ „Das Meer“, sagte sie. „Mein Großvater hat es gemalt, nachdem sein Bruder nicht zurückgekommen war.“ Dann ging sie.
+Nachdem das Museum geschlossen hatte, blieb Boll zum ersten Mal nach Feierabend sitzen. Er hatte dreißig Jahre auf dieses Bild aufgepasst und es nie angesehen. Jetzt bemerkte er ganz hinten, wo das Grau heller wurde, einen winzigen Punkt. War es ein Boot? Kam es, oder fuhr es weg?
+Als er ein Jahr später in Rente ging, durfte er sich ein Geschenk aussuchen. Die Kollegen dachten an eine Uhr. Boll wünschte sich eine zweite Bank vor dem grauen Bild. Sie steht noch heute dort.
+? c Почему женщина долго смотрела на картину? | её написал дед | она художница | ей было скучно || Mein Großvater hat es gemalt.
+? c Что заметил Болль, когда всмотрелся? | маленькую точку вдали | подпись | трещину || einen winzigen Punkt.
+? c Что он попросил в подарок? | скамью перед картиной | часы | саму картину || eine zweite Bank.
+--- schreiben: Случай из жизни
+Расскажите в прошедшем времени историю, которая случилась с вами в дороге.
+* Als ich …
+* Nachdem … hatte/war, …
+* Plötzlich …
+words: 60-90
+--- sprechen: Сказка за минуту
+Перескажите любую сказку в Präteritum.
+* Es war einmal …
+* Eines Tages …
+seconds: 60

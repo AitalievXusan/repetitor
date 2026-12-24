@@ -1,0 +1,421 @@
+=== b2-01
+de: Alles hat ein Ende, nur die Wurst hat zwei
+ru: Двойные союзы: einerseits и andererseits
+goals: взвешивать за и против; строить парные конструкции; спорить без крика
+topic: konnektoren
+--- theorie
+Аргумент звучит увереннее, если у него две части. Для этого в немецком есть парные союзы.
+
+| Союз | Смысл | Пример |
+|---|---|---|
+| sowohl … als auch | и то, и другое | Sie spricht sowohl Usbekisch als auch Russisch. |
+| nicht nur …, sondern auch | не только, но и | Er ist nicht nur klug, sondern auch witzig. |
+| entweder … oder | или, или | Entweder du kommst mit, oder du bleibst hier. |
+| weder … noch | ни, ни | Ich habe weder Zeit noch Lust. |
+| zwar …, aber | хотя и, но | Es ist zwar teuer, aber gut. |
+| einerseits …, andererseits | с одной стороны, с другой | Einerseits ist es praktisch, andererseits riskant. |
+| je …, desto | чем, тем | Je länger ich warte, desto nervöser werde ich. |
+
+**weder … noch** уже содержит отрицание, второе nicht не нужно.
+
+В **je …, desto** порядок слов особый: после je глагол в конце, после desto сразу сравнение и глагол: Je mehr man **übt**, desto besser **spricht** man.
+
+После **einerseits** и **andererseits** сразу идёт глагол.
+--- wortschatz
+der Vorteil | die Vorteile | преимущество | Das hat viele Vorteile.
+der Nachteil | die Nachteile | недостаток | Ein Nachteil ist der Preis.
+die Meinung | die Meinungen | мнение | Meiner Meinung nach …
+überzeugen | | убеждать | Das Argument überzeugt mich.
+abwägen | | взвешивать | Man muss Vor- und Nachteile abwägen.
+der Kompromiss | die Kompromisse | компромисс | Wir finden einen Kompromiss.
+allerdings | | впрочем, однако | Allerdings kostet das viel.
+beziehungsweise | | или же, соответственно | Montag beziehungsweise Dienstag.
+--- uebung
+c Ich habe weder Zeit ___ Geld. | noch | oder | und || weder … noch.
+c Je mehr ich lese, desto ___. | besser verstehe ich | ich verstehe besser | verstehe ich besser mehr || После desto сравнение, затем глагол.
+g Er spricht ___ Deutsch als auch Englisch. | sowohl || sowohl … als auch.
+g Die Wohnung ist zwar klein, ___ gemütlich. | aber || zwar … aber.
+c Entweder wir fahren heute, ___ wir bleiben hier. | oder | noch | sondern || entweder … oder.
+o Einerseits ist das Homeoffice bequem, andererseits fehlen mir die Kollegen. | С одной стороны, удалёнка удобна, с другой, мне не хватает коллег. || Глагол сразу после союза.
+c Sie ist nicht nur Ärztin, ___ auch Sängerin. | sondern | aber | und || nicht nur … sondern auch.
+t Чем раньше, тем лучше. | Je früher, desto besser. / Je eher, desto besser. / Je früher, umso besser. || Устойчивая фраза.
+--- quiz
+c Je älter man wird, ___ schneller vergeht die Zeit. | desto | als | dann || je … desto.
+c Где лишнее слово? | Ich habe weder kein Auto noch ein Fahrrad. | Ich habe weder Auto noch Fahrrad. | Er ist weder jung noch alt. || weder уже отрицает.
+g Das Hotel war ___ teuer, aber sehr sauber. | zwar || Уступка.
+c Andererseits ___ ich ihn auch. | verstehe | ich verstehe | verstehen || Глагол второй.
+g Nicht nur die Kinder, ___ auch die Eltern lachten. | sondern || Второй элемент пары.
+c «И Вена, и Зальцбург» | sowohl Wien als auch Salzburg | weder Wien noch Salzburg | entweder Wien oder Salzburg || Оба сразу.
+o Je länger ich hier lebe, desto wohler fühle ich mich. | Чем дольше я здесь живу, тем лучше себя чувствую. || lebe в конце первой части.
+c Meiner Meinung ___ ist das falsch. | nach | von | aus || Предлог после слова.
+g ___ du sagst es ihm, oder ich tue es. | Entweder || Выбор.
+c Пословица про колбасу означает, что | всё когда-нибудь кончается | колбаса вкусная | надо экономить || Её поют на прощание.
+--- hoeren: Homeoffice oder Büro?
+A: In unserer Reihe „Zwei Meinungen“ diskutieren heute Sabine Kraft und Jens Albers. Frau Kraft, Sie waren drei Jahre im Homeoffice. Warum sind Sie zurück ins Büro gegangen?
+B: Einerseits war es bequem. Ich habe jeden Tag zwei Stunden Fahrt gespart. Andererseits habe ich irgendwann gemerkt, dass ich entweder arbeite oder schlafe. Dazwischen gab es nichts mehr.
+C: Das liegt aber nicht am Homeoffice, sondern an der Organisation. Ich arbeite sowohl konzentrierter als auch weniger, seit ich zu Hause bin.
+B: Sie leben allein, Herr Albers?
+C: Ja, warum?
+B: Ich habe zwei Kinder und einen Hund. Je wichtiger die Videokonferenz, desto lauter der Hund.
+C: Gut, das ist ein Argument. Trotzdem: Im Büro wird man alle elf Minuten unterbrochen. Das ist zwar nett gemeint, aber teuer.
+B: Dafür lösen wir in der Kaffeeküche Probleme, für die wir sonst zehn E-Mails brauchen.
+A: Gibt es denn einen Kompromiss?
+C: Zwei Tage hier, drei Tage dort.
+B: Einverstanden. Allerdings bestimme ich, welche zwei Tage.
+A: Wie Sie hören, liebe Hörerinnen und Hörer, sind sich unsere Gäste weder ganz einig noch ganz uneinig.
+? c Что мешало Сабине Крафт дома? | исчезла граница между работой и жизнью | плохой интернет | скука || entweder arbeite oder schlafe ich.
+? c Аргумент Йенса против офиса | постоянно отвлекают | дорого обедать | далеко ехать || alle elf Minuten unterbrochen.
+? c К чему они пришли? | к смешанному графику | к ссоре | к офису каждый день || Zwei Tage hier, drei Tage dort.
+--- lesen: Warum Deutsche bei Rot stehen bleiben
+Es ist drei Uhr nachts, die Straße ist leer, weit und breit kein Auto. Und trotzdem steht da jemand und wartet, bis die Ampel grün wird. Für viele Zugewanderte ist das der Moment, in dem sie beschließen, dass sie dieses Land entweder lieben oder nie verstehen werden.
+Dabei gibt es für das Stehenbleiben sowohl praktische als auch kulturelle Gründe. Zum einen kostet es fünf Euro, bei Rot zu gehen, und zwar auch nachts. Zum anderen gilt der Satz: „Nur bei Grün, der Kinder wegen.“ Wer bei Rot geht, riskiert nicht nur ein Bußgeld, sondern auch den Blick einer älteren Dame, der deutlich teurer ist.
+Soziologen sehen darin mehr als Gehorsam. Je mehr sich alle an eine Regel halten, desto weniger muss man über sie nachdenken. Die rote Ampel sei zwar unbequem, schaffe aber Vertrauen: Ich verlasse mich darauf, dass auch der Autofahrer hält. Kritiker meinen dagegen, eine Gesellschaft, die nachts vor leeren Straßen wartet, habe verlernt, selbst zu entscheiden.
+Vermutlich haben beide recht. In Berlin wird übrigens weder das eine noch das andere diskutiert. Dort geht man einfach. Einerseits, weil man es eilig hat, andererseits, weil die ältere Dame auch geht.
+? c Сколько стоит переход на красный? | пять евро | пятьдесят евро | бесплатно ночью || Es kostet fünf Euro.
+? c Что соблюдение правила создаёт, по мнению социологов? | доверие | страх | скуку || schaffe aber Vertrauen.
+? c Что происходит в Берлине? | переходят не дожидаясь | стоят дольше всех | спорят об этом || Dort geht man einfach.
+--- schreiben: За и против
+Напишите мнение для форума: стоит ли запретить машины в центре города?
+* Einerseits … andererseits …
+* Je …, desto …
+* Meiner Meinung nach …
+words: 110-160
+--- sprechen: Компромисс
+Вы с соседом по квартире спорите об уборке. Изложите обе стороны и предложите решение.
+* zwar …, aber …
+* entweder … oder …
+seconds: 90
+=== b2-02
+de: Er sagt, er sei krank
+ru: Konjunktiv I: чужие слова
+goals: передавать чужую речь; читать новости; показывать, что вы не ручаетесь за сказанное
+topic: konjunktiv1
+--- theorie
+Konjunktiv I нужен, чтобы пересказать чужие слова и не отвечать за них. «Er **ist** krank» это факт. «Er sagt, er **sei** krank» это его слова, а правда ли это, пусть решает читатель. Поэтому на Konjunktiv I держатся все немецкие новости.
+
+Образуют его от основы инфинитива: er hab**e**, er komm**e**, er woll**e**, er könn**e**. Самый частый глагол неправильный: ich sei, er **sei**, wir seien, sie **seien**.
+
+На практике нужна почти только форма er / sie / es. Там, где Konjunktiv I совпадает с обычной формой, берут Konjunktiv II: Sie sagen, sie **hätten** keine Zeit (haben совпало бы).
+
+Прошедшее в чужой речи одно: **habe / sei** + Partizip II: Er sagte, er **habe** nichts **gewusst**.
+
+Просьбу передают через **solle / möge**: Sie sagte, ich **solle** warten.
+
+Союз dass не обязателен. Без него порядок слов обычный.
+--- wortschatz
+behaupten | | утверждать | Er behauptet, er habe nichts gesehen.
+die Aussage | die Aussagen | высказывание | Diese Aussage ist falsch.
+der Sprecher | die Sprecher | представитель, диктор | Ein Sprecher erklärte, …
+angeblich | | якобы | Er ist angeblich krank.
+laut (Dat.) | | согласно | Laut Polizei gab es keine Verletzten.
+bestreiten | | отрицать, оспаривать | Sie bestreitet das.
+der Zeuge | die Zeugen | свидетель | Ein Zeuge habe alles gesehen.
+die Nachricht | die Nachrichten | новость | Die Nachrichten um acht.
+--- uebung
+c Der Minister sagte, er ___ davon nichts gewusst. | habe | hat | hätten || Konjunktiv I от haben.
+c Sie behauptet, sie ___ krank. | sei | ist gewesen | seid || sei.
+g Er sagt, er ___ morgen. (kommen, Konjunktiv I) | komme || Основа + e.
+c Die Zeugen sagten, sie ___ nichts gesehen. | hätten | haben | habe || haben совпадает, поэтому hätten.
+c Laut ___ Zeitung steigen die Preise. | der | die | das || laut с Dativ.
+g Sie sagte, ich ___ warten. (sollen, Konjunktiv I) | solle || Переданная просьба.
+o Er behauptet, er habe die Rechnung bezahlt. | Он утверждает, что оплатил счёт. || Без dass обычный порядок слов.
+c «Angeblich» показывает, что говорящий | сомневается | уверен | шутит || Якобы.
+--- quiz
+c Konjunktiv I чаще всего встречается в | новостях | рецептах | песнях || Нейтральный пересказ.
+g Die Firma teilt mit, der Umsatz ___ gestiegen. (sein, Konjunktiv I) | sei || sei gestiegen.
+c Er sagte: „Ich bin müde.“ В пересказе: | Er sagte, er sei müde. | Er sagte, ich sei müde. | Er sagte, er bin müde. || Меняется и лицо.
+c Sie sagen, sie ___ keine Zeit. | hätten | habe | haben gehabt || Замена на Konjunktiv II.
+c Er sagte: „Warte!“ | Er sagte, ich solle warten. | Er sagte, ich warte. | Er sagte, warte ich. || solle.
+g Der Zeuge sagt, er ___ den Mann nicht. (kennen, Konjunktiv I) | kenne || Основа + e.
+c Прошедшее: „Ich habe nichts gehört.“ | Sie sagt, sie habe nichts gehört. | Sie sagt, sie hörte nichts gehabt. | Sie sagt, sie sei nichts gehört. || habe + Partizip II.
+c bestreiten значит | отрицать | подтверждать | спорить о цене || Не путать со streiten.
+o Laut Wetterbericht soll es morgen schneien. | По прогнозу завтра будет снег. || soll: так говорят.
+c Журналист пишет «er sei unschuldig». Он считает его невиновным? | неизвестно, это чужие слова | да | нет || В этом и смысл Konjunktiv I.
+--- hoeren: Die Nachrichten
+A: Es ist zwanzig Uhr. Hier sind die Nachrichten.
+Berlin. Die Bahn hat angekündigt, sie wolle bis zum Sommer pünktlicher werden. Eine Sprecherin erklärte, man habe das Problem erkannt. Auf die Frage, warum man es nicht früher erkannt habe, antwortete sie, die Frage sei berechtigt.
+München. Unbekannte haben in der Nacht eine drei Meter große Brezel vom Dach einer Bäckerei gestohlen. Der Besitzer sagte, die Brezel sei aus Holz und habe für ihn vor allem einen persönlichen Wert. Ein Zeuge behauptet, er habe gegen vier Uhr zwei Männer mit einer riesigen Brezel in der U-Bahn gesehen. Er habe sich nichts dabei gedacht, schließlich sei Oktober gewesen.
+Hamburg. Laut einer Studie schlafen die Deutschen schlechter als vor zehn Jahren. Die Forscher raten, man solle das Handy eine Stunde vor dem Schlafengehen weglegen. Der Leiter der Studie räumte ein, er selbst schaffe das auch nicht.
+Und nun das Wetter. Morgen im Norden Regen. Im Süden ebenfalls Regen. Im Westen sei es laut Wetterdienst wechselhaft, das heiße: Regen mit Pausen.
+? c Что заявила железная дорога? | хочет стать пунктуальнее к лету | повысит цены | закроет линии || sie wolle pünktlicher werden.
+? c Почему свидетель не удивился? | был октябрь, время праздника | он спал | он вор || schließlich sei Oktober gewesen.
+? c Что признал руководитель исследования? | сам не соблюдает совет | ошибся в расчётах | плохо спит || er selbst schaffe das auch nicht.
+--- lesen: Der Zeuge, der zu viel sah
+Vor dem Amtsgericht Kassel ging es am Dienstag um einen Gartenzwerg. Der Kläger, ein 71-jähriger Rentner, wirft seinem Nachbarn vor, dieser habe den Zwerg „mit Absicht und bei vollem Bewusstsein“ umgedreht, sodass er nun das Haus des Klägers anstarre. Er könne seitdem nicht mehr auf seiner Terrasse sitzen. Der Zwerg sehe ihn „vorwurfsvoll“ an.
+Der Beklagte bestreitet das. Der Zwerg stehe auf seinem Grundstück und dürfe schauen, wohin er wolle. Im Übrigen habe nicht er ihn gedreht, sondern der Wind.
+Als Zeugin wurde die Nachbarin von gegenüber gehört. Sie sagte aus, sie sehe normalerweise nichts, sie interessiere sich nicht für andere Leute. Am 4. Mai um 6.47 Uhr sei der Beklagte jedoch in Bademantel und Gummistiefeln in den Garten gegangen, habe sich dreimal umgesehen und den Zwerg um exakt neunzig Grad gedreht. Gegen 6.52 Uhr habe er gelächelt.
+Der Richter erklärte, in seiner Laufbahn habe er vieles erlebt. Er schlage vor, dass beide Herren gemeinsam einen Kaffee trinken gehen. Der Zwerg solle bis dahin mit dem Gesicht zur Hecke stehen. Beide stimmten zu. Die Zeugin teilte mit, sie werde das beobachten.
+? c В чём обвиняют соседа? | повернул гнома | украл гнома | разбил гнома || er habe den Zwerg umgedreht.
+? c Как обвиняемый объясняет поворот? | это ветер | это дети | это соседка || nicht er, sondern der Wind.
+? c Что смешного в показаниях свидетельницы? | она «ничего не видит», но знает всё по минутам | она забыла дату | она спала || um 6.47 Uhr, um exakt neunzig Grad.
+--- schreiben: Перескажите спор
+Перескажите для отчёта разговор двух коллег, которые обвиняют друг друга в сорванном сроке. Не вставайте ни на чью сторону.
+* Herr A. behauptet, er habe …
+* Frau B. erklärt, sie sei …
+words: 110-160
+--- sprechen: Выпуск новостей
+Прочитайте от себя короткую новость о своём дне голосом диктора: кто что заявил.
+* … sagte, er habe …
+* laut …
+seconds: 90
+=== b2-03
+de: Die gebackene Brezel, der bellende Hund
+ru: Причастия вместо «который»
+goals: читать плотные тексты; сворачивать придаточные; различать «делающий» и «сделанный»
+topic: partizip
+--- theorie
+Причастие перед существительным заменяет целое придаточное.
+
+- **Partizip I**: инфинитив + d + окончание. Действие идёт сейчас: der **bellende** Hund, собака, которая лает.
+- **Partizip II** + окончание. Действие закончено или направлено на предмет: die **gebackene** Brezel, испечённый брецель.
+
+Окончания обычные, как у любого прилагательного: ein bellend**er** Hund, mit dem reparier**ten** Auto.
+
+Перед причастием можно поставить всё, что к нему относится:
+
+der **seit drei Stunden laut bellende** Hund
+собака, которая уже три часа громко лает
+
+Читать такое нужно с хвоста: артикль → найти существительное → вернуться к середине.
+
+Развернуть обратно помогает «который»: der Hund, **der seit drei Stunden laut bellt**.
+
+В речи так не говорят. Зато в газетах, договорах и письмах из ведомств без этого никуда.
+--- wortschatz
+steigend | | растущий | Steigende Preise ärgern alle.
+wachsen | | расти | Eine schnell wachsende Stadt.
+verletzt | | раненый | Der verletzte Fahrer wurde operiert.
+entscheidend | | решающий | Der entscheidende Moment.
+überraschend | | неожиданный | Ein überraschendes Ergebnis.
+bestehend | | существующий | Der bestehende Vertrag.
+folgend | | следующий | Folgende Unterlagen fehlen.
+die Unterlagen (Pl.) | | документы | Bitte reichen Sie die Unterlagen ein.
+--- uebung
+c Собака, которая лает | der bellende Hund | der gebellte Hund | der bellen Hund || Действие идёт: Partizip I.
+c Подписанный договор | der unterschriebene Vertrag | der unterschreibende Vertrag | der unterschrieben Vertrag || Действие закончено: Partizip II.
+g die steig___ Preise (растущие, целиком окончание) | enden || steigend + en.
+g ein überrasch___ Ergebnis (неожиданный) | endes || das Ergebnis: -es.
+c Das reparierte Auto это | машина, которую починили | машина, которая чинит | машина, которую надо чинить || Partizip II.
+o die von allen erwartete Antwort | ответ, которого все ждали || Причастие прямо перед существительным.
+c Die in Berlin lebende Autorin = Die Autorin, | die in Berlin lebt | die Berlin gelebt hat | in der Berlin lebt || Развернули в придаточное.
+m kochendes Wasser = кипящая вода; gekochtes Wasser = кипячёная вода; schlafendes Kind = спящий ребёнок || Разница Partizip I и II.
+--- quiz
+c Kochendes Wasser | кипит сейчас | уже вскипело | остыло || Partizip I.
+g die gestern gekauft___ Schuhe (окончание) | en || После die во множественном.
+c Das Kind, das weint = | das weinende Kind | das geweinte Kind | das weinen Kind || weinen + d + e.
+c Die geschlossene Tür = | дверь, которую закрыли | дверь, которая закрывает | дверь, которую закроют || Результат.
+g folgend___ Unterlagen fehlen (окончание, без артикля, мн. ч.) | e || Без артикля: -e.
+c Читая длинное определение, сначала ищут | существительное | глагол | запятую || Артикль, потом хвост.
+c Der schwer verletzte Mann = Der Mann, | der schwer verletzt wurde | der schwer verletzt | den er verletzt schwer || Пассивный смысл.
+c Где такие конструкции уместны? | в официальном письме | в чате с другом | в тосте на свадьбе || Письменный стиль.
+o ein seit Jahren leer stehendes Haus | дом, который годами пустует || Время и образ действия перед причастием.
+c eine schnell ___ Stadt (растущий) | wachsende | gewachsene | wachsen || Рост продолжается.
+--- hoeren: Der Brief vom Amt
+A: Rustam, du kannst doch gut Deutsch. Was bedeutet das hier?
+B: Lies mal vor.
+A: „Die von Ihnen am 12. Mai eingereichten, jedoch nicht vollständig ausgefüllten Unterlagen konnten von der dafür zuständigen Stelle leider nicht bearbeitet werden.“
+B: Oh. Moment. Also, von hinten: Unterlagen konnten nicht bearbeitet werden.
+A: Welche Unterlagen?
+B: Die, die du am 12. Mai eingereicht hast. Und die waren nicht vollständig ausgefüllt.
+A: Warum schreiben sie das nicht einfach so?
+B: Weil es dann nur drei Zeilen wären. Weiter?
+A: „Wir bitten Sie daher, das beiliegende, von beiden Ehepartnern unterschriebene Formular innerhalb der gesetzlich vorgesehenen Frist zurückzusenden.“
+B: Einfach: Da liegt ein Formular bei. Unterschreibt beide und schickt es zurück.
+A: Und welche Frist?
+B: Die gesetzlich vorgesehene.
+A: Und wie lange ist die?
+B: Steht nicht drin.
+A: Wo steht es denn?
+B: Vermutlich in einem gesondert verschickten Brief.
+? c Почему документы не обработали? | заполнены не полностью | пришли поздно | потерялись || nicht vollständig ausgefüllt.
+? c Кто должен подписать бланк? | оба супруга | только жена | чиновник || von beiden Ehepartnern.
+? c Чего нет в письме? | срока | бланка | даты подачи || Und wie lange ist die? Steht nicht drin.
+--- lesen: Die schrumpfende Stadt
+Wer mit dem Zug nach Altenrode kommt, sieht zuerst den frisch renovierten Bahnhof und dann lange nichts. Von den einst vierzigtausend Einwohnern der im Harz gelegenen Stadt sind siebzehntausend geblieben. Leer stehende Häuser säumen die sorgfältig gepflasterten Straßen. In den geschlossenen Geschäften hängen noch die längst verblassten Schilder: „Wir sind gleich zurück.“
+Doch seit einigen Jahren geschieht etwas Überraschendes. Die von der Stadt für einen Euro verkauften Häuser ziehen Menschen an, die in den teuren Großstädten keinen Platz mehr finden. Eine aus Teheran stammende Architektin baut eine ehemalige Fleischerei zum Atelier um. Ein junges, aus Köln zugezogenes Paar hat die seit 1998 geschlossene Bäckerei wieder eröffnet. Morgens um sieben steht vor der Tür eine immer länger werdende Schlange.
+Nicht alle sind begeistert. „Die reden komisch“, sagt ein auf dem Marktplatz sitzender alter Mann. Er meint die Kölner. Der Bürgermeister sieht das gelassen. Wichtig sei nicht, woher jemand komme, sondern dass abends wieder Licht brenne. Er zählt die beleuchteten Fenster jede Woche auf seinem Heimweg. Im Januar waren es 212, im Juni schon 260. Ein bescheidenes, aber stetig wachsendes Ergebnis.
+? c Что продают за один евро? | дома | булочки | билеты || Die für einen Euro verkauften Häuser.
+? c Кто заново открыл пекарню? | пара из Кёльна | архитектор из Тегерана | мэр || ein aus Köln zugezogenes Paar.
+? c Чем мэр измеряет успех? | числом горящих окон | налогами | числом школ || Er zählt die beleuchteten Fenster.
+--- schreiben: Как из ведомства
+Напишите официальное письмо в домоуправление о неработающем отоплении. Используйте не меньше трёх причастий.
+* die seit … ausgefallene Heizung
+* die beiliegenden Fotos
+words: 110-160
+--- sprechen: Переведите с канцелярского
+Объясните другу простыми словами фразу: «die von Ihnen eingereichten Unterlagen».
+* Das heißt: …
+* …, die Sie …
+seconds: 90
+=== b2-04
+de: Eine Entscheidung treffen
+ru: Устойчивые пары: существительное с глаголом
+goals: говорить естественно; не переводить дословно; писать деловые письма
+topic: nomenverb
+--- theorie
+По-русски решение «принимают», а по-немецки «встречают»: **eine Entscheidung treffen**. Такие пары нельзя перевести по словам, их запоминают целиком.
+
+| Сочетание | Значение |
+|---|---|
+| eine Entscheidung treffen | принять решение |
+| eine Frage stellen | задать вопрос |
+| Bescheid sagen / geben | дать знать |
+| in Anspruch nehmen | воспользоваться |
+| zur Verfügung stehen | быть в распоряжении |
+| Rücksicht nehmen auf (Akk.) | считаться с |
+| einen Antrag stellen | подать заявление |
+| eine Rolle spielen | играть роль |
+| Kritik üben an (Dat.) | критиковать |
+| in Frage kommen | подходить, годиться |
+
+Часто рядом живёт простой глагол: entscheiden, fragen, beantragen. Смысл тот же, но пара звучит официальнее.
+
+Самая частая ошибка: *eine Frage fragen* и *eine Entscheidung machen*. Немец поймёт, но поморщится.
+--- wortschatz
+die Entscheidung | die Entscheidungen | решение | Wir treffen eine Entscheidung.
+der Antrag | die Anträge | заявление | Ich stelle einen Antrag.
+die Verfügung | die Verfügungen | распоряжение | Ich stehe Ihnen zur Verfügung.
+der Bescheid | die Bescheide | ответ, извещение | Sag mir bitte Bescheid!
+die Rücksicht | die Rücksichten | внимание к другим | Nehmen Sie Rücksicht!
+der Einfluss | die Einflüsse | влияние | Das hat großen Einfluss auf uns.
+die Verantwortung | die Verantwortungen | ответственность | Ich übernehme die Verantwortung.
+der Zweifel | die Zweifel | сомнение | Das steht außer Zweifel.
+--- uebung
+c eine Entscheidung ___ | treffen | machen | geben || Решение «встречают».
+c eine Frage ___ | stellen | fragen | machen || Вопрос «ставят».
+g Sag mir bitte ___, wenn du ankommst. (дай знать) | Bescheid || Bescheid sagen.
+g Ich stehe Ihnen gern zur ___. | Verfügung || Классика делового письма.
+c Das kommt nicht in ___! | Frage | Rolle | Kritik || «Об этом не может быть и речи».
+m Verantwortung = übernehmen; Kritik = üben; Rücksicht = nehmen; einen Antrag = stellen || Соедините пары.
+c Das Alter spielt keine ___. | Rolle | Frage | Verfügung || Не играет роли.
+o Wir müssen heute eine Entscheidung treffen. | Мы должны сегодня принять решение. || treffen в конце.
+--- quiz
+c Kritik ___ | üben | machen | stellen || Критику «упражняют».
+g Sie nimmt keine ___ auf andere. | Rücksicht || Rücksicht nehmen auf.
+c Где ошибка? | Ich habe eine Frage gefragt. | Ich habe eine Frage gestellt. | Ich habe gefragt. || Вопрос только stellen.
+g Er ___ die Verantwortung. (übernehmen, Präsens) | übernimmt || Глагол не разделяется.
+c Das Angebot in ___ nehmen | Anspruch | Verfügung | Frage || Воспользоваться.
+c Den Antrag kann man online ___. | stellen | treffen | üben || einen Antrag stellen.
+c Das steht außer ___. | Zweifel | Bescheid | Rolle || Вне сомнений.
+c Просто «entscheiden» и «eine Entscheidung treffen» отличаются | стилем | смыслом | временем || Второе официальнее.
+o Bei Fragen stehe ich Ihnen gern zur Verfügung. | По вопросам я в вашем распоряжении. || Последняя фраза любого письма.
+g Musik hat großen ___ auf die Stimmung. (влияние) | Einfluss || Einfluss haben auf.
+--- hoeren: Im Vorstellungsgespräch
+A: Frau Abdullaeva, erzählen Sie uns von einer schwierigen Entscheidung, die Sie treffen mussten.
+B: Gern. In meiner letzten Firma habe ich ein Team von sechs Personen geleitet. Ein Kollege hat immer wieder Fehler gemacht, auf niemanden Rücksicht genommen und an allen anderen Kritik geübt.
+A: Und Sie haben ihn entlassen?
+B: Das kam zuerst nicht in Frage. Ich habe ein Gespräch mit ihm geführt und ihm eine einfache Frage gestellt: Was brauchen Sie?
+A: Und was hat er geantwortet?
+B: Ruhe. Er saß neben der Kaffeemaschine. Wir haben ihm ein Einzelzimmer zur Verfügung gestellt, und nach zwei Monaten war er der beste Mann im Team.
+C: Haben Sie damit nicht ein Risiko in Kauf genommen? Die anderen wollten doch sicher auch ein Einzelzimmer.
+B: Natürlich. Ich habe allen Bescheid gesagt, warum. Und ich habe die Verantwortung übernommen: Wenn es nicht funktioniert hätte, wäre es mein Fehler gewesen.
+A: Verstehe. Haben Sie noch Fragen an uns?
+B: Ja, eine. Wo steht bei Ihnen die Kaffeemaschine?
+? c В чём была проблема коллеги? | шум у кофемашины | лень | незнание языка || Er saß neben der Kaffeemaschine.
+? c Что сделала Абдуллаева сначала? | поговорила с ним | уволила | пожаловалась || ein Gespräch geführt.
+? c Почему её последний вопрос остроумный? | отсылает к её истории | она хочет кофе | она не слушала || Wo steht bei Ihnen die Kaffeemaschine?
+--- lesen: Die Kunst, Nein zu sagen
+Wer in Deutschland eine Einladung bekommt, darf sie ablehnen. Das klingt selbstverständlich, bereitet aber vielen Menschen, die aus anderen Kulturen kommen, große Schwierigkeiten. In Usbekistan, erzählt der Dolmetscher Farruch Saidov, käme ein direktes Nein kaum in Frage. „Man sagt: Ich komme bestimmt, so Gott will. Und beide wissen Bescheid.“ In Hannover stellte man für ihn dann tatsächlich einen Teller auf den Tisch.
+Deutsche wiederum nehmen das Nein selten persönlich. Es gilt als Zeichen von Respekt, wenn man klare Aussagen macht und dem anderen keine falschen Hoffnungen macht. Eine Begründung ist erwünscht, darf aber kurz sein. „Es passt mir nicht“ reicht völlig aus. Problematisch wird es, wenn man zusagt und dann nicht erscheint, ohne Bescheid zu geben. Damit verliert man mehr Vertrauen als mit zehn Absagen.
+Saidov hat daraus eine Konsequenz gezogen. In seinen Kursen übt er mit den Teilnehmern das Neinsagen. Zuerst leise, dann laut. „Am Anfang lachen alle“, sagt er. „Dann trifft jemand die Entscheidung, es wirklich zu versuchen, und man sieht, wie die Schultern nach unten gehen.“ Er selbst hat beim letzten Betriebsfest abgesagt. Seine Kolleginnen brachten ihm am nächsten Tag Kuchen mit. „Das Nein haben sie akzeptiert“, sagt er. „Aber dass ich keinen Kuchen esse, kam nicht in Frage.“
+? c Почему для Фарруха поставили тарелку? | его вежливую фразу поняли буквально | он опоздал | он просил || «Ich komme bestimmt» приняли за согласие.
+? c Что подрывает доверие сильнее отказа? | не прийти без предупреждения | длинное объяснение | подарок || ohne Bescheid zu geben.
+? c Чему он учит на курсах? | говорить «нет» | печь пироги | переводить || übt er das Neinsagen.
+--- schreiben: Деловое письмо
+Ответьте на предложение работы: поблагодарите, задайте два вопроса и попросите время на решение.
+* eine Entscheidung treffen
+* Ich hätte noch zwei Fragen: …
+* Bei Fragen stehe ich …
+words: 110-160
+--- sprechen: Трудное решение
+Расскажите, как на собеседовании, о трудном решении. Что повлияло и чем закончилось?
+* eine Entscheidung treffen
+* die Verantwortung übernehmen
+seconds: 90
+=== b2-05
+de: Hätte ich das gewusst!
+ru: Konjunktiv II прошедшего времени
+goals: жалеть о несделанном; упрекать вежливо; рассуждать «а что, если бы»
+topic: konjunktiv2
+--- theorie
+Прошлое нельзя изменить, зато о нём можно пожалеть. Для этого есть одна форма: **hätte / wäre** + Partizip II.
+
+**Ich hätte angerufen.** Я бы позвонил (но не позвонил). **Ich wäre gekommen.** Я бы пришёл.
+
+haben или sein выбирают так же, как в Perfekt.
+
+Условие: **Wenn ich das gewusst hätte, wäre ich zu Hause geblieben.** Короче и эмоциональнее: **Hätte ich das gewusst, …**
+
+С модальным глаголом в конце встают два инфинитива, и hätte идёт перед ними:
+
+Du **hättest** mich **anrufen müssen**. Ты должен был мне позвонить.
+Das **hätte** nicht **passieren dürfen**. Этого не должно было случиться.
+
+Желание с doch или nur: **Hätte ich doch geschwiegen!** Лучше бы я промолчал!
+
+**beinahe / fast** + Konjunktiv II: чуть не случилось. Ich **hätte** fast den Zug **verpasst**. Чуть не опоздал на поезд.
+--- wortschatz
+bereuen | | сожалеть | Ich bereue nichts.
+der Vorwurf | die Vorwürfe | упрёк | Das ist kein Vorwurf.
+beinahe | | чуть не | Beinahe wäre ich gefallen.
+verhindern | | предотвратить | Das hätte man verhindern können.
+rechtzeitig | | вовремя | Wir kamen nicht rechtzeitig.
+das Schicksal | die Schicksale | судьба | Das war Schicksal.
+sich herausstellen | | оказаться, выясниться | Es stellte sich heraus, dass …
+die Gelegenheit | die Gelegenheiten | возможность, случай | Eine verpasste Gelegenheit.
+--- uebung
+c Wenn du mich gefragt ___, hätte ich geholfen. | hättest | hast | wärst || fragen с haben.
+c Ich ___ fast eingeschlafen. | wäre | hätte | war || einschlafen с sein.
+g ___ ich das gewusst! | Hätte || Условие без wenn.
+c Du hättest mich ___. | anrufen müssen | müssen anrufen | angerufen gemusst || Два инфинитива, модальный последний.
+o Wenn es nicht geregnet hätte, wären wir gewandert. | Если бы не дождь, мы пошли бы в поход. || wandern с sein.
+g Das hätte nicht passieren ___. (не должно было) | dürfen || dürfen в инфинитиве.
+c Ich hätte beinahe den Zug verpasst значит | я успел | я опоздал | поезд отменили || Чуть не опоздал.
+t Лучше бы я промолчал! | Hätte ich doch geschwiegen! / Wenn ich doch geschwiegen hätte! / Hätte ich nur geschwiegen! || doch усиливает желание.
+--- quiz
+c An deiner Stelle ___ ich nicht gegangen. | wäre | hätte | würde || gehen с sein.
+g Wenn wir früher losgefahren ___, wären wir pünktlich gewesen. | wären || losfahren с sein.
+c Man ___ das verhindern können. | hätte | wäre | würde || С модальным всегда hätte.
+c Что было на самом деле? Hätte er geübt, hätte er bestanden. | не занимался и не сдал | занимался и сдал | сдал без подготовки || Оба условия нереальны.
+g Ich hätte dir Bescheid sagen ___. (следовало) | sollen || Инфинитив модального.
+c Sie wäre fast gefallen. Она упала? | нет | да | неизвестно || fast: чуть не.
+o Du hättest mir das früher sagen sollen. | Тебе следовало сказать мне раньше. || sollen последним.
+c Hätte ich ___ gewartet! | doch | denn | ja || Сожаление.
+c Es stellte sich ___, dass er recht hatte. | heraus | hinaus | herein || sich herausstellen.
+t Если бы я это знал, я бы пришёл. | Wenn ich das gewusst hätte, wäre ich gekommen. / Hätte ich das gewusst, wäre ich gekommen. || hätte и wäre.
+--- hoeren: Beim Klassentreffen
+A: Zwanzig Jahre! Du siehst genauso aus wie damals.
+B: Lügner. Damals hatte ich Haare.
+A: Stimmt. Sag mal, wolltest du nicht Musiker werden?
+B: Ich wäre es fast geworden. Ich hatte sogar einen Platz an der Musikhochschule in Weimar.
+A: Und?
+B: Am Tag, an dem ich hätte zusagen müssen, lag der Brief noch in der Küche unter der Pizza. Meine Mutter hatte vergessen, ihn mir zu geben.
+A: Das hätte sie dir nie erzählen dürfen!
+B: Sie hat es mir erst letztes Jahr gestanden. Zuerst war ich wütend. Dann habe ich überlegt: Hätte ich den Brief rechtzeitig bekommen, wäre ich nach Weimar gegangen, hätte Lena nie kennengelernt, und unsere Töchter gäbe es nicht.
+A: Und du hättest noch Haare.
+B: Das bezweifle ich. Musiker verlieren sie auch.
+A: Bereust du es manchmal?
+B: Jeden Sonntag. Zehn Minuten lang. Dann rufen die Kinder, dass das Frühstück fertig ist.
+A: Spielst du denn noch?
+B: Seit ich das mit dem Brief weiß, wieder jeden Abend.
+? c Почему он не поступил в консерваторию? | письмо затерялось дома | провалил экзамен | передумал || der Brief lag unter der Pizza.
+? c Когда мать призналась? | в прошлом году | сразу | двадцать лет назад || erst letztes Jahr.
+? c Что изменилось, когда он узнал правду? | он снова играет | он поссорился с матерью | он переехал || wieder jeden Abend.
+--- lesen: Das Büro der verpassten Gelegenheiten
+In einer Seitenstraße in Graz gibt es ein kleines Büro mit einem ungewöhnlichen Schild: „Amt für Hättewärekönnte“. Dahinter steckt keine Behörde, sondern die Künstlerin Theresa Moser. Seit 2021 sammelt sie Sätze, die mit „Hätte ich doch“ beginnen. Wer hereinkommt, füllt ein Formular aus, bekommt einen Stempel und darf wieder gehen. Über achttausend Formulare liegen inzwischen in den Schubladen.
+„Hätte ich ihr doch am Bahnhof gesagt, dass ich sie liebe.“ „Wäre ich 1989 nur einen Tag später gefahren.“ „Hätte ich bloß die Kryptowährung nicht verkauft.“ Letzteres, sagt Moser, komme so oft vor, dass sie dafür einen eigenen Stempel habe machen lassen.
+Man könnte meinen, dass ein solcher Ort traurig macht. Das Gegenteil ist der Fall. Viele Besucher lachen, sobald der Stempel auf das Papier knallt. „Solange ein Satz nur im Kopf ist, dreht er sich im Kreis“, erklärt Moser. „Hier wird er bearbeitet und abgelegt. Das ist sehr österreichisch.“
+Einmal kam ein Mann, der nur zwei Wörter schrieb: „Hätte geschwiegen.“ Am nächsten Tag kam seine Frau und schrieb: „Hätte er.“ Moser hat die beiden Blätter zusammen gerahmt. Sie hängen über der Tür. Das Paar kommt jedes Jahr am Hochzeitstag vorbei, um nachzusehen, ob sie noch da sind.
+? c Кто на самом деле открыл это «ведомство»? | художница | мэрия | психолог || die Künstlerin Theresa Moser.
+? c О чём жалеют так часто, что сделан отдельный штамп? | о проданной криптовалюте | о разводе | о переезде || Letzteres komme so oft vor.
+? c Почему посетители смеются? | сожаление получает штамп и сдаётся в архив | там показывают комедии | им платят || Hier wird er bearbeitet und abgelegt.
+--- schreiben: Письмо себе десять лет назад
+Напишите, что вы сделали бы иначе и чего не изменили бы ни за что.
+* Hätte ich …, wäre …
+* Ich hätte … sollen
+words: 110-160
+--- sprechen: Чуть не случилось
+Расскажите историю о том, что едва не произошло.
+* Ich wäre fast …
+* Hätte ich nicht …, wäre …
+seconds: 90
