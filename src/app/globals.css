@@ -1,0 +1,142 @@
+@import 'tailwindcss';
+
+@font-face { font-family: Flex; src: url('/fonts/flex-latin.woff2') format('woff2'); font-weight: 1000; font-stretch: 25% 151%; font-display: swap; unicode-range: U+0000-00FF, U+2000-206F, U+20AC, U+2212; }
+@font-face { font-family: Flex; src: url('/fonts/flex-cyrillic.woff2') format('woff2'); font-weight: 1000; font-stretch: 25% 151%; font-display: swap; unicode-range: U+0301, U+0400-045F, U+0490-0491, U+2116; }
+@font-face { font-family: Comm; src: url('/fonts/commissioner-latin.woff2') format('woff2'); font-weight: 100 900; font-display: swap; unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+2000-206F, U+20AC, U+2212; }
+@font-face { font-family: Comm; src: url('/fonts/commissioner-cyrillic.woff2') format('woff2'); font-weight: 100 900; font-display: swap; unicode-range: U+0301, U+0400-045F, U+0490-0491, U+2116; }
+@font-face { font-family: 'Flex Fallback'; src: local('Arial Black'), local('Arial-Black'); size-adjust: 92%; }
+@font-face { font-family: 'Comm Fallback'; src: local('Arial'); size-adjust: 98%; }
+
+@theme {
+  --color-*: initial;
+  --color-white: #fff;
+  --color-black: #000;
+  --color-transparent: transparent;
+  --color-current: currentColor;
+  /* бумага уличных афиш */
+  --color-gelb: #ffe000;
+  --color-pink: #ff4f9a;
+  --color-blau: #38a0ff;
+  --color-orange: #ff5a1f;
+  --color-gruen: #22d366;
+  /* чернила артиклей: читаются на белом */
+  --color-der: #0a5fd0;
+  --color-die: #cf1267;
+  --color-das: #08783a;
+  /* правка */
+  --color-rot: #d62a14;
+  --color-grau-50: #f3f3f1;
+  --color-grau-100: #e7e7e4;
+  --color-grau-300: #c4c4bf;
+  --color-grau-500: #696965;
+  --color-grau-700: #41413e;
+
+  --font-display: Flex, 'Flex Fallback', sans-serif;
+  --font-sans: Comm, 'Comm Fallback', system-ui, sans-serif;
+  --font-weight-550: 550;
+  --font-weight-600: 600;
+  --font-weight-650: 650;
+  --font-weight-700: 700;
+  --font-weight-750: 750;
+  --font-weight-800: 800;
+  --radius-*: initial;
+  --shadow-*: initial;
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-in-out: cubic-bezier(0.77, 0, 0.175, 1);
+  --breakpoint-xs: 26rem;
+}
+
+@layer base {
+  html { color-scheme: light; background: #fff; color: #000; -webkit-text-size-adjust: 100%; scroll-padding-top: 5rem; }
+  body { font-family: var(--font-sans); font-size: 1.0625rem; line-height: 1.5; font-weight: 420; -webkit-font-smoothing: antialiased; }
+  h1, h2, h3, h4 { text-wrap: balance; }
+  p, li { text-wrap: pretty; }
+  ::selection { background: var(--color-gelb); color: #000; }
+  :focus-visible { outline: 3px solid #000; outline-offset: 3px; }
+  button, a, label, select, summary, [role='button'] { touch-action: manipulation; -webkit-tap-highlight-color: transparent; }
+  button:not(:disabled), [role='button'], summary { cursor: pointer; }
+  input, textarea, select { font: inherit; color: inherit; }
+  textarea { caret-color: var(--color-die); }
+  * { scrollbar-width: thin; scrollbar-color: #000 transparent; }
+}
+
+@layer components {
+  /* Крупный набор. Ширина букв задаётся осью font-stretch, как у деревянного шрифта. */
+  .disp { font-family: var(--font-display); font-weight: 1000; letter-spacing: -0.01em; line-height: 0.88; font-stretch: 105%; }
+  .fill { display: block; white-space: nowrap; line-height: 0.84; }
+  .cq { container-type: inline-size; }
+  .wrap { width: 100%; max-width: 84rem; margin-inline: auto; padding-inline: clamp(1rem, 4vw, 3.5rem); }
+  .num { font-variant-numeric: tabular-nums; }
+
+  /* Кнопка ведёт себя как отрывной хвостик: при наведении нижний край отгибается. */
+  .btn { --bg: #000; --fg: #fff; position: relative; display: inline-flex; align-items: center; justify-content: center; gap: 0.6rem; min-height: 3rem; padding: 0.7rem 1.4rem; font-weight: 750; line-height: 1.15; text-align: center; color: var(--fg); perspective: 500px; isolation: isolate; user-select: none; }
+  .btn::before { content: ''; position: absolute; inset: 0; z-index: -1; background: var(--bg); transform-origin: 50% 0; transition: transform 260ms var(--ease-out), background-color 160ms ease; }
+  .btn:active::before { transform: scaleY(0.94); transition-duration: 80ms; }
+  .btn[disabled], .btn[aria-disabled='true'] { --bg: var(--color-grau-100); --fg: var(--color-grau-500); cursor: not-allowed; }
+  .btn-paper { --bg: #fff; --fg: #000; }
+  .btn-paper::before { box-shadow: inset 0 0 0 2px #000; }
+  .btn-gelb { --bg: var(--color-gelb); --fg: #000; }
+  .btn-sm { min-height: 2.5rem; padding: 0.45rem 1rem; font-size: 0.9375rem; }
+  .btn-lg { min-height: 3.75rem; padding: 0.9rem 2rem; font-size: 1.1875rem; }
+  @media (hover: hover) and (pointer: fine) {
+    .btn:hover:not([disabled])::before { transform: rotateX(-24deg); }
+    .btn:not(.btn-paper):not(.btn-gelb):hover:not([disabled]) { --bg: var(--color-gelb); --fg: #000; }
+    .btn-gelb:hover:not([disabled]) { --bg: #000; --fg: #fff; }
+  }
+
+  .link { text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 0.22em; text-decoration-skip-ink: auto; transition: background-color 140ms ease; }
+  @media (hover: hover) { .link:hover { background: var(--color-gelb); } }
+
+  .field { display: block; width: 100%; min-height: 3rem; padding: 0.65rem 0.85rem; background: #fff; border: 2px solid #000; }
+  .field::placeholder { color: var(--color-grau-500); }
+  .field:focus-visible { outline: 3px solid var(--color-blau); outline-offset: 0; }
+  .field[aria-invalid='true'] { border-color: var(--color-rot); }
+}
+
+/* Поворот тумбы: старая страница уходит за край, новая приходит с другой стороны. */
+@keyframes turn-out { to { transform: perspective(1600px) translateZ(calc(var(--r) * -1)) rotateY(calc(var(--dir) * -52deg)) translateZ(var(--r)); filter: brightness(0.6); } }
+@keyframes turn-in { from { transform: perspective(1600px) translateZ(calc(var(--r) * -1)) rotateY(calc(var(--dir) * 52deg)) translateZ(var(--r)); filter: brightness(0.6); } }
+::view-transition-group(.turn), ::view-transition-group(.turn-back) { animation-duration: 640ms; }
+::view-transition-image-pair(.turn), ::view-transition-image-pair(.turn-back) { isolation: auto; }
+::view-transition-old(.turn), ::view-transition-new(.turn) { --dir: 1; }
+::view-transition-old(.turn-back), ::view-transition-new(.turn-back) { --dir: -1; }
+::view-transition-old(.turn), ::view-transition-old(.turn-back) { --r: 62vw; animation: turn-out 640ms cubic-bezier(0.6, 0, 0.2, 1) both; mix-blend-mode: normal; backface-visibility: hidden; }
+::view-transition-new(.turn), ::view-transition-new(.turn-back) { --r: 62vw; animation: turn-in 640ms cubic-bezier(0.6, 0, 0.2, 1) both; mix-blend-mode: normal; backface-visibility: hidden; }
+::view-transition-group(.poster) { animation-duration: 520ms; animation-timing-function: cubic-bezier(0.6, 0, 0.2, 1); z-index: 5; }
+::view-transition-group(shell) { animation: none; z-index: 10; }
+::view-transition-old(shell) { display: none; }
+::view-transition-new(shell) { animation: none; }
+::view-transition { background: var(--color-grau-100); }
+
+@media (prefers-reduced-motion: reduce) {
+  ::view-transition-old(*), ::view-transition-new(*), ::view-transition-group(*) { animation-duration: 1ms !important; animation-delay: 0s !important; }
+  *, ::before, ::after { scroll-behavior: auto !important; }
+}
+
+@layer components {
+  .art-btn { position: relative; min-height: 4.75rem; font-family: var(--font-display); font-weight: 1000; font-size: clamp(1.5rem, 4vw, 2.25rem); font-stretch: 120%; transition: opacity 200ms ease, transform 200ms var(--ease-out); }
+  .art-btn:active { transform: scale(0.97); }
+  .art-btn.is-off { opacity: 0.22; }
+  .art-btn.is-wrong { opacity: 0.6; text-decoration: line-through; text-decoration-thickness: 5px; }
+  .art-btn.is-right { outline: 5px solid #000; outline-offset: -5px; }
+  .skill-word { font-stretch: 100%; transition: font-stretch 420ms var(--ease-out); }
+  .skill-word[data-on='true'] { font-stretch: 40%; }
+  @media (hover: hover) { h3:hover .skill-word[data-on='false'] { font-stretch: 130%; } }
+  .sun { position: absolute; left: 50%; top: 58%; width: min(120vw, 90rem); aspect-ratio: 1; margin-left: calc(min(120vw, 90rem) / -2); border-radius: 50%; background: var(--color-orange); }
+}
+/* Лист прикладывают к стене и разглаживают щёткой. */
+@media (prefers-reduced-motion: no-preference) {
+  .paste { animation: paste-in 420ms var(--ease-out) both; }
+  @keyframes paste-in { from { clip-path: inset(0 0 100% 0); transform: rotate(-1.2deg) translateY(-6px); } to { clip-path: inset(-4px); transform: none; } }
+  @supports (animation-timeline: view()) {
+    .reveal { animation: smooth-on linear both; animation-timeline: view(); animation-range: entry 0% entry 70%; }
+    @keyframes smooth-on { from { opacity: 0; clip-path: inset(0 0 55% 0); transform: rotate(-1.6deg) translateY(28px); } to { opacity: 1; clip-path: inset(-10px); transform: none; } }
+    .rise { animation: rise linear both; animation-timeline: view(); animation-range: cover 0% cover 60%; }
+    @keyframes rise { from { transform: translateY(var(--d, 20%)); } to { transform: none; } }
+    .sun { animation: set-sun linear both; animation-timeline: view(); }
+    @keyframes set-sun { from { transform: translateY(-34%); } to { transform: translateY(22%); } }
+  }
+}
+::view-transition-group(.word) { animation-duration: 620ms; animation-timing-function: cubic-bezier(0.6, 0, 0.2, 1); }
+::view-transition-old(.word), ::view-transition-new(.word) { height: 100%; width: 100%; }
+::view-transition-group(site-header) { animation: none; z-index: 10; }

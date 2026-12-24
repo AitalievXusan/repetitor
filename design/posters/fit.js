@@ -1,0 +1,3 @@
+// Растягивает строку до ширины афиши осью ширины шрифта, как деревянный шрифт в старом наборе.
+window.fit=()=>document.querySelectorAll('.l').forEach(l=>{const b=l.parentElement,cs=getComputedStyle(b),W=b.clientWidth-parseFloat(cs.paddingLeft)-parseFloat(cs.paddingRight);l.style.display='inline-block';let lo=25,hi=151;for(let i=0;i<14;i++){const m=(lo+hi)/2;l.style.fontStretch=m+'%';l.getBoundingClientRect().width>W?hi=m:lo=m}const w=l.getBoundingClientRect().width;l.style.transform=`scaleX(${W/w})`;l.style.display='block'});
+document.fonts.ready.then(async()=>{await Promise.all(['1000 20px Flex','20px Oi','700 20px Comm'].map(f=>document.fonts.load(f,'Wие')));fit();document.body.dataset.ready='1'});

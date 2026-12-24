@@ -1,0 +1,15 @@
+export const common = {
+  brand: 'Repetitor',
+  startFree: 'Начать бесплатно',
+  login: 'Войти',
+  register: 'Регистрация',
+  logout: 'Выйти',
+  toLessons: 'К урокам',
+  skipToContent: 'Перейти к содержанию',
+  menu: 'Меню',
+  close: 'Закрыть',
+  retry: 'Повторить',
+  lessonForms: ['урок', 'урока', 'уроков'] as const,
+  minuteForms: ['минута', 'минуты', 'минут'] as const,
+  questionForms: ['вопрос', 'вопроса', 'вопросов'] as const,
+} as const;

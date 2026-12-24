@@ -1,0 +1,17 @@
+@font-face{font-family:Oi;src:url(oi.woff2)}
+@font-face{font-family:Flex;src:url(../../public/fonts/flex-latin.woff2);font-weight:1000;font-stretch:25% 151%;unicode-range:U+0000-00FF,U+2000-206F}
+@font-face{font-family:Flex;src:url(../../public/fonts/flex-cyrillic.woff2);font-weight:1000;font-stretch:25% 151%;unicode-range:U+0301,U+0400-045F,U+2116}
+@font-face{font-family:Comm;src:url(../../public/fonts/commissioner-latin.woff2);font-weight:100 900;unicode-range:U+0000-00FF,U+2000-206F}
+@font-face{font-family:Comm;src:url(../../public/fonts/commissioner-cyrillic.woff2);font-weight:100 900;unicode-range:U+0301,U+0400-045F,U+2116}
+:root{--gelb:#ffe000;--pink:#ff4f9a;--blau:#38a0ff;--orange:#ff5a1f;--gruen:#22d366;--rot:#ff3d2e}
+*{box-sizing:border-box;margin:0}
+body{display:flex;flex-wrap:wrap;gap:24px;padding:24px;background:#888}
+/* афиша формата DIN: 1 к корню из двух */
+.p{position:relative;width:1000px;height:1414px;overflow:hidden;color:#000;font-family:Flex;font-weight:1000;line-height:.8;flex:none}
+.p .l{display:block;white-space:nowrap;transform-origin:0 0}
+.p .s{font-family:Comm;font-weight:700;font-size:52px;line-height:1.15}
+.p>svg{position:absolute;inset:0;width:100%;height:100%}
+.p .low{position:absolute;left:56px;right:56px;bottom:52px}
+/* складки клейстера и зерно бумаги */
+.p::after{content:"";position:absolute;inset:0;background:url(paper.svg);background-size:cover;mix-blend-mode:multiply;opacity:.5}
+.p.dark::after{mix-blend-mode:screen;filter:invert(1);opacity:.35}
