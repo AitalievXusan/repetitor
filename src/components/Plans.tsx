@@ -3,7 +3,7 @@ import { count, t } from '@/i18n';
 import { Fill } from './Fill';
 
 /** Free: объявление с хвостиками. Pro: афиша целиком. */
-export function Plans({ lessons, planned, proAction, demo, title = 'h2' }: { lessons: number; planned: number; proAction?: React.ReactNode; demo?: React.ReactNode; title?: 'h1' | 'h2' }) {
+export function Plans({ lessons, proAction, demo, title = 'h2' }: { lessons: number; proAction?: React.ReactNode; demo?: React.ReactNode; title?: 'h1' | 'h2' }) {
   const p = t.pricing;
   return (
     <section id="pricing" className="relative z-1 bg-grau-300 py-24">
@@ -28,7 +28,7 @@ export function Plans({ lessons, planned, proAction, demo, title = 'h2' }: { les
             {demo}
           </div>
         </div>
-        {lessons > 0 && lessons < planned && <p className="mt-6 max-w-[70ch]">{p.published(count(lessons, t.common.lessonForms), planned)}</p>}
+        <p className="mt-6 max-w-[70ch]">{p.published(count(lessons, t.common.lessonForms))}</p>
       </div>
     </section>
   );

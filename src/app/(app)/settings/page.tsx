@@ -25,8 +25,8 @@ export default async function SettingsPage() {
             <p className="mt-4 text-lg font-600">{ent.source === 'grant' ? c.granted(day(ent.until!)) : ent.plan === 'pro' && sub ? (sub.cancelAtPeriodEnd || sub.status === 'cancelled' ? c.proUntil(day(sub.periodEnd)) : c.proNext(day(sub.periodEnd))) : c.free}</p>
             {note && <p className="mt-3 max-w-[44ch]">{note}</p>}
             <div className="mt-6 flex flex-wrap items-center gap-x-5 gap-y-3">
-              {ent.plan === 'free' && <Link href="/pricing" className="btn">{c.upgrade}</Link>}
-              {sub && me.profile.dodoCustomerId && <BillingButton action="portal" className="btn btn-paper">{c.manage}</BillingButton>}
+              {ent.plan === 'free' && sub?.status !== 'on_hold' && <Link href="/pricing" className="btn">{c.upgrade}</Link>}
+              {sub && me.profile.dodoCustomerId && <BillingButton action="portal" className={sub.status === 'on_hold' ? 'btn' : 'btn btn-paper'}>{c.manage}</BillingButton>}
               {ent.source === 'subscription' && sub?.status === 'active' && (sub.cancelAtPeriodEnd ? <BillingButton action="resume">{c.resume}</BillingButton> : <CancelPro />)}
             </div>
           </section>

@@ -39,7 +39,7 @@ export default async function Dashboard() {
               <div className="flex flex-wrap items-end justify-between gap-6"><p className="max-w-[30ch] text-xl font-650">{lesson.titleRu}</p>
                 {lesson.open ? <Link href={`/lessons/${lesson.id}`} className="btn btn-lg" transitionTypes={['turn']}>{started ? c.go : c.start}</Link> : <Unlock id={lesson.id} title={lesson.titleDe} left={left} className="btn btn-lg" label={c.start} />}</div>
             </>
-          ) : <><FitLines as="h2" text={c.doneAll} /><div><p className="max-w-[40ch] text-xl">{c.doneAllText}</p><Link href="/levels" className="btn btn-lg mt-6">{c.toLevel}</Link></div></>}
+          ) : level === 'C2' ? <><FitLines as="h2" text={c.c2} /><div><p className="max-w-[40ch] text-xl">{c.c2Text}</p><Link href="/tutor" className="btn btn-gelb btn-lg mt-6" transitionTypes={['turn']}>{c.c2Go}</Link></div></> : <><FitLines as="h2" text={c.doneAll} /><div><p className="max-w-[40ch] text-xl">{c.doneAllText}</p><Link href="/levels" className="btn btn-lg mt-6">{c.toLevel}</Link></div></>}
         </section>
 
         <div className="grid content-start gap-5">

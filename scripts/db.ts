@@ -6,6 +6,7 @@ import { drizzle } from 'drizzle-orm/node-postgres';
 import { migrate } from 'drizzle-orm/node-postgres/migrator';
 import { Pool } from 'pg';
 import * as s from '../src/db/schema';
+import { strictSsl } from '../src/db/url';
 import { audioName } from '../src/lib/audio';
 import { loadContent } from './parse-content';
 
@@ -13,7 +14,7 @@ async function main() {
   // Для миграций нужно прямое подключение, без пулера.
   const url = process.env.DATABASE_URL_UNPOOLED ?? process.env.DATABASE_URL;
   if (!url) { console.log('DATABASE_URL не задан, базу пропускаю'); return; }
-  const pool = new Pool({ connectionString: url, max: 1 }), db = drizzle(pool, { schema: s });
+  const pool = new Pool({ connectionString: strictSsl(url), max: 1 }), db = drizzle(pool, { schema: s });
   await migrate(db, { migrationsFolder: 'drizzle' });
   const { lessons, bank, placement } = loadContent();
   await db.transaction(async (tx) => {

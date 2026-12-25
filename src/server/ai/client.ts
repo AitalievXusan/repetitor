@@ -18,7 +18,7 @@ export const useModel = (m: LanguageModel | null) => { override = m; };
 export function model(): LanguageModel {
   if (override) return override;
   const r = aiRoute();
-  if (r === 'gemini') return createGoogleGenerativeAI({ apiKey: geminiKey() })(geminiModel());
+  if (r === 'gemini') return createGoogleGenerativeAI({ apiKey: geminiKey(), baseURL: process.env.GEMINI_BASE_URL || undefined })(geminiModel());
   if (r === 'gateway') return gateway(`google/${geminiModel()}`);
   throw new ApiError('ai_not_configured');
 }

@@ -57,7 +57,7 @@ function Schreiben({ b, onDone }: { b: Block; onDone?: () => void }) {
   const put = (v: string) => { setText(v); try { localStorage.setItem(key, v); } catch { /* приватный режим */ } };
   const n = text.trim() ? text.trim().split(/\s+/).length : 0;
   const send = async () => { setBusy(true); setErr(''); try { setFb(await api<Feedback>('/api/skills/schreiben', { body: { blockId: b.id, text } })); onDone?.(); } catch (e) { setErr(messageOf(e)); } finally { setBusy(false); } };
-  if (fb) return <><FeedbackView fb={fb} /><button className="btn btn-paper mt-8" onClick={() => setFb(null)}>{c.retry}</button></>;
+  if (fb) return <div className="mt-8"><FeedbackView fb={fb} /><button className="btn btn-paper mt-8" onClick={() => setFb(null)}>{c.retry}</button></div>;
   return (
     <div className="mt-6 grid max-w-3xl gap-3">
       <textarea ref={area} lang="de" rows={9} value={text} onChange={(e) => put(e.target.value)} maxLength={6000} spellCheck={false} aria-label={c.yourText} placeholder={c.yourText} className="field text-lg leading-relaxed" />
@@ -71,7 +71,7 @@ function Sprechen({ b, onDone }: { b: Block; onDone?: () => void }) {
   const max = Math.min(b.content.seconds ? b.content.seconds + 30 : 120, 120), r = useRecorder(max), [fb, setFb] = useState<Feedback | null>(null), [busy, setBusy] = useState(false), [err, setErr] = useState(''), [url, setUrl] = useState('');
   useEffect(() => { if (!r.blob) { setUrl(''); return; } const u = URL.createObjectURL(r.blob); setUrl(u); return () => URL.revokeObjectURL(u); }, [r.blob]);
   const send = async () => { if (!r.blob) return; setBusy(true); setErr(''); const f = new FormData(); f.set('blockId', b.id); f.set('audio', r.blob, 'answer'); try { setFb(await api<Feedback>('/api/skills/sprechen', { body: f })); onDone?.(); } catch (e) { setErr(messageOf(e)); } finally { setBusy(false); } };
-  if (fb) return <><FeedbackView fb={fb} /><button className="btn btn-paper mt-8" onClick={() => { setFb(null); r.cancel(); }}>{c.again}</button></>;
+  if (fb) return <div className="mt-8"><FeedbackView fb={fb} /><button className="btn btn-paper mt-8" onClick={() => { setFb(null); r.cancel(); }}>{c.again}</button></div>;
   return (
     <div className="mt-7 grid justify-items-start gap-4">
       {r.state === 'rec' && <Meter level={r.level} secs={r.secs} max={max} />}
@@ -110,7 +110,7 @@ export function SkillTask({ blockId, onDone, footer }: { blockId: string; onDone
     <section>
       <h2 className="h2 mb-6" lang="de">{b.content.title}</h2>
       {b.skill === 'schreiben' || b.skill === 'sprechen' ? <><Task content={b.content} />{b.skill === 'schreiben' ? <Schreiben b={b} onDone={onDone} /> : <Sprechen b={b} onDone={onDone} />}</> : <Reception b={b} onDone={onDone} />}
-      {footer}
+      {footer && <div>{footer}</div>}
     </section>
   );
 }

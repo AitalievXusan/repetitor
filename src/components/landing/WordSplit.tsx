@@ -12,7 +12,7 @@ export function WordSplit() {
   return (
     <section className="relative z-1 bg-gelb py-20 sm:py-28">
       <div className="wrap">
-        <div className="cq" lang="de" aria-label={c.whole}>
+        <div role="img" className="cq" lang="de" aria-label={c.whole}>
           <div className={open ? '' : 'whitespace-nowrap'} aria-hidden="true">
             {c.parts.map((p, i) => (
               <div key={p.de} className={open ? `relative ${i ? 'mt-[4.4cqw]' : ''}` : 'inline'}>

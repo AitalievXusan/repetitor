@@ -21,10 +21,10 @@ export default async function Levels() {
         {LEVELS.map((l) => {
           const list = all.filter((x) => x.level === l), done = list.filter((x) => x.done).length, mine = l === me.profile.level;
           return (
-            <li key={l} className="w-[72vw] shrink-0 snap-center sm:w-auto">
-              <Link href={`/levels/${l.toLowerCase()}`} transitionTypes={['poster']} aria-label={`${l}. ${t.landing.levels[l].title}`} className="block">
+            <li key={l} className="relative w-[72vw] shrink-0 snap-center sm:w-auto">
+              <Link href={`/levels/${l.toLowerCase()}`} transitionTypes={['poster']} className="block">
                 <ViewTransition name={`poster-${l}`} share="poster" default="none"><Image src={posterSrc(l)} alt="" width={900} height={1260} sizes="(min-width: 640px) 25vw, 72vw" className="poster-in block h-auto w-full" priority={l < 'B'} /></ViewTransition>
-                <p className="mt-3 flex items-baseline justify-between gap-3 text-lg font-700"><span>{mine ? <span className="bg-black px-2 py-0.5 text-white">{c.yours}</span> : l}</span><span className="num">{list.length ? c.done(done, list.length) : c.soon}</span></p>
+                <p className="mt-3 flex items-baseline justify-between gap-3 text-lg font-700"><span>{mine ? <span className="bg-black px-2 py-0.5 text-white">{c.yours}</span> : l}{mine && <span className="sr-only"> {l}</span>}</span><span className="num">{list.length ? c.done(done, list.length) : c.soon}</span></p>
                 <p className="mt-1 text-[1rem] leading-snug">{t.landing.levels[l].title}</p>
               </Link>
             </li>

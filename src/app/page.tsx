@@ -7,7 +7,7 @@ import { Stage } from '@/components/landing/Stage';
 import { WordSplit } from '@/components/landing/WordSplit';
 import { Plans } from '@/components/Plans';
 import { SiteFooter, SiteHeader } from '@/components/SiteHeader';
-import { PLANNED_LESSONS, PUBLISHED_LESSONS } from '@/lib/catalog';
+import { PUBLISHED_LESSONS } from '@/lib/catalog';
 
 export default function Home() {
   return (
@@ -19,7 +19,7 @@ export default function Home() {
         <WordSplit />
         <TutorDemo />
         <Skills />
-        <Plans lessons={PUBLISHED_LESSONS} planned={PLANNED_LESSONS} />
+        <Plans lessons={PUBLISHED_LESSONS} />
         <Faq />
         <Final />
       </main>

@@ -94,14 +94,14 @@
 }
 
 /* Поворот тумбы: старая страница уходит за край, новая приходит с другой стороны. */
-@keyframes turn-out { to { transform: perspective(1600px) translateZ(calc(var(--r) * -1)) rotateY(calc(var(--dir) * -52deg)) translateZ(var(--r)); filter: brightness(0.6); } }
-@keyframes turn-in { from { transform: perspective(1600px) translateZ(calc(var(--r) * -1)) rotateY(calc(var(--dir) * 52deg)) translateZ(var(--r)); filter: brightness(0.6); } }
+@keyframes turn-out { to { transform: perspective(1600px) translateZ(calc(var(--r) * -1)) rotateY(calc(var(--dir) * -62deg)) translateZ(var(--r)); filter: brightness(0.6); } }
+@keyframes turn-in { from { transform: perspective(1600px) translateZ(calc(var(--r) * -1)) rotateY(calc(var(--dir) * 62deg)) translateZ(var(--r)); filter: brightness(0.6); } }
 ::view-transition-group(.turn), ::view-transition-group(.turn-back) { animation-duration: 640ms; }
 ::view-transition-image-pair(.turn), ::view-transition-image-pair(.turn-back) { isolation: auto; }
 ::view-transition-old(.turn), ::view-transition-new(.turn) { --dir: 1; }
 ::view-transition-old(.turn-back), ::view-transition-new(.turn-back) { --dir: -1; }
-::view-transition-old(.turn), ::view-transition-old(.turn-back) { --r: 62vw; animation: turn-out 640ms cubic-bezier(0.6, 0, 0.2, 1) both; mix-blend-mode: normal; backface-visibility: hidden; }
-::view-transition-new(.turn), ::view-transition-new(.turn-back) { --r: 62vw; animation: turn-in 640ms cubic-bezier(0.6, 0, 0.2, 1) both; mix-blend-mode: normal; backface-visibility: hidden; }
+::view-transition-old(.turn), ::view-transition-old(.turn-back) { --r: 84vw; animation: turn-out 640ms cubic-bezier(0.6, 0, 0.2, 1) both; mix-blend-mode: normal; backface-visibility: hidden; }
+::view-transition-new(.turn), ::view-transition-new(.turn-back) { --r: 84vw; animation: turn-in 640ms cubic-bezier(0.6, 0, 0.2, 1) both; mix-blend-mode: normal; backface-visibility: hidden; }
 ::view-transition-group(.poster) { animation-duration: 520ms; animation-timing-function: cubic-bezier(0.6, 0, 0.2, 1); z-index: 5; }
 ::view-transition-group(shell) { animation: none; z-index: 10; }
 ::view-transition-old(shell) { display: none; }

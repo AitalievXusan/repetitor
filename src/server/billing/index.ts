@@ -9,7 +9,7 @@ import type { Me } from '../session';
 
 export function dodo() {
   if (!process.env.DODO_PAYMENTS_API_KEY) throw new ApiError('billing_not_configured');
-  return new DodoPayments({ bearerToken: process.env.DODO_PAYMENTS_API_KEY, webhookKey: process.env.DODO_PAYMENTS_WEBHOOK_KEY, environment: dodoEnv() });
+  return new DodoPayments({ bearerToken: process.env.DODO_PAYMENTS_API_KEY, webhookKey: process.env.DODO_PAYMENTS_WEBHOOK_KEY, ...(process.env.DODO_MOCK_URL ? { baseURL: process.env.DODO_MOCK_URL } : { environment: dodoEnv() }) });
 }
 function billingError(err: unknown): never {
   if (err instanceof ApiError) throw err;
